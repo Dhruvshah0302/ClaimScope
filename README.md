@@ -1,4 +1,4 @@
-# Claim Scope Dashboard
+# Healthcare Claims Scope Dashboard
 
 A Power BI report analyzing a synthetic healthcare claims dataset across **Patients**, **Providers**, and **Claims** built to demonstrate end-to-end BI development: data modeling, DAX measure design, and dashboard/UX design for non-technical stakeholders.
 
@@ -115,10 +115,10 @@ A few real issues hit during development, kept here as honest documentation rath
 
 _Add exported images of each dashboard page here, e.g.:_
 ```
-screenshots/
-├── claims-dashboard.png
-├── provider-dashboard.png
-└── patient-dashboard.png
+Snapshots/
+├── Claims_Dashboard.png
+├── Provider_Dashboard.png
+└── Patient_Dashboard.png
 ```
 
 ---
