@@ -1,0 +1,5001 @@
+Provider_ID,Provider_Type,Provider_Specialty,Provider_City,Provider_State
+1000,Specialist,Cardiology,Indianapolis,IL
+1001,Hospital,Pulmonology,Charlotte,OR
+1002,Pharmacy,Orthopedics,Boston,NY
+1003,Clinic,Cardiology,Boston,GA
+1004,Hospital,Pediatrics,Atlanta,NJ
+1005,Hospital,Psychiatry,Phoenix,MI
+1006,Hospital,Pediatrics,Indianapolis,TX
+1007,Lab,Radiology,Columbus,PA
+1008,Clinic,General Surgery,Chicago,GA
+1009,Ambulance,Internal Medicine,Charlotte,CA
+1010,Clinic,Internal Medicine,Miami,OH
+1011,Hospital,Cardiology,New York,NJ
+1012,Hospital,Neurology,Boston,NJ
+1013,Hospital,Psychiatry,Seattle,WA
+1014,Lab,Pediatrics,Detroit,PA
+1015,Hospital,Psychiatry,Houston,TN
+1016,Hospital,Dermatology,Houston,VA
+1017,Hospital,General Surgery,New York,OK
+1018,Pharmacy,Endocrinology,Miami,MA
+1019,Hospital,General Surgery,Boston,OH
+1020,Specialist,Orthopedics,Houston,FL
+1021,Clinic,General Surgery,Phoenix,IL
+1022,Specialist,Radiology,Baltimore,IL
+1023,Pharmacy,Radiology,Los Angeles,MD
+1024,Hospital,Gastroenterology,Richmond,WA
+1025,Pharmacy,Gastroenterology,Newark,MD
+1026,Lab,Psychiatry,New York,CT
+1027,Hospital,Gastroenterology,Phoenix,NJ
+1028,Hospital,Pediatrics,Nashville,WA
+1029,Specialist,Internal Medicine,Houston,CT
+1030,Clinic,Dermatology,Baltimore,VA
+1031,Hospital,Psychiatry,Columbus,TX
+1032,Specialist,Pediatrics,Boston,MD
+1033,Clinic,Oncology,Philadelphia,IN
+1034,Ambulance,Cardiology,Charlotte,OR
+1035,Lab,Radiology,Indianapolis,TN
+1036,Specialist,Dermatology,Kansas City,MI
+1037,Hospital,Cardiology,Indianapolis,NC
+1038,Pharmacy,Orthopedics,Charlotte,VA
+1039,Specialist,Psychiatry,Philadelphia,OH
+1040,Hospital,Internal Medicine,Columbus,NJ
+1041,Ambulance,Orthopedics,Atlanta,OH
+1042,Hospital,Cardiology,Charlotte,WI
+1043,Clinic,Radiology,Kansas City,IL
+1044,Hospital,Pediatrics,Boston,CA
+1045,Pharmacy,Dermatology,Phoenix,TN
+1046,Hospital,Psychiatry,Newark,NJ
+1047,Hospital,Orthopedics,Seattle,MI
+1048,Ambulance,Orthopedics,Detroit,PA
+1049,Hospital,Psychiatry,Miami,MN
+1050,Lab,Oncology,Charlotte,IL
+1051,Hospital,Internal Medicine,Atlanta,NY
+1052,Specialist,Pediatrics,Houston,AL
+1053,Hospital,Psychiatry,Baltimore,IL
+1054,Hospital,Cardiology,Los Angeles,CA
+1055,Clinic,General Surgery,Newark,GA
+1056,Clinic,Pulmonology,Richmond,NY
+1057,Clinic,Radiology,Newark,TX
+1058,Clinic,Dermatology,Charlotte,OR
+1059,Clinic,Neurology,Nashville,MN
+1060,Lab,Cardiology,Charlotte,AZ
+1061,Clinic,Internal Medicine,Charlotte,IL
+1062,Hospital,Orthopedics,New York,CT
+1063,Clinic,General Surgery,New York,IL
+1064,Lab,Dermatology,New York,TX
+1065,Lab,Orthopedics,Charlotte,AZ
+1066,Specialist,Orthopedics,Atlanta,CA
+1067,Lab,Gastroenterology,Columbus,MI
+1068,Clinic,Gastroenterology,Milwaukee,WA
+1069,Hospital,Neurology,Atlanta,MD
+1070,Hospital,Radiology,New York,KY
+1071,Clinic,Pulmonology,Phoenix,OR
+1072,Pharmacy,Endocrinology,Detroit,KY
+1073,Hospital,Cardiology,Richmond,SC
+1074,Clinic,Pulmonology,Los Angeles,AZ
+1075,Hospital,Oncology,Philadelphia,WI
+1076,Lab,Endocrinology,Baltimore,NC
+1077,Hospital,Endocrinology,Boston,OH
+1078,Hospital,Gastroenterology,Milwaukee,CO
+1079,Lab,Pediatrics,Houston,NY
+1080,Specialist,Pediatrics,Boston,MI
+1081,Specialist,Pediatrics,Philadelphia,LA
+1082,Lab,Gastroenterology,Los Angeles,IL
+1083,Hospital,Endocrinology,Kansas City,MN
+1084,Hospital,Radiology,Boston,AL
+1085,Clinic,Pediatrics,Charlotte,CA
+1086,Clinic,Orthopedics,Indianapolis,CT
+1087,Lab,Dermatology,Houston,MA
+1088,Hospital,Oncology,Phoenix,PA
+1089,Hospital,Radiology,Philadelphia,AL
+1090,Specialist,Orthopedics,Kansas City,WI
+1091,Specialist,Endocrinology,Indianapolis,CO
+1092,Lab,Pulmonology,Phoenix,CT
+1093,Hospital,Pediatrics,Detroit,PA
+1094,Hospital,Psychiatry,Indianapolis,NC
+1095,Clinic,Cardiology,Boston,OK
+1096,Clinic,General Surgery,Baltimore,AL
+1097,Hospital,Endocrinology,Indianapolis,FL
+1098,Pharmacy,Orthopedics,Nashville,NJ
+1099,Hospital,Dermatology,Chicago,NJ
+1100,Hospital,Internal Medicine,Richmond,NJ
+1101,Hospital,Endocrinology,Baltimore,KY
+1102,Clinic,Radiology,Baltimore,WA
+1103,Clinic,Psychiatry,Houston,OR
+1104,Hospital,Radiology,Phoenix,WA
+1105,Lab,Pediatrics,Chicago,WI
+1106,Lab,Endocrinology,Columbus,WA
+1107,Clinic,Endocrinology,Los Angeles,TX
+1108,Lab,Radiology,Houston,IN
+1109,Hospital,Pulmonology,Charlotte,MD
+1110,Lab,Oncology,Houston,GA
+1111,Pharmacy,Oncology,Miami,KY
+1112,Pharmacy,Gastroenterology,Houston,AL
+1113,Specialist,Neurology,Los Angeles,IN
+1114,Lab,Radiology,Indianapolis,MA
+1115,Specialist,Neurology,Phoenix,LA
+1116,Lab,Dermatology,Indianapolis,FL
+1117,Specialist,General Surgery,Baltimore,CO
+1118,Specialist,Internal Medicine,Los Angeles,MI
+1119,Specialist,Orthopedics,Charlotte,MD
+1120,Lab,Gastroenterology,Indianapolis,AZ
+1121,Pharmacy,Cardiology,Philadelphia,WI
+1122,Pharmacy,Psychiatry,Detroit,MA
+1123,Clinic,Psychiatry,Los Angeles,OH
+1124,Hospital,Dermatology,Kansas City,NC
+1125,Hospital,Neurology,Los Angeles,MD
+1126,Specialist,Orthopedics,Chicago,GA
+1127,Clinic,Neurology,Columbus,OH
+1128,Specialist,Neurology,Phoenix,UT
+1129,Hospital,General Surgery,Detroit,MI
+1130,Pharmacy,Pediatrics,Los Angeles,MN
+1131,Clinic,Psychiatry,Detroit,NC
+1132,Clinic,Radiology,Columbus,OR
+1133,Hospital,Orthopedics,Seattle,LA
+1134,Hospital,Radiology,Houston,OR
+1135,Hospital,Radiology,Detroit,CT
+1136,Hospital,Gastroenterology,Newark,OH
+1137,Pharmacy,Dermatology,New York,MI
+1138,Lab,Pediatrics,Detroit,PA
+1139,Specialist,Oncology,Milwaukee,IL
+1140,Hospital,Pulmonology,Atlanta,WA
+1141,Pharmacy,Radiology,Charlotte,TN
+1142,Clinic,Endocrinology,Philadelphia,MN
+1143,Hospital,Gastroenterology,Charlotte,MN
+1144,Hospital,Oncology,Philadelphia,NJ
+1145,Specialist,Radiology,New York,OH
+1146,Pharmacy,Orthopedics,Nashville,UT
+1147,Lab,Oncology,Columbus,SC
+1148,Lab,Oncology,Indianapolis,TN
+1149,Hospital,Psychiatry,Indianapolis,TN
+1150,Pharmacy,Oncology,Houston,IN
+1151,Clinic,Pulmonology,Kansas City,IL
+1152,Hospital,Internal Medicine,Phoenix,CA
+1153,Hospital,Gastroenterology,Milwaukee,PA
+1154,Hospital,Gastroenterology,Boston,MI
+1155,Clinic,Orthopedics,New York,MI
+1156,Hospital,Neurology,Milwaukee,WA
+1157,Pharmacy,Pulmonology,Atlanta,VA
+1158,Lab,Pediatrics,Milwaukee,MO
+1159,Hospital,Internal Medicine,Kansas City,TN
+1160,Clinic,Neurology,Phoenix,SC
+1161,Pharmacy,Radiology,Seattle,WA
+1162,Hospital,Gastroenterology,Indianapolis,MI
+1163,Clinic,Neurology,Los Angeles,OR
+1164,Specialist,Neurology,Columbus,UT
+1165,Clinic,Endocrinology,Seattle,NJ
+1166,Hospital,Neurology,Richmond,NY
+1167,Specialist,Dermatology,Nashville,CT
+1168,Lab,Endocrinology,Baltimore,IN
+1169,Clinic,Gastroenterology,New York,LA
+1170,Hospital,Neurology,Indianapolis,TN
+1171,Ambulance,Neurology,Indianapolis,UT
+1172,Hospital,Cardiology,Phoenix,AZ
+1173,Ambulance,Internal Medicine,Houston,OK
+1174,Hospital,Psychiatry,Baltimore,TN
+1175,Hospital,Gastroenterology,Detroit,UT
+1176,Hospital,Endocrinology,Houston,CT
+1177,Clinic,Dermatology,Richmond,GA
+1178,Clinic,General Surgery,Miami,FL
+1179,Specialist,Pulmonology,Charlotte,TN
+1180,Pharmacy,General Surgery,Charlotte,NY
+1181,Hospital,General Surgery,Richmond,OR
+1182,Lab,Neurology,Milwaukee,PA
+1183,Hospital,Pediatrics,Houston,CO
+1184,Specialist,General Surgery,Seattle,TX
+1185,Hospital,Pediatrics,Baltimore,MA
+1186,Clinic,Psychiatry,Miami,CA
+1187,Clinic,Internal Medicine,Atlanta,VA
+1188,Clinic,Oncology,Charlotte,MI
+1189,Ambulance,Psychiatry,New York,PA
+1190,Hospital,Endocrinology,Philadelphia,OK
+1191,Hospital,Radiology,Phoenix,TN
+1192,Clinic,Neurology,Richmond,IN
+1193,Hospital,Gastroenterology,Boston,IN
+1194,Lab,Gastroenterology,New York,NY
+1195,Specialist,Neurology,Los Angeles,AL
+1196,Clinic,Internal Medicine,Columbus,MO
+1197,Hospital,Radiology,Indianapolis,LA
+1198,Hospital,Pediatrics,Indianapolis,NJ
+1199,Hospital,Gastroenterology,Boston,IL
+1200,Pharmacy,Oncology,Phoenix,TN
+1201,Hospital,Oncology,Newark,MN
+1202,Pharmacy,Dermatology,Kansas City,IL
+1203,Clinic,Gastroenterology,Kansas City,OR
+1204,Specialist,Oncology,Phoenix,NC
+1205,Hospital,Pulmonology,Phoenix,LA
+1206,Clinic,Oncology,Indianapolis,KY
+1207,Hospital,Dermatology,Detroit,LA
+1208,Hospital,Orthopedics,Columbus,GA
+1209,Hospital,Oncology,Indianapolis,SC
+1210,Specialist,Radiology,Philadelphia,OH
+1211,Hospital,Dermatology,Detroit,KY
+1212,Hospital,Endocrinology,Kansas City,AL
+1213,Pharmacy,Endocrinology,Indianapolis,AZ
+1214,Ambulance,Orthopedics,Kansas City,PA
+1215,Lab,Psychiatry,Newark,CO
+1216,Lab,Pediatrics,Kansas City,MO
+1217,Clinic,Internal Medicine,Columbus,AZ
+1218,Hospital,Oncology,Charlotte,UT
+1219,Hospital,Oncology,Boston,NY
+1220,Specialist,Cardiology,Chicago,CT
+1221,Pharmacy,General Surgery,Boston,IL
+1222,Hospital,Radiology,Nashville,OH
+1223,Specialist,Pediatrics,Houston,TN
+1224,Clinic,Oncology,New York,KY
+1225,Lab,Neurology,Kansas City,NY
+1226,Specialist,Pediatrics,Charlotte,TN
+1227,Hospital,Gastroenterology,Indianapolis,OR
+1228,Hospital,Gastroenterology,Columbus,NJ
+1229,Hospital,Cardiology,Nashville,MN
+1230,Specialist,Oncology,Kansas City,AZ
+1231,Hospital,Pulmonology,Kansas City,PA
+1232,Lab,Dermatology,Houston,WI
+1233,Hospital,Radiology,Richmond,OR
+1234,Pharmacy,Gastroenterology,Nashville,CO
+1235,Clinic,Psychiatry,Chicago,WI
+1236,Hospital,Endocrinology,Boston,AZ
+1237,Hospital,General Surgery,Seattle,SC
+1238,Pharmacy,General Surgery,New York,CO
+1239,Clinic,General Surgery,Milwaukee,IN
+1240,Clinic,Oncology,New York,CA
+1241,Specialist,Neurology,Los Angeles,OH
+1242,Hospital,Dermatology,Houston,OR
+1243,Pharmacy,Pediatrics,Richmond,AL
+1244,Ambulance,Psychiatry,Indianapolis,NY
+1245,Hospital,Radiology,Columbus,MO
+1246,Clinic,Oncology,Indianapolis,FL
+1247,Ambulance,Neurology,Newark,CA
+1248,Clinic,Neurology,Los Angeles,LA
+1249,Specialist,Endocrinology,Los Angeles,MI
+1250,Specialist,General Surgery,Milwaukee,UT
+1251,Pharmacy,Cardiology,New York,CA
+1252,Hospital,Internal Medicine,Charlotte,TN
+1253,Clinic,Orthopedics,Atlanta,OR
+1254,Lab,Oncology,Nashville,AZ
+1255,Hospital,Internal Medicine,Seattle,TN
+1256,Clinic,Oncology,Baltimore,GA
+1257,Hospital,Endocrinology,Kansas City,MN
+1258,Lab,Oncology,Charlotte,AL
+1259,Ambulance,Pediatrics,Houston,PA
+1260,Hospital,Orthopedics,Atlanta,NJ
+1261,Clinic,Gastroenterology,Charlotte,MN
+1262,Lab,Psychiatry,Chicago,MO
+1263,Lab,General Surgery,Philadelphia,PA
+1264,Hospital,Oncology,Newark,IL
+1265,Clinic,Endocrinology,Milwaukee,GA
+1266,Lab,Orthopedics,Chicago,VA
+1267,Hospital,Radiology,Nashville,LA
+1268,Lab,Orthopedics,Indianapolis,UT
+1269,Hospital,Pulmonology,Kansas City,UT
+1270,Specialist,Psychiatry,Newark,VA
+1271,Hospital,Orthopedics,Newark,MA
+1272,Hospital,Radiology,Phoenix,MD
+1273,Clinic,Internal Medicine,Detroit,PA
+1274,Hospital,Neurology,Houston,VA
+1275,Pharmacy,Cardiology,Los Angeles,SC
+1276,Clinic,Radiology,Milwaukee,MD
+1277,Ambulance,Radiology,Chicago,MO
+1278,Ambulance,Endocrinology,Philadelphia,NY
+1279,Hospital,Dermatology,New York,CO
+1280,Clinic,Oncology,Atlanta,SC
+1281,Hospital,Psychiatry,Chicago,CA
+1282,Clinic,General Surgery,Los Angeles,OH
+1283,Specialist,Psychiatry,Boston,VA
+1284,Hospital,Psychiatry,Phoenix,MD
+1285,Ambulance,Psychiatry,Newark,VA
+1286,Clinic,Pediatrics,Boston,IL
+1287,Specialist,General Surgery,Houston,SC
+1288,Hospital,Dermatology,Charlotte,MN
+1289,Hospital,General Surgery,Atlanta,AZ
+1290,Hospital,Cardiology,Kansas City,MA
+1291,Clinic,Endocrinology,Houston,NC
+1292,Clinic,Psychiatry,Columbus,FL
+1293,Hospital,Pediatrics,Milwaukee,OH
+1294,Specialist,Oncology,Richmond,CT
+1295,Hospital,Psychiatry,Indianapolis,MN
+1296,Hospital,Cardiology,New York,WA
+1297,Hospital,Orthopedics,Columbus,CA
+1298,Clinic,Internal Medicine,Richmond,KY
+1299,Specialist,Neurology,Indianapolis,MN
+1300,Pharmacy,Gastroenterology,Milwaukee,VA
+1301,Clinic,Gastroenterology,Milwaukee,NY
+1302,Clinic,General Surgery,Kansas City,AL
+1303,Ambulance,Psychiatry,Milwaukee,IN
+1304,Hospital,Psychiatry,Baltimore,WI
+1305,Specialist,Oncology,Kansas City,TN
+1306,Pharmacy,Pediatrics,Miami,IL
+1307,Specialist,Pediatrics,Indianapolis,OR
+1308,Pharmacy,Radiology,Chicago,OK
+1309,Hospital,Psychiatry,Baltimore,KY
+1310,Pharmacy,Cardiology,Richmond,MA
+1311,Pharmacy,Dermatology,Kansas City,LA
+1312,Pharmacy,Endocrinology,Detroit,CT
+1313,Pharmacy,Internal Medicine,Philadelphia,NC
+1314,Lab,Endocrinology,Indianapolis,WI
+1315,Pharmacy,Oncology,Kansas City,SC
+1316,Lab,Radiology,Charlotte,MN
+1317,Ambulance,Endocrinology,Houston,VA
+1318,Specialist,Psychiatry,Milwaukee,VA
+1319,Pharmacy,Internal Medicine,Boston,TX
+1320,Clinic,General Surgery,Phoenix,CO
+1321,Clinic,Psychiatry,Indianapolis,NY
+1322,Clinic,Psychiatry,Miami,CO
+1323,Specialist,Oncology,Atlanta,OH
+1324,Lab,Orthopedics,Los Angeles,WI
+1325,Specialist,Psychiatry,Boston,OK
+1326,Pharmacy,Pulmonology,Kansas City,OK
+1327,Clinic,Endocrinology,Baltimore,AZ
+1328,Hospital,Oncology,Charlotte,CO
+1329,Hospital,Orthopedics,Chicago,MD
+1330,Clinic,Psychiatry,Phoenix,MI
+1331,Specialist,Pulmonology,Chicago,WA
+1332,Clinic,Dermatology,Newark,OH
+1333,Clinic,General Surgery,Baltimore,PA
+1334,Clinic,Oncology,New York,IL
+1335,Lab,Dermatology,Miami,NJ
+1336,Lab,Psychiatry,Miami,AZ
+1337,Clinic,Gastroenterology,Charlotte,VA
+1338,Pharmacy,Dermatology,Detroit,OK
+1339,Specialist,Cardiology,Baltimore,TX
+1340,Hospital,Endocrinology,Richmond,GA
+1341,Hospital,Radiology,Phoenix,GA
+1342,Specialist,Gastroenterology,Los Angeles,TN
+1343,Hospital,Pediatrics,Atlanta,IN
+1344,Lab,Endocrinology,Chicago,NJ
+1345,Hospital,Endocrinology,Charlotte,OR
+1346,Lab,Endocrinology,Atlanta,MA
+1347,Pharmacy,Gastroenterology,Richmond,LA
+1348,Hospital,General Surgery,Baltimore,CT
+1349,Pharmacy,Orthopedics,Charlotte,SC
+1350,Hospital,Oncology,Miami,NC
+1351,Specialist,Oncology,Philadelphia,IL
+1352,Lab,Cardiology,Philadelphia,KY
+1353,Clinic,Cardiology,Baltimore,MO
+1354,Pharmacy,Neurology,Charlotte,MO
+1355,Pharmacy,Oncology,Boston,WA
+1356,Hospital,Pediatrics,Chicago,CA
+1357,Hospital,Pediatrics,Richmond,NJ
+1358,Pharmacy,Neurology,Seattle,NC
+1359,Hospital,Orthopedics,Seattle,MI
+1360,Hospital,Pulmonology,Charlotte,VA
+1361,Specialist,Radiology,Phoenix,SC
+1362,Lab,Neurology,New York,WA
+1363,Hospital,Internal Medicine,New York,MD
+1364,Clinic,Dermatology,Los Angeles,MI
+1365,Hospital,General Surgery,Miami,CT
+1366,Specialist,Oncology,Boston,CA
+1367,Pharmacy,Dermatology,Nashville,CO
+1368,Pharmacy,Internal Medicine,Chicago,NJ
+1369,Hospital,Orthopedics,Phoenix,LA
+1370,Specialist,Neurology,Miami,VA
+1371,Specialist,Radiology,Nashville,VA
+1372,Lab,Cardiology,Kansas City,OH
+1373,Hospital,Dermatology,Richmond,NC
+1374,Hospital,Psychiatry,Newark,IL
+1375,Pharmacy,Internal Medicine,Phoenix,MA
+1376,Hospital,General Surgery,Richmond,IL
+1377,Pharmacy,Orthopedics,Seattle,OH
+1378,Specialist,Orthopedics,Atlanta,OH
+1379,Lab,Pulmonology,Indianapolis,AL
+1380,Hospital,Pulmonology,Kansas City,WI
+1381,Hospital,Cardiology,Columbus,VA
+1382,Hospital,Psychiatry,Milwaukee,CA
+1383,Hospital,Psychiatry,Atlanta,CA
+1384,Pharmacy,Gastroenterology,Milwaukee,MI
+1385,Clinic,Endocrinology,Miami,KY
+1386,Pharmacy,Radiology,Richmond,OH
+1387,Hospital,Cardiology,Chicago,FL
+1388,Pharmacy,Cardiology,Boston,IN
+1389,Clinic,Neurology,Newark,OH
+1390,Clinic,General Surgery,Detroit,TN
+1391,Clinic,Internal Medicine,Nashville,CO
+1392,Hospital,Psychiatry,Richmond,MO
+1393,Clinic,General Surgery,Baltimore,IL
+1394,Clinic,Pediatrics,Baltimore,AL
+1395,Hospital,Gastroenterology,Chicago,TN
+1396,Hospital,Internal Medicine,Charlotte,AL
+1397,Clinic,Neurology,Columbus,CT
+1398,Clinic,Pulmonology,Houston,NC
+1399,Specialist,Psychiatry,Miami,CA
+1400,Clinic,Pulmonology,Baltimore,MI
+1401,Hospital,Dermatology,Los Angeles,NY
+1402,Clinic,Neurology,Nashville,KY
+1403,Hospital,Cardiology,Los Angeles,FL
+1404,Pharmacy,Pediatrics,New York,UT
+1405,Specialist,Internal Medicine,Boston,MI
+1406,Pharmacy,Gastroenterology,Nashville,NY
+1407,Clinic,Dermatology,Milwaukee,VA
+1408,Hospital,Internal Medicine,Houston,LA
+1409,Pharmacy,Dermatology,Philadelphia,OK
+1410,Hospital,Orthopedics,Detroit,WA
+1411,Pharmacy,Internal Medicine,Chicago,IL
+1412,Hospital,General Surgery,Detroit,FL
+1413,Specialist,Radiology,Boston,FL
+1414,Ambulance,Psychiatry,Newark,MN
+1415,Pharmacy,Radiology,Richmond,MN
+1416,Specialist,Pediatrics,Seattle,LA
+1417,Lab,Psychiatry,Los Angeles,CT
+1418,Clinic,Oncology,New York,OK
+1419,Hospital,General Surgery,Richmond,AZ
+1420,Clinic,Dermatology,Kansas City,MN
+1421,Clinic,Cardiology,Miami,UT
+1422,Hospital,Psychiatry,Boston,OH
+1423,Specialist,Neurology,New York,NY
+1424,Specialist,Radiology,Baltimore,MN
+1425,Lab,Pediatrics,Detroit,LA
+1426,Specialist,Orthopedics,Chicago,AZ
+1427,Clinic,Radiology,Los Angeles,PA
+1428,Hospital,Psychiatry,Columbus,AZ
+1429,Hospital,Oncology,New York,NC
+1430,Clinic,Endocrinology,Miami,MA
+1431,Lab,Neurology,Nashville,TN
+1432,Hospital,Pediatrics,Baltimore,TX
+1433,Specialist,Internal Medicine,Boston,LA
+1434,Hospital,Psychiatry,Milwaukee,KY
+1435,Hospital,Psychiatry,Seattle,VA
+1436,Hospital,Dermatology,Richmond,OR
+1437,Hospital,Internal Medicine,Kansas City,OK
+1438,Specialist,Neurology,Chicago,OH
+1439,Pharmacy,Dermatology,Kansas City,NJ
+1440,Clinic,Radiology,Los Angeles,UT
+1441,Hospital,Pulmonology,Philadelphia,CA
+1442,Specialist,Neurology,Philadelphia,MA
+1443,Hospital,General Surgery,Columbus,GA
+1444,Hospital,Radiology,Newark,GA
+1445,Hospital,Endocrinology,Chicago,CA
+1446,Hospital,Radiology,Charlotte,NC
+1447,Pharmacy,Pulmonology,Philadelphia,AZ
+1448,Specialist,Radiology,Seattle,CT
+1449,Specialist,Endocrinology,Columbus,FL
+1450,Pharmacy,Radiology,Seattle,TX
+1451,Lab,Pulmonology,New York,AZ
+1452,Clinic,Psychiatry,Houston,MN
+1453,Specialist,Radiology,New York,IL
+1454,Clinic,General Surgery,Newark,WA
+1455,Pharmacy,Internal Medicine,Richmond,MN
+1456,Clinic,General Surgery,Milwaukee,NC
+1457,Clinic,Endocrinology,Detroit,TX
+1458,Specialist,General Surgery,Baltimore,OK
+1459,Clinic,Internal Medicine,Phoenix,WI
+1460,Hospital,Orthopedics,Charlotte,KY
+1461,Hospital,Endocrinology,Indianapolis,MN
+1462,Lab,Endocrinology,Nashville,CA
+1463,Lab,Gastroenterology,New York,WA
+1464,Hospital,Cardiology,Nashville,AZ
+1465,Clinic,Internal Medicine,Houston,MD
+1466,Ambulance,Internal Medicine,Houston,AL
+1467,Hospital,Dermatology,Los Angeles,TX
+1468,Hospital,Cardiology,Kansas City,WI
+1469,Pharmacy,Pulmonology,Chicago,TN
+1470,Pharmacy,Oncology,Seattle,AL
+1471,Lab,Cardiology,Indianapolis,GA
+1472,Pharmacy,Orthopedics,Seattle,NC
+1473,Clinic,Radiology,Kansas City,IL
+1474,Hospital,Cardiology,Houston,MI
+1475,Specialist,Pediatrics,New York,CA
+1476,Hospital,Oncology,Seattle,NJ
+1477,Hospital,Orthopedics,Richmond,IL
+1478,Pharmacy,General Surgery,Nashville,AL
+1479,Specialist,Gastroenterology,Richmond,MI
+1480,Hospital,Psychiatry,Boston,NC
+1481,Ambulance,Dermatology,Philadelphia,NJ
+1482,Clinic,Orthopedics,Phoenix,AL
+1483,Clinic,Oncology,Baltimore,OK
+1484,Clinic,Internal Medicine,Indianapolis,SC
+1485,Hospital,Radiology,Boston,MA
+1486,Hospital,Psychiatry,Charlotte,TN
+1487,Specialist,Radiology,Los Angeles,CT
+1488,Hospital,Orthopedics,Los Angeles,UT
+1489,Specialist,Radiology,New York,PA
+1490,Clinic,Endocrinology,Chicago,CA
+1491,Pharmacy,Oncology,Baltimore,KY
+1492,Hospital,Radiology,Detroit,WA
+1493,Hospital,General Surgery,Philadelphia,MD
+1494,Ambulance,Orthopedics,Newark,IN
+1495,Hospital,Psychiatry,Detroit,KY
+1496,Clinic,Radiology,Baltimore,VA
+1497,Specialist,General Surgery,Charlotte,TX
+1498,Clinic,Neurology,New York,WA
+1499,Ambulance,Internal Medicine,Columbus,MO
+1500,Specialist,Internal Medicine,Philadelphia,IN
+1501,Pharmacy,Pulmonology,Nashville,CA
+1502,Clinic,Endocrinology,Phoenix,KY
+1503,Hospital,Dermatology,Los Angeles,OR
+1504,Hospital,Oncology,Seattle,PA
+1505,Clinic,Pulmonology,New York,MA
+1506,Clinic,Pulmonology,Miami,OH
+1507,Ambulance,General Surgery,Baltimore,CA
+1508,Specialist,Neurology,Miami,NC
+1509,Pharmacy,Psychiatry,Columbus,AL
+1510,Hospital,Pediatrics,New York,AZ
+1511,Hospital,Gastroenterology,Miami,MA
+1512,Clinic,Pediatrics,Baltimore,OH
+1513,Hospital,Oncology,Miami,MA
+1514,Clinic,Dermatology,Richmond,CT
+1515,Clinic,Neurology,Los Angeles,OK
+1516,Hospital,Dermatology,Atlanta,SC
+1517,Hospital,Orthopedics,Milwaukee,WI
+1518,Specialist,General Surgery,Indianapolis,PA
+1519,Clinic,Pediatrics,Kansas City,PA
+1520,Lab,Oncology,Detroit,CO
+1521,Hospital,Dermatology,New York,FL
+1522,Lab,Oncology,Boston,TX
+1523,Specialist,Internal Medicine,Miami,PA
+1524,Hospital,Orthopedics,Kansas City,WA
+1525,Hospital,Endocrinology,Columbus,TX
+1526,Clinic,Gastroenterology,Charlotte,GA
+1527,Pharmacy,Gastroenterology,Newark,AL
+1528,Clinic,Pediatrics,Miami,MN
+1529,Pharmacy,Orthopedics,Chicago,OH
+1530,Lab,Dermatology,Kansas City,MD
+1531,Ambulance,Pulmonology,Newark,NC
+1532,Clinic,Neurology,Richmond,CA
+1533,Hospital,Internal Medicine,Boston,MN
+1534,Clinic,Orthopedics,Miami,CT
+1535,Lab,Radiology,Phoenix,OK
+1536,Specialist,Radiology,Chicago,MI
+1537,Clinic,Cardiology,Charlotte,NC
+1538,Hospital,Endocrinology,Columbus,LA
+1539,Lab,Gastroenterology,Miami,NC
+1540,Lab,Dermatology,Indianapolis,GA
+1541,Specialist,Orthopedics,Indianapolis,CT
+1542,Specialist,Pediatrics,Phoenix,CA
+1543,Clinic,Endocrinology,Richmond,NY
+1544,Hospital,Psychiatry,Seattle,SC
+1545,Lab,Internal Medicine,Richmond,AZ
+1546,Pharmacy,Cardiology,Boston,AZ
+1547,Lab,Radiology,Richmond,IN
+1548,Specialist,Radiology,Richmond,MI
+1549,Specialist,Cardiology,Newark,WA
+1550,Specialist,General Surgery,Kansas City,MO
+1551,Hospital,Radiology,Milwaukee,KY
+1552,Clinic,Pulmonology,Baltimore,FL
+1553,Clinic,Oncology,New York,GA
+1554,Hospital,Endocrinology,Los Angeles,VA
+1555,Pharmacy,Pulmonology,Miami,MD
+1556,Hospital,Internal Medicine,Philadelphia,NJ
+1557,Hospital,Gastroenterology,New York,CO
+1558,Hospital,Gastroenterology,Chicago,CO
+1559,Hospital,Neurology,Seattle,MI
+1560,Hospital,Endocrinology,Los Angeles,WI
+1561,Specialist,Internal Medicine,Detroit,TN
+1562,Hospital,Orthopedics,New York,MO
+1563,Lab,Oncology,Atlanta,CA
+1564,Lab,Orthopedics,New York,IL
+1565,Hospital,Internal Medicine,Baltimore,AZ
+1566,Hospital,Pediatrics,Newark,KY
+1567,Clinic,Dermatology,Nashville,CT
+1568,Lab,Pulmonology,Miami,TN
+1569,Clinic,Cardiology,Milwaukee,AZ
+1570,Specialist,Gastroenterology,Miami,NJ
+1571,Hospital,Neurology,Philadelphia,MN
+1572,Pharmacy,General Surgery,Seattle,OR
+1573,Specialist,Endocrinology,Charlotte,MD
+1574,Clinic,Internal Medicine,Phoenix,MA
+1575,Pharmacy,Gastroenterology,Seattle,NC
+1576,Clinic,Cardiology,Baltimore,AZ
+1577,Hospital,Internal Medicine,Newark,NC
+1578,Clinic,Pediatrics,Philadelphia,CT
+1579,Hospital,Pediatrics,Los Angeles,FL
+1580,Clinic,Pediatrics,Kansas City,NY
+1581,Hospital,Orthopedics,Phoenix,MO
+1582,Pharmacy,General Surgery,Newark,UT
+1583,Hospital,Internal Medicine,Charlotte,MI
+1584,Specialist,Radiology,Atlanta,OH
+1585,Clinic,Psychiatry,Richmond,NY
+1586,Hospital,Cardiology,Richmond,MO
+1587,Hospital,Psychiatry,Seattle,TN
+1588,Pharmacy,Endocrinology,Houston,AZ
+1589,Specialist,Pulmonology,Charlotte,GA
+1590,Hospital,Internal Medicine,Nashville,CT
+1591,Clinic,Gastroenterology,Nashville,NC
+1592,Pharmacy,Oncology,Baltimore,PA
+1593,Hospital,Gastroenterology,Phoenix,LA
+1594,Ambulance,Oncology,Philadelphia,MD
+1595,Hospital,Endocrinology,New York,WI
+1596,Clinic,Orthopedics,Miami,OR
+1597,Pharmacy,Pulmonology,Indianapolis,OH
+1598,Clinic,Gastroenterology,Indianapolis,NJ
+1599,Hospital,General Surgery,Kansas City,PA
+1600,Hospital,Pulmonology,Newark,LA
+1601,Clinic,Orthopedics,Indianapolis,KY
+1602,Hospital,Psychiatry,Phoenix,MD
+1603,Lab,Neurology,Miami,TN
+1604,Pharmacy,General Surgery,Baltimore,KY
+1605,Ambulance,Dermatology,Miami,WI
+1606,Clinic,General Surgery,Newark,GA
+1607,Hospital,Orthopedics,Indianapolis,WI
+1608,Specialist,General Surgery,Chicago,CO
+1609,Specialist,Pediatrics,Houston,IL
+1610,Hospital,Orthopedics,Houston,OK
+1611,Hospital,Dermatology,Nashville,LA
+1612,Pharmacy,Dermatology,Chicago,AL
+1613,Ambulance,Endocrinology,Nashville,OK
+1614,Lab,Oncology,Newark,OK
+1615,Hospital,General Surgery,Los Angeles,KY
+1616,Specialist,Radiology,Boston,OK
+1617,Specialist,Orthopedics,Baltimore,WI
+1618,Lab,Neurology,Columbus,WI
+1619,Lab,Neurology,Newark,FL
+1620,Lab,General Surgery,Baltimore,AL
+1621,Hospital,Pediatrics,Charlotte,WI
+1622,Ambulance,General Surgery,New York,OK
+1623,Clinic,Oncology,Chicago,VA
+1624,Clinic,General Surgery,Detroit,TX
+1625,Hospital,Endocrinology,New York,OK
+1626,Hospital,Endocrinology,Atlanta,SC
+1627,Hospital,General Surgery,Richmond,OR
+1628,Pharmacy,Endocrinology,Seattle,VA
+1629,Specialist,Neurology,Nashville,NC
+1630,Hospital,Neurology,Charlotte,FL
+1631,Ambulance,Oncology,Los Angeles,WI
+1632,Hospital,General Surgery,Milwaukee,IL
+1633,Clinic,General Surgery,Los Angeles,KY
+1634,Specialist,Pediatrics,Atlanta,IN
+1635,Specialist,Pulmonology,Houston,AZ
+1636,Specialist,Oncology,Kansas City,FL
+1637,Clinic,Orthopedics,Kansas City,PA
+1638,Hospital,General Surgery,Miami,OH
+1639,Hospital,Endocrinology,Newark,CT
+1640,Clinic,Pediatrics,Miami,MI
+1641,Pharmacy,Oncology,Phoenix,TX
+1642,Specialist,Gastroenterology,Houston,OR
+1643,Pharmacy,Radiology,Boston,NC
+1644,Clinic,Pulmonology,Miami,CA
+1645,Lab,Dermatology,Baltimore,UT
+1646,Clinic,Orthopedics,Detroit,NY
+1647,Clinic,Endocrinology,Los Angeles,VA
+1648,Clinic,Dermatology,Detroit,PA
+1649,Specialist,Dermatology,Philadelphia,MN
+1650,Pharmacy,Oncology,Chicago,NC
+1651,Clinic,Pediatrics,Baltimore,NJ
+1652,Clinic,Radiology,Kansas City,SC
+1653,Hospital,General Surgery,Atlanta,SC
+1654,Hospital,Dermatology,Baltimore,MI
+1655,Hospital,Dermatology,Phoenix,AZ
+1656,Lab,Dermatology,Newark,AZ
+1657,Hospital,Endocrinology,Chicago,TN
+1658,Specialist,Pulmonology,Nashville,MA
+1659,Ambulance,Neurology,New York,VA
+1660,Lab,Neurology,Milwaukee,CA
+1661,Specialist,Psychiatry,Phoenix,CT
+1662,Specialist,Internal Medicine,Charlotte,FL
+1663,Ambulance,Neurology,Philadelphia,CT
+1664,Pharmacy,Gastroenterology,Atlanta,TN
+1665,Hospital,General Surgery,New York,OR
+1666,Pharmacy,Neurology,Phoenix,MD
+1667,Pharmacy,Gastroenterology,New York,MA
+1668,Hospital,Gastroenterology,Charlotte,AZ
+1669,Pharmacy,Neurology,Seattle,TN
+1670,Lab,Cardiology,Houston,GA
+1671,Hospital,Pediatrics,Baltimore,MN
+1672,Specialist,Pulmonology,Baltimore,IL
+1673,Pharmacy,Neurology,New York,IL
+1674,Clinic,Radiology,Baltimore,CT
+1675,Clinic,General Surgery,Houston,UT
+1676,Lab,Pediatrics,Los Angeles,NY
+1677,Specialist,Psychiatry,Los Angeles,IL
+1678,Hospital,Endocrinology,Philadelphia,IL
+1679,Clinic,General Surgery,Baltimore,NJ
+1680,Lab,Pulmonology,Columbus,OK
+1681,Specialist,Orthopedics,Newark,AZ
+1682,Ambulance,Psychiatry,Milwaukee,TX
+1683,Clinic,Pulmonology,Nashville,MI
+1684,Hospital,Neurology,Columbus,TN
+1685,Clinic,Gastroenterology,Houston,KY
+1686,Lab,Endocrinology,New York,WI
+1687,Hospital,Neurology,Nashville,NJ
+1688,Clinic,Neurology,Houston,IN
+1689,Hospital,Psychiatry,Boston,WI
+1690,Clinic,Internal Medicine,Boston,NJ
+1691,Pharmacy,Gastroenterology,Baltimore,IN
+1692,Clinic,Pediatrics,Seattle,AZ
+1693,Lab,Gastroenterology,Richmond,SC
+1694,Specialist,Gastroenterology,Newark,GA
+1695,Lab,Internal Medicine,Kansas City,WI
+1696,Hospital,Gastroenterology,Charlotte,SC
+1697,Ambulance,Oncology,Houston,PA
+1698,Specialist,Gastroenterology,Milwaukee,WI
+1699,Hospital,Internal Medicine,Kansas City,MD
+1700,Clinic,Psychiatry,Miami,KY
+1701,Hospital,Orthopedics,Newark,MN
+1702,Hospital,Pulmonology,Newark,TN
+1703,Pharmacy,Gastroenterology,Miami,LA
+1704,Clinic,Pediatrics,Houston,SC
+1705,Hospital,General Surgery,Phoenix,WI
+1706,Specialist,Pulmonology,Nashville,KY
+1707,Hospital,Internal Medicine,Houston,MD
+1708,Specialist,Gastroenterology,Newark,NJ
+1709,Specialist,Psychiatry,Los Angeles,IN
+1710,Pharmacy,Oncology,Newark,MN
+1711,Hospital,Radiology,Miami,FL
+1712,Hospital,Orthopedics,Newark,FL
+1713,Lab,Orthopedics,Baltimore,NC
+1714,Hospital,Dermatology,Baltimore,TN
+1715,Hospital,Endocrinology,Houston,CA
+1716,Pharmacy,Cardiology,Detroit,NC
+1717,Clinic,Cardiology,Seattle,OK
+1718,Specialist,Pediatrics,Newark,OR
+1719,Clinic,Cardiology,Phoenix,NJ
+1720,Clinic,Cardiology,Philadelphia,SC
+1721,Hospital,General Surgery,Atlanta,NC
+1722,Pharmacy,Psychiatry,Nashville,TX
+1723,Lab,Endocrinology,Charlotte,WI
+1724,Hospital,Endocrinology,Houston,GA
+1725,Specialist,General Surgery,Miami,IN
+1726,Pharmacy,Dermatology,Miami,MD
+1727,Clinic,Gastroenterology,Houston,KY
+1728,Specialist,Dermatology,Baltimore,CA
+1729,Clinic,Neurology,Phoenix,MO
+1730,Hospital,Cardiology,Columbus,CA
+1731,Clinic,Neurology,Los Angeles,NY
+1732,Ambulance,Dermatology,Philadelphia,WI
+1733,Hospital,Gastroenterology,Richmond,MO
+1734,Hospital,Dermatology,Indianapolis,WA
+1735,Clinic,Psychiatry,Baltimore,FL
+1736,Lab,Internal Medicine,Atlanta,GA
+1737,Specialist,Radiology,Milwaukee,WI
+1738,Hospital,Endocrinology,Richmond,IL
+1739,Specialist,Neurology,Phoenix,LA
+1740,Clinic,Pulmonology,Chicago,TX
+1741,Ambulance,Pulmonology,Boston,NC
+1742,Pharmacy,Internal Medicine,Baltimore,CO
+1743,Clinic,Dermatology,Los Angeles,OH
+1744,Pharmacy,Pediatrics,Milwaukee,TN
+1745,Hospital,Psychiatry,Indianapolis,TX
+1746,Ambulance,Oncology,Houston,MA
+1747,Specialist,Neurology,Nashville,FL
+1748,Specialist,Psychiatry,Milwaukee,CA
+1749,Pharmacy,General Surgery,Houston,PA
+1750,Hospital,General Surgery,Chicago,MD
+1751,Pharmacy,Psychiatry,Chicago,SC
+1752,Clinic,Internal Medicine,Charlotte,CA
+1753,Hospital,General Surgery,New York,MA
+1754,Pharmacy,Dermatology,Chicago,CA
+1755,Hospital,Oncology,Phoenix,NJ
+1756,Clinic,Dermatology,Atlanta,CA
+1757,Clinic,Dermatology,Seattle,OH
+1758,Pharmacy,Neurology,Atlanta,KY
+1759,Clinic,Radiology,Boston,SC
+1760,Lab,Gastroenterology,Richmond,NC
+1761,Hospital,Neurology,Columbus,CT
+1762,Hospital,General Surgery,Newark,CT
+1763,Hospital,Neurology,Indianapolis,MI
+1764,Hospital,Radiology,Boston,MA
+1765,Hospital,Gastroenterology,Newark,OH
+1766,Specialist,Oncology,Charlotte,CT
+1767,Hospital,Neurology,Los Angeles,UT
+1768,Specialist,Radiology,Los Angeles,MN
+1769,Hospital,Psychiatry,Seattle,CT
+1770,Hospital,Pediatrics,Detroit,MO
+1771,Hospital,Neurology,Los Angeles,KY
+1772,Pharmacy,Psychiatry,Newark,NY
+1773,Pharmacy,Internal Medicine,Milwaukee,IN
+1774,Pharmacy,Neurology,Miami,CO
+1775,Lab,Gastroenterology,Richmond,NJ
+1776,Hospital,Radiology,Phoenix,AL
+1777,Ambulance,Oncology,Detroit,MN
+1778,Pharmacy,Pulmonology,Boston,UT
+1779,Pharmacy,Radiology,Nashville,OR
+1780,Clinic,Psychiatry,Kansas City,IL
+1781,Hospital,Endocrinology,Nashville,TX
+1782,Clinic,Oncology,Seattle,MO
+1783,Specialist,Orthopedics,Philadelphia,WI
+1784,Lab,Pulmonology,Nashville,NJ
+1785,Hospital,Internal Medicine,Phoenix,OH
+1786,Specialist,Dermatology,Charlotte,TN
+1787,Hospital,Psychiatry,Miami,FL
+1788,Specialist,Cardiology,Richmond,OK
+1789,Specialist,Neurology,Los Angeles,TX
+1790,Clinic,Cardiology,Charlotte,IN
+1791,Hospital,Pulmonology,Philadelphia,NJ
+1792,Specialist,Pediatrics,Houston,MN
+1793,Clinic,Oncology,Richmond,PA
+1794,Clinic,Internal Medicine,Atlanta,MO
+1795,Hospital,Neurology,Boston,CO
+1796,Pharmacy,Pulmonology,Chicago,MA
+1797,Hospital,Oncology,Detroit,NC
+1798,Clinic,Oncology,Charlotte,MN
+1799,Pharmacy,Oncology,Los Angeles,CA
+1800,Hospital,Radiology,Charlotte,AL
+1801,Pharmacy,Psychiatry,Charlotte,OR
+1802,Pharmacy,Pulmonology,Houston,NC
+1803,Hospital,Endocrinology,Los Angeles,NJ
+1804,Clinic,Oncology,Houston,TX
+1805,Clinic,Endocrinology,Columbus,OK
+1806,Specialist,Neurology,Atlanta,SC
+1807,Specialist,Gastroenterology,New York,NY
+1808,Clinic,Cardiology,Detroit,GA
+1809,Hospital,Pulmonology,Boston,NY
+1810,Hospital,Orthopedics,Columbus,MA
+1811,Hospital,Oncology,Charlotte,IN
+1812,Specialist,Oncology,Philadelphia,OK
+1813,Hospital,Neurology,Seattle,MD
+1814,Specialist,Internal Medicine,Miami,VA
+1815,Clinic,Endocrinology,Kansas City,WI
+1816,Specialist,Dermatology,Chicago,LA
+1817,Hospital,General Surgery,Charlotte,FL
+1818,Clinic,Endocrinology,Philadelphia,MD
+1819,Clinic,Endocrinology,Richmond,MD
+1820,Clinic,Oncology,Phoenix,PA
+1821,Lab,Endocrinology,Phoenix,FL
+1822,Clinic,Endocrinology,Columbus,LA
+1823,Pharmacy,Pediatrics,Baltimore,VA
+1824,Clinic,Cardiology,Newark,CT
+1825,Hospital,Neurology,Phoenix,NC
+1826,Specialist,Neurology,Newark,MI
+1827,Pharmacy,Oncology,Newark,FL
+1828,Hospital,Cardiology,Houston,KY
+1829,Hospital,Gastroenterology,Phoenix,KY
+1830,Hospital,Oncology,Richmond,SC
+1831,Pharmacy,Oncology,Phoenix,NC
+1832,Hospital,Dermatology,Indianapolis,TN
+1833,Clinic,Internal Medicine,Phoenix,UT
+1834,Pharmacy,Radiology,New York,NJ
+1835,Hospital,Neurology,Charlotte,SC
+1836,Pharmacy,Radiology,Houston,KY
+1837,Lab,Cardiology,New York,IN
+1838,Hospital,Dermatology,New York,VA
+1839,Ambulance,Radiology,Houston,GA
+1840,Pharmacy,Pediatrics,Miami,VA
+1841,Pharmacy,Psychiatry,Nashville,FL
+1842,Specialist,Radiology,Detroit,UT
+1843,Hospital,Cardiology,Richmond,MA
+1844,Clinic,Pediatrics,Phoenix,FL
+1845,Hospital,Pulmonology,Kansas City,KY
+1846,Specialist,Orthopedics,Charlotte,CT
+1847,Ambulance,Radiology,Nashville,WI
+1848,Hospital,General Surgery,Chicago,PA
+1849,Lab,Gastroenterology,Chicago,PA
+1850,Hospital,Gastroenterology,Milwaukee,MO
+1851,Hospital,Psychiatry,Indianapolis,OK
+1852,Clinic,Oncology,Boston,OK
+1853,Pharmacy,Radiology,Boston,MD
+1854,Clinic,General Surgery,Miami,MN
+1855,Ambulance,Internal Medicine,Richmond,AL
+1856,Lab,Pulmonology,Boston,SC
+1857,Ambulance,Psychiatry,Miami,VA
+1858,Hospital,Orthopedics,Milwaukee,GA
+1859,Ambulance,Gastroenterology,Newark,IN
+1860,Hospital,General Surgery,Los Angeles,NJ
+1861,Specialist,Pediatrics,Newark,TX
+1862,Hospital,Psychiatry,Baltimore,AZ
+1863,Hospital,Radiology,New York,AL
+1864,Hospital,Endocrinology,New York,MN
+1865,Hospital,Neurology,Detroit,PA
+1866,Lab,Psychiatry,Kansas City,FL
+1867,Lab,General Surgery,Boston,OK
+1868,Clinic,Dermatology,Miami,OR
+1869,Lab,Endocrinology,Baltimore,MD
+1870,Specialist,Pulmonology,Houston,MI
+1871,Specialist,Pulmonology,Charlotte,AL
+1872,Hospital,Dermatology,Chicago,NY
+1873,Hospital,Psychiatry,New York,AL
+1874,Hospital,Internal Medicine,Charlotte,VA
+1875,Clinic,Endocrinology,Newark,CA
+1876,Hospital,Dermatology,Charlotte,CO
+1877,Hospital,General Surgery,Chicago,MD
+1878,Pharmacy,Radiology,Chicago,OK
+1879,Ambulance,Endocrinology,Boston,NC
+1880,Specialist,Pediatrics,Columbus,MN
+1881,Clinic,Gastroenterology,Chicago,WI
+1882,Clinic,Psychiatry,New York,VA
+1883,Hospital,Dermatology,Chicago,TN
+1884,Hospital,Pulmonology,Milwaukee,MA
+1885,Ambulance,Internal Medicine,Chicago,IL
+1886,Hospital,Dermatology,Houston,NJ
+1887,Specialist,Pulmonology,Seattle,KY
+1888,Pharmacy,Pulmonology,Atlanta,VA
+1889,Pharmacy,General Surgery,Detroit,NC
+1890,Specialist,Gastroenterology,Milwaukee,KY
+1891,Specialist,Radiology,Houston,MO
+1892,Clinic,Gastroenterology,Newark,OK
+1893,Specialist,Orthopedics,Atlanta,MA
+1894,Lab,Endocrinology,Milwaukee,VA
+1895,Pharmacy,Neurology,Miami,NJ
+1896,Specialist,Radiology,Newark,TN
+1897,Hospital,Pediatrics,Boston,AL
+1898,Hospital,Cardiology,Baltimore,TX
+1899,Clinic,General Surgery,Philadelphia,TN
+1900,Clinic,Pulmonology,Milwaukee,CA
+1901,Specialist,Orthopedics,Seattle,CT
+1902,Hospital,General Surgery,Boston,NC
+1903,Lab,Radiology,Chicago,NJ
+1904,Hospital,Pediatrics,Boston,KY
+1905,Specialist,Pulmonology,Houston,AZ
+1906,Hospital,Neurology,Charlotte,MN
+1907,Specialist,Cardiology,Kansas City,OR
+1908,Pharmacy,Pulmonology,Columbus,CO
+1909,Hospital,Endocrinology,Atlanta,FL
+1910,Clinic,Internal Medicine,Philadelphia,NC
+1911,Pharmacy,Pulmonology,Indianapolis,FL
+1912,Clinic,Pulmonology,Indianapolis,SC
+1913,Lab,Radiology,Atlanta,LA
+1914,Pharmacy,General Surgery,Philadelphia,CA
+1915,Hospital,Pediatrics,Boston,MO
+1916,Clinic,Internal Medicine,Baltimore,MO
+1917,Lab,Endocrinology,Miami,FL
+1918,Hospital,Dermatology,Richmond,OR
+1919,Pharmacy,Gastroenterology,Philadelphia,AL
+1920,Hospital,Cardiology,Houston,AZ
+1921,Clinic,Neurology,Chicago,FL
+1922,Lab,Cardiology,Phoenix,TX
+1923,Lab,Pulmonology,Nashville,IL
+1924,Hospital,Neurology,Los Angeles,IN
+1925,Pharmacy,Pediatrics,Miami,CO
+1926,Clinic,Cardiology,Columbus,IL
+1927,Pharmacy,Cardiology,Milwaukee,CA
+1928,Lab,General Surgery,Kansas City,LA
+1929,Hospital,Oncology,Atlanta,MA
+1930,Hospital,Pediatrics,Kansas City,SC
+1931,Specialist,Oncology,Miami,NY
+1932,Ambulance,Radiology,Detroit,SC
+1933,Lab,Radiology,Houston,CT
+1934,Hospital,Neurology,Atlanta,IL
+1935,Clinic,Psychiatry,Atlanta,LA
+1936,Hospital,Psychiatry,Milwaukee,VA
+1937,Pharmacy,General Surgery,Charlotte,GA
+1938,Clinic,Gastroenterology,Nashville,MO
+1939,Ambulance,Endocrinology,Indianapolis,CA
+1940,Hospital,Gastroenterology,Philadelphia,MI
+1941,Pharmacy,Internal Medicine,New York,SC
+1942,Hospital,Dermatology,Philadelphia,CT
+1943,Specialist,Neurology,Boston,NY
+1944,Specialist,Neurology,Chicago,IL
+1945,Hospital,Internal Medicine,Milwaukee,PA
+1946,Pharmacy,Internal Medicine,Los Angeles,MN
+1947,Hospital,Dermatology,Detroit,CT
+1948,Pharmacy,Pediatrics,Charlotte,CT
+1949,Hospital,Oncology,New York,LA
+1950,Clinic,Orthopedics,Miami,TN
+1951,Hospital,General Surgery,New York,IN
+1952,Lab,Dermatology,Columbus,TX
+1953,Specialist,Pulmonology,Seattle,AZ
+1954,Hospital,Internal Medicine,Chicago,CA
+1955,Pharmacy,Internal Medicine,Milwaukee,NC
+1956,Hospital,General Surgery,Indianapolis,UT
+1957,Ambulance,Cardiology,Milwaukee,VA
+1958,Clinic,Pulmonology,Phoenix,IL
+1959,Hospital,Dermatology,Chicago,CO
+1960,Hospital,Radiology,Houston,CT
+1961,Hospital,Neurology,Miami,OR
+1962,Specialist,Psychiatry,Boston,NY
+1963,Specialist,Dermatology,Atlanta,CA
+1964,Hospital,Psychiatry,New York,TX
+1965,Hospital,Radiology,Los Angeles,CO
+1966,Hospital,Oncology,Baltimore,FL
+1967,Lab,Neurology,Milwaukee,MO
+1968,Hospital,Psychiatry,Nashville,FL
+1969,Clinic,Endocrinology,Indianapolis,IN
+1970,Clinic,Endocrinology,Baltimore,OH
+1971,Specialist,Gastroenterology,Kansas City,MO
+1972,Clinic,Orthopedics,Newark,AZ
+1973,Hospital,Neurology,Chicago,MI
+1974,Hospital,Radiology,Philadelphia,IL
+1975,Specialist,Radiology,Phoenix,TX
+1976,Hospital,Neurology,Miami,MO
+1977,Clinic,Oncology,Miami,WI
+1978,Specialist,Internal Medicine,Milwaukee,IN
+1979,Hospital,Internal Medicine,Seattle,IL
+1980,Hospital,Radiology,Indianapolis,AZ
+1981,Pharmacy,Oncology,Philadelphia,MA
+1982,Pharmacy,Gastroenterology,Columbus,CO
+1983,Hospital,Gastroenterology,Indianapolis,NJ
+1984,Pharmacy,Pulmonology,Baltimore,TN
+1985,Ambulance,Gastroenterology,Richmond,VA
+1986,Ambulance,Neurology,Miami,WI
+1987,Pharmacy,Endocrinology,Columbus,IL
+1988,Specialist,Radiology,Miami,WI
+1989,Specialist,Pulmonology,Miami,NY
+1990,Specialist,Pediatrics,Detroit,UT
+1991,Ambulance,Oncology,Phoenix,KY
+1992,Hospital,Cardiology,Boston,AZ
+1993,Hospital,Gastroenterology,Atlanta,NC
+1994,Clinic,Internal Medicine,Seattle,GA
+1995,Pharmacy,Internal Medicine,Columbus,WI
+1996,Pharmacy,Internal Medicine,Baltimore,AL
+1997,Hospital,Pulmonology,Chicago,TN
+1998,Hospital,Orthopedics,Miami,CA
+1999,Clinic,Psychiatry,Milwaukee,NY
+2000,Hospital,General Surgery,Los Angeles,CT
+2001,Ambulance,Pulmonology,Nashville,TX
+2002,Specialist,Oncology,Los Angeles,FL
+2003,Pharmacy,Orthopedics,Seattle,TX
+2004,Clinic,Psychiatry,Richmond,UT
+2005,Hospital,General Surgery,Kansas City,CT
+2006,Hospital,Cardiology,Richmond,MD
+2007,Lab,Radiology,Richmond,AZ
+2008,Hospital,Internal Medicine,Seattle,IL
+2009,Specialist,Dermatology,Newark,CT
+2010,Hospital,Dermatology,Houston,MA
+2011,Ambulance,Endocrinology,Boston,UT
+2012,Pharmacy,Psychiatry,Los Angeles,MN
+2013,Hospital,Gastroenterology,Houston,PA
+2014,Hospital,General Surgery,Charlotte,SC
+2015,Hospital,Neurology,New York,SC
+2016,Clinic,Endocrinology,Nashville,MO
+2017,Lab,Internal Medicine,Phoenix,MD
+2018,Hospital,Oncology,Richmond,OK
+2019,Pharmacy,Gastroenterology,Columbus,MN
+2020,Hospital,Cardiology,Kansas City,AL
+2021,Hospital,Dermatology,Boston,LA
+2022,Hospital,Neurology,Columbus,SC
+2023,Hospital,Dermatology,Los Angeles,OH
+2024,Ambulance,Oncology,Atlanta,MI
+2025,Lab,Endocrinology,Seattle,WA
+2026,Clinic,Cardiology,Charlotte,LA
+2027,Hospital,Gastroenterology,Nashville,PA
+2028,Specialist,Pulmonology,Phoenix,IN
+2029,Specialist,General Surgery,Houston,CO
+2030,Hospital,Pediatrics,Phoenix,UT
+2031,Clinic,Cardiology,Miami,AL
+2032,Clinic,General Surgery,Seattle,MO
+2033,Hospital,Cardiology,Detroit,FL
+2034,Specialist,Dermatology,Newark,VA
+2035,Hospital,Radiology,Milwaukee,MO
+2036,Clinic,Psychiatry,Indianapolis,CA
+2037,Specialist,Neurology,Columbus,MA
+2038,Lab,Internal Medicine,Columbus,MN
+2039,Hospital,Oncology,New York,IN
+2040,Hospital,General Surgery,Richmond,AZ
+2041,Hospital,Pulmonology,Charlotte,CA
+2042,Specialist,Radiology,Phoenix,MI
+2043,Ambulance,Pediatrics,Houston,NJ
+2044,Hospital,Neurology,Philadelphia,MI
+2045,Ambulance,Psychiatry,Newark,NY
+2046,Lab,Oncology,Kansas City,CA
+2047,Clinic,Pulmonology,Baltimore,NC
+2048,Specialist,Orthopedics,Richmond,OR
+2049,Ambulance,Endocrinology,Charlotte,TN
+2050,Clinic,Endocrinology,Detroit,TX
+2051,Hospital,Cardiology,Nashville,CA
+2052,Ambulance,Neurology,Detroit,UT
+2053,Specialist,Pediatrics,Indianapolis,LA
+2054,Lab,Radiology,Boston,CA
+2055,Clinic,Neurology,Phoenix,LA
+2056,Lab,Orthopedics,New York,WI
+2057,Lab,Radiology,Seattle,NY
+2058,Clinic,Neurology,Charlotte,MI
+2059,Hospital,Pediatrics,Richmond,NY
+2060,Pharmacy,Dermatology,Charlotte,NY
+2061,Pharmacy,Radiology,Kansas City,VA
+2062,Clinic,Internal Medicine,Nashville,IN
+2063,Clinic,Oncology,Richmond,OH
+2064,Clinic,Endocrinology,Indianapolis,MD
+2065,Hospital,Pediatrics,Milwaukee,AZ
+2066,Clinic,Internal Medicine,Houston,AZ
+2067,Pharmacy,General Surgery,Miami,AL
+2068,Hospital,Radiology,Kansas City,KY
+2069,Hospital,Oncology,Charlotte,VA
+2070,Hospital,General Surgery,New York,TN
+2071,Pharmacy,General Surgery,Nashville,OH
+2072,Specialist,Gastroenterology,New York,GA
+2073,Lab,Neurology,Newark,TN
+2074,Clinic,Internal Medicine,Baltimore,NC
+2075,Pharmacy,Dermatology,Kansas City,PA
+2076,Clinic,Endocrinology,Philadelphia,WA
+2077,Specialist,Endocrinology,Detroit,WA
+2078,Pharmacy,Cardiology,Houston,AZ
+2079,Clinic,Internal Medicine,Detroit,IN
+2080,Clinic,Oncology,Philadelphia,MD
+2081,Specialist,Dermatology,Atlanta,IL
+2082,Clinic,Pediatrics,New York,FL
+2083,Ambulance,Oncology,Richmond,NJ
+2084,Hospital,Endocrinology,Indianapolis,SC
+2085,Pharmacy,Dermatology,Kansas City,AL
+2086,Clinic,Endocrinology,Richmond,TN
+2087,Ambulance,Gastroenterology,Houston,OR
+2088,Hospital,Psychiatry,Nashville,NC
+2089,Hospital,Radiology,Atlanta,MO
+2090,Lab,Psychiatry,Columbus,OH
+2091,Pharmacy,Gastroenterology,Indianapolis,OH
+2092,Pharmacy,General Surgery,Indianapolis,MI
+2093,Lab,Internal Medicine,New York,IN
+2094,Hospital,General Surgery,Philadelphia,UT
+2095,Specialist,Pediatrics,Charlotte,AL
+2096,Clinic,Psychiatry,Miami,NJ
+2097,Specialist,Pediatrics,Kansas City,KY
+2098,Specialist,Oncology,Boston,LA
+2099,Ambulance,Psychiatry,Los Angeles,VA
+2100,Hospital,Psychiatry,Kansas City,GA
+2101,Hospital,Radiology,Houston,WA
+2102,Hospital,Radiology,Seattle,MD
+2103,Specialist,Psychiatry,Chicago,SC
+2104,Hospital,Oncology,Kansas City,IN
+2105,Lab,Neurology,Milwaukee,SC
+2106,Hospital,Pulmonology,Richmond,UT
+2107,Hospital,Pulmonology,Houston,OR
+2108,Clinic,Radiology,Newark,WI
+2109,Lab,Internal Medicine,Philadelphia,KY
+2110,Pharmacy,Psychiatry,Phoenix,FL
+2111,Hospital,Oncology,Chicago,SC
+2112,Hospital,Radiology,Phoenix,TN
+2113,Lab,Psychiatry,Los Angeles,OK
+2114,Hospital,Internal Medicine,Houston,SC
+2115,Lab,Neurology,Los Angeles,MA
+2116,Hospital,General Surgery,New York,VA
+2117,Hospital,Cardiology,Richmond,NY
+2118,Lab,Dermatology,Newark,WA
+2119,Hospital,Dermatology,Milwaukee,NC
+2120,Hospital,Cardiology,Chicago,CT
+2121,Ambulance,Internal Medicine,Nashville,NY
+2122,Lab,Oncology,Chicago,LA
+2123,Lab,Endocrinology,Boston,MO
+2124,Hospital,Endocrinology,Los Angeles,OK
+2125,Hospital,Oncology,Indianapolis,GA
+2126,Pharmacy,Endocrinology,Richmond,TN
+2127,Hospital,Radiology,Boston,CT
+2128,Specialist,Psychiatry,Nashville,MD
+2129,Clinic,Oncology,Milwaukee,AL
+2130,Hospital,Gastroenterology,Miami,AL
+2131,Lab,Radiology,Philadelphia,GA
+2132,Hospital,Cardiology,Houston,IL
+2133,Specialist,Internal Medicine,Kansas City,CT
+2134,Hospital,Orthopedics,Richmond,KY
+2135,Hospital,Cardiology,Kansas City,KY
+2136,Clinic,Orthopedics,Seattle,NC
+2137,Hospital,Psychiatry,Chicago,LA
+2138,Ambulance,Oncology,Miami,TN
+2139,Hospital,Radiology,Milwaukee,AL
+2140,Hospital,Pulmonology,Chicago,GA
+2141,Pharmacy,Pediatrics,Philadelphia,FL
+2142,Hospital,Pulmonology,Baltimore,MD
+2143,Lab,General Surgery,Phoenix,OH
+2144,Hospital,Cardiology,Charlotte,OK
+2145,Pharmacy,Cardiology,Charlotte,MI
+2146,Clinic,Dermatology,Phoenix,IN
+2147,Clinic,Endocrinology,Detroit,PA
+2148,Specialist,Cardiology,Kansas City,MI
+2149,Specialist,Psychiatry,Philadelphia,IN
+2150,Specialist,Pulmonology,Chicago,MI
+2151,Pharmacy,Dermatology,Philadelphia,SC
+2152,Specialist,General Surgery,Charlotte,TX
+2153,Hospital,Gastroenterology,Seattle,GA
+2154,Pharmacy,Orthopedics,Detroit,MA
+2155,Pharmacy,General Surgery,Columbus,AZ
+2156,Clinic,Gastroenterology,Newark,LA
+2157,Hospital,Cardiology,Boston,WI
+2158,Hospital,Pediatrics,Newark,CT
+2159,Lab,Radiology,Philadelphia,CA
+2160,Pharmacy,Dermatology,Indianapolis,OK
+2161,Hospital,General Surgery,Indianapolis,MN
+2162,Hospital,Endocrinology,Baltimore,VA
+2163,Hospital,Radiology,Los Angeles,MI
+2164,Pharmacy,Dermatology,Baltimore,AL
+2165,Lab,Psychiatry,Columbus,LA
+2166,Clinic,Oncology,Seattle,IN
+2167,Lab,Dermatology,Miami,UT
+2168,Hospital,Dermatology,Milwaukee,MD
+2169,Ambulance,General Surgery,Milwaukee,PA
+2170,Lab,Radiology,Nashville,OK
+2171,Lab,Endocrinology,Charlotte,CT
+2172,Specialist,Cardiology,Columbus,CO
+2173,Clinic,Pediatrics,Newark,TX
+2174,Specialist,Oncology,Columbus,OH
+2175,Clinic,Internal Medicine,Seattle,AL
+2176,Lab,Pulmonology,Chicago,MO
+2177,Lab,Dermatology,Nashville,MN
+2178,Hospital,General Surgery,Los Angeles,AL
+2179,Pharmacy,Psychiatry,Philadelphia,TN
+2180,Pharmacy,Pulmonology,Richmond,IL
+2181,Ambulance,Psychiatry,Los Angeles,NC
+2182,Clinic,Pulmonology,Seattle,CO
+2183,Clinic,Pulmonology,Houston,MO
+2184,Hospital,Psychiatry,Milwaukee,CT
+2185,Pharmacy,Orthopedics,Seattle,AZ
+2186,Hospital,Endocrinology,Philadelphia,VA
+2187,Clinic,Oncology,Columbus,CA
+2188,Pharmacy,Internal Medicine,Houston,LA
+2189,Ambulance,Cardiology,Philadelphia,IL
+2190,Specialist,Neurology,Milwaukee,UT
+2191,Hospital,Oncology,New York,TX
+2192,Specialist,Dermatology,Newark,MN
+2193,Hospital,Oncology,Atlanta,CO
+2194,Clinic,Cardiology,Phoenix,NJ
+2195,Hospital,Dermatology,Seattle,OH
+2196,Specialist,Orthopedics,Phoenix,GA
+2197,Specialist,Oncology,Los Angeles,MA
+2198,Pharmacy,Gastroenterology,New York,LA
+2199,Specialist,Pediatrics,Seattle,MO
+2200,Pharmacy,Internal Medicine,New York,CO
+2201,Hospital,Psychiatry,Houston,AL
+2202,Hospital,Psychiatry,Kansas City,NJ
+2203,Clinic,Pulmonology,Charlotte,AZ
+2204,Lab,Oncology,Chicago,UT
+2205,Pharmacy,Pulmonology,Nashville,CO
+2206,Hospital,Gastroenterology,Detroit,CO
+2207,Lab,Neurology,Detroit,MN
+2208,Pharmacy,Gastroenterology,Los Angeles,CO
+2209,Pharmacy,Cardiology,Richmond,CO
+2210,Pharmacy,Oncology,New York,OR
+2211,Specialist,Orthopedics,Chicago,MO
+2212,Hospital,Pulmonology,Baltimore,NJ
+2213,Lab,Pediatrics,Newark,WI
+2214,Clinic,Endocrinology,Richmond,FL
+2215,Pharmacy,Endocrinology,Charlotte,MD
+2216,Specialist,Pediatrics,Los Angeles,NC
+2217,Lab,Neurology,Seattle,WI
+2218,Specialist,Gastroenterology,Indianapolis,MD
+2219,Ambulance,General Surgery,New York,TX
+2220,Hospital,Neurology,Seattle,PA
+2221,Lab,Orthopedics,Kansas City,UT
+2222,Pharmacy,Internal Medicine,Phoenix,OK
+2223,Hospital,Gastroenterology,Seattle,PA
+2224,Hospital,Internal Medicine,Chicago,PA
+2225,Specialist,Endocrinology,Philadelphia,NJ
+2226,Specialist,Internal Medicine,Charlotte,TN
+2227,Clinic,Oncology,Richmond,NY
+2228,Lab,Pulmonology,Nashville,OR
+2229,Pharmacy,Orthopedics,Kansas City,WA
+2230,Pharmacy,Radiology,Atlanta,NC
+2231,Hospital,Neurology,Chicago,AZ
+2232,Specialist,Gastroenterology,Indianapolis,TN
+2233,Pharmacy,General Surgery,Indianapolis,CT
+2234,Pharmacy,Pulmonology,Kansas City,GA
+2235,Pharmacy,Cardiology,Miami,UT
+2236,Clinic,Pediatrics,Phoenix,VA
+2237,Hospital,Psychiatry,Phoenix,MD
+2238,Hospital,Radiology,Kansas City,PA
+2239,Specialist,Neurology,Milwaukee,MI
+2240,Ambulance,Psychiatry,Los Angeles,NJ
+2241,Hospital,Pulmonology,Indianapolis,GA
+2242,Specialist,Radiology,New York,UT
+2243,Hospital,Psychiatry,Miami,TN
+2244,Specialist,Pulmonology,Seattle,GA
+2245,Pharmacy,Gastroenterology,Kansas City,MN
+2246,Hospital,Psychiatry,Boston,FL
+2247,Ambulance,Pulmonology,Philadelphia,CO
+2248,Clinic,Neurology,Indianapolis,NJ
+2249,Hospital,Endocrinology,Richmond,VA
+2250,Hospital,Internal Medicine,New York,PA
+2251,Lab,Cardiology,Chicago,WI
+2252,Hospital,Cardiology,Seattle,UT
+2253,Specialist,Oncology,Richmond,NJ
+2254,Clinic,Radiology,Los Angeles,NC
+2255,Hospital,Endocrinology,Philadelphia,CA
+2256,Pharmacy,Endocrinology,Nashville,NJ
+2257,Clinic,Dermatology,Miami,IL
+2258,Lab,Psychiatry,Los Angeles,LA
+2259,Clinic,Gastroenterology,Seattle,NC
+2260,Clinic,Orthopedics,Atlanta,CO
+2261,Specialist,Oncology,Houston,WA
+2262,Specialist,Pediatrics,Houston,AZ
+2263,Specialist,Internal Medicine,Milwaukee,WI
+2264,Pharmacy,Dermatology,Milwaukee,IN
+2265,Clinic,General Surgery,Atlanta,WI
+2266,Clinic,Radiology,Miami,NC
+2267,Pharmacy,Oncology,Newark,AZ
+2268,Hospital,Psychiatry,Detroit,LA
+2269,Clinic,Dermatology,Columbus,TN
+2270,Clinic,Cardiology,Boston,GA
+2271,Specialist,Radiology,Detroit,VA
+2272,Specialist,Dermatology,Detroit,NJ
+2273,Pharmacy,Pulmonology,Nashville,OK
+2274,Pharmacy,Dermatology,Chicago,AL
+2275,Clinic,Internal Medicine,Baltimore,CA
+2276,Hospital,Endocrinology,Indianapolis,NJ
+2277,Hospital,Gastroenterology,Indianapolis,MI
+2278,Clinic,Psychiatry,Milwaukee,MI
+2279,Hospital,Neurology,Charlotte,NJ
+2280,Hospital,Pulmonology,Seattle,CA
+2281,Pharmacy,Pediatrics,Baltimore,PA
+2282,Pharmacy,Internal Medicine,Philadelphia,CO
+2283,Hospital,Psychiatry,Kansas City,OH
+2284,Hospital,Radiology,New York,MD
+2285,Clinic,Psychiatry,Atlanta,MO
+2286,Hospital,Gastroenterology,Chicago,SC
+2287,Clinic,Radiology,Phoenix,KY
+2288,Ambulance,Endocrinology,Kansas City,OR
+2289,Lab,Radiology,Miami,AL
+2290,Specialist,Orthopedics,Chicago,CO
+2291,Hospital,Pediatrics,Seattle,MD
+2292,Clinic,Dermatology,Kansas City,GA
+2293,Pharmacy,Pulmonology,Miami,GA
+2294,Clinic,Psychiatry,Philadelphia,CT
+2295,Hospital,Gastroenterology,Seattle,UT
+2296,Hospital,Dermatology,Columbus,OR
+2297,Pharmacy,Cardiology,Phoenix,MN
+2298,Specialist,Dermatology,Kansas City,OR
+2299,Hospital,Dermatology,Detroit,SC
+2300,Specialist,Internal Medicine,Miami,CT
+2301,Specialist,Gastroenterology,Charlotte,KY
+2302,Specialist,Gastroenterology,Los Angeles,MO
+2303,Clinic,Pediatrics,Kansas City,PA
+2304,Specialist,Pediatrics,Richmond,MA
+2305,Pharmacy,Neurology,Columbus,AL
+2306,Hospital,Radiology,Houston,PA
+2307,Pharmacy,Neurology,Indianapolis,UT
+2308,Clinic,Psychiatry,Los Angeles,WA
+2309,Clinic,Oncology,Miami,TN
+2310,Hospital,Orthopedics,Charlotte,FL
+2311,Specialist,Dermatology,Indianapolis,VA
+2312,Pharmacy,Orthopedics,Detroit,IN
+2313,Pharmacy,Psychiatry,Boston,SC
+2314,Hospital,Cardiology,Philadelphia,OK
+2315,Hospital,Pediatrics,Richmond,MD
+2316,Pharmacy,Gastroenterology,Baltimore,NJ
+2317,Hospital,Orthopedics,Newark,OK
+2318,Pharmacy,Internal Medicine,Milwaukee,IL
+2319,Lab,Pediatrics,Kansas City,CT
+2320,Clinic,Orthopedics,Boston,MD
+2321,Clinic,Cardiology,Houston,VA
+2322,Ambulance,Pediatrics,Columbus,TN
+2323,Clinic,Oncology,Columbus,FL
+2324,Specialist,Pediatrics,Chicago,SC
+2325,Pharmacy,Internal Medicine,Baltimore,IL
+2326,Pharmacy,Gastroenterology,Boston,IN
+2327,Clinic,Cardiology,Detroit,NC
+2328,Lab,Internal Medicine,Milwaukee,MO
+2329,Lab,Cardiology,Baltimore,OK
+2330,Hospital,Pulmonology,Philadelphia,OK
+2331,Pharmacy,Pulmonology,Indianapolis,NY
+2332,Clinic,Endocrinology,Milwaukee,OK
+2333,Clinic,Pediatrics,Boston,NC
+2334,Hospital,Gastroenterology,Philadelphia,MD
+2335,Clinic,Internal Medicine,Newark,TX
+2336,Clinic,Pediatrics,Atlanta,NC
+2337,Lab,Oncology,Columbus,IL
+2338,Hospital,Psychiatry,Indianapolis,GA
+2339,Hospital,Endocrinology,Miami,OH
+2340,Pharmacy,Dermatology,Houston,MI
+2341,Pharmacy,Pulmonology,Charlotte,MO
+2342,Specialist,Oncology,Detroit,NY
+2343,Hospital,Neurology,Atlanta,IL
+2344,Hospital,Pediatrics,Richmond,FL
+2345,Hospital,Orthopedics,Baltimore,WA
+2346,Specialist,Cardiology,Columbus,IN
+2347,Lab,Orthopedics,Milwaukee,OH
+2348,Ambulance,Psychiatry,Atlanta,WA
+2349,Pharmacy,Psychiatry,Kansas City,CA
+2350,Hospital,Pediatrics,Newark,VA
+2351,Clinic,Gastroenterology,Nashville,OH
+2352,Hospital,Pediatrics,Columbus,OH
+2353,Specialist,General Surgery,Columbus,SC
+2354,Specialist,Oncology,Seattle,NY
+2355,Hospital,Neurology,Milwaukee,CT
+2356,Hospital,Gastroenterology,Philadelphia,VA
+2357,Lab,Psychiatry,Nashville,UT
+2358,Hospital,Dermatology,Columbus,MO
+2359,Lab,Pediatrics,Baltimore,WA
+2360,Pharmacy,Orthopedics,Charlotte,CA
+2361,Clinic,Endocrinology,Seattle,NJ
+2362,Pharmacy,Radiology,Nashville,NC
+2363,Clinic,Cardiology,Philadelphia,MI
+2364,Hospital,Radiology,Newark,TX
+2365,Pharmacy,Internal Medicine,Richmond,TX
+2366,Pharmacy,Radiology,Richmond,CO
+2367,Clinic,General Surgery,Newark,TN
+2368,Hospital,Dermatology,Kansas City,OH
+2369,Lab,Neurology,Indianapolis,GA
+2370,Hospital,Pulmonology,Atlanta,NY
+2371,Clinic,Orthopedics,Atlanta,MD
+2372,Specialist,Pulmonology,Los Angeles,MI
+2373,Clinic,Endocrinology,Nashville,OK
+2374,Specialist,General Surgery,Phoenix,MI
+2375,Specialist,Pediatrics,Indianapolis,OR
+2376,Clinic,Gastroenterology,Nashville,NJ
+2377,Pharmacy,Oncology,Columbus,MA
+2378,Specialist,Oncology,Indianapolis,KY
+2379,Specialist,Radiology,Milwaukee,SC
+2380,Hospital,Psychiatry,Charlotte,SC
+2381,Hospital,Radiology,Columbus,CO
+2382,Hospital,Neurology,Los Angeles,TX
+2383,Specialist,Pulmonology,Baltimore,FL
+2384,Clinic,Psychiatry,Atlanta,TX
+2385,Hospital,Endocrinology,Newark,WI
+2386,Specialist,Dermatology,Boston,IN
+2387,Hospital,Dermatology,Seattle,AZ
+2388,Pharmacy,Neurology,Seattle,OK
+2389,Clinic,Pulmonology,Seattle,AZ
+2390,Lab,Endocrinology,Newark,MN
+2391,Hospital,Psychiatry,Philadelphia,KY
+2392,Hospital,Radiology,Seattle,NC
+2393,Clinic,Gastroenterology,Seattle,FL
+2394,Specialist,Internal Medicine,Houston,OK
+2395,Hospital,Endocrinology,Boston,IN
+2396,Pharmacy,Internal Medicine,Milwaukee,MD
+2397,Specialist,Orthopedics,Atlanta,SC
+2398,Pharmacy,Dermatology,Phoenix,KY
+2399,Pharmacy,Orthopedics,Richmond,MA
+2400,Hospital,General Surgery,Houston,OH
+2401,Ambulance,Oncology,Milwaukee,NY
+2402,Hospital,Endocrinology,Nashville,NC
+2403,Hospital,Dermatology,Philadelphia,KY
+2404,Hospital,Dermatology,Philadelphia,IN
+2405,Lab,Radiology,Richmond,IN
+2406,Specialist,Neurology,Richmond,MO
+2407,Pharmacy,Radiology,Los Angeles,TN
+2408,Clinic,Oncology,Richmond,VA
+2409,Hospital,Dermatology,Indianapolis,CA
+2410,Clinic,Radiology,Houston,OR
+2411,Pharmacy,Radiology,Los Angeles,MI
+2412,Ambulance,Orthopedics,Phoenix,AL
+2413,Pharmacy,General Surgery,Houston,KY
+2414,Hospital,Psychiatry,Los Angeles,CA
+2415,Specialist,Endocrinology,Newark,LA
+2416,Clinic,Pediatrics,Indianapolis,FL
+2417,Lab,Psychiatry,Detroit,MO
+2418,Pharmacy,Gastroenterology,Houston,VA
+2419,Hospital,Gastroenterology,Detroit,UT
+2420,Hospital,Pediatrics,Miami,CT
+2421,Pharmacy,Dermatology,Boston,OR
+2422,Ambulance,Oncology,Seattle,AL
+2423,Pharmacy,Orthopedics,Baltimore,VA
+2424,Clinic,Pediatrics,Los Angeles,MO
+2425,Lab,Pediatrics,Indianapolis,MO
+2426,Hospital,Radiology,Philadelphia,IN
+2427,Clinic,Radiology,Richmond,CT
+2428,Hospital,Radiology,Nashville,MO
+2429,Lab,Cardiology,Philadelphia,MA
+2430,Clinic,Psychiatry,Columbus,MN
+2431,Ambulance,Pulmonology,Philadelphia,MN
+2432,Hospital,Cardiology,Atlanta,OR
+2433,Hospital,Pediatrics,Charlotte,LA
+2434,Clinic,General Surgery,Columbus,NJ
+2435,Hospital,General Surgery,Newark,OH
+2436,Hospital,Endocrinology,Newark,MI
+2437,Hospital,Pulmonology,Miami,MA
+2438,Lab,General Surgery,New York,FL
+2439,Specialist,Pediatrics,Houston,UT
+2440,Hospital,General Surgery,Houston,NJ
+2441,Clinic,Neurology,Detroit,CT
+2442,Pharmacy,Pulmonology,Chicago,MO
+2443,Pharmacy,Endocrinology,Nashville,MO
+2444,Hospital,Psychiatry,Philadelphia,NJ
+2445,Pharmacy,Radiology,Newark,KY
+2446,Hospital,Pediatrics,Baltimore,MD
+2447,Hospital,Endocrinology,Baltimore,GA
+2448,Pharmacy,Oncology,Charlotte,MN
+2449,Pharmacy,General Surgery,Miami,MA
+2450,Specialist,Radiology,Indianapolis,MA
+2451,Hospital,Dermatology,Miami,VA
+2452,Specialist,Pediatrics,Detroit,NY
+2453,Specialist,Psychiatry,Phoenix,FL
+2454,Ambulance,General Surgery,Miami,LA
+2455,Specialist,Oncology,New York,WA
+2456,Hospital,Pediatrics,Kansas City,MN
+2457,Specialist,Endocrinology,Columbus,OK
+2458,Pharmacy,Internal Medicine,Nashville,OK
+2459,Specialist,Neurology,Boston,CA
+2460,Hospital,Gastroenterology,Los Angeles,LA
+2461,Specialist,Pulmonology,Indianapolis,OH
+2462,Specialist,General Surgery,New York,TN
+2463,Lab,Internal Medicine,Richmond,NC
+2464,Ambulance,Neurology,Columbus,FL
+2465,Lab,Endocrinology,Houston,OR
+2466,Hospital,Pulmonology,Boston,GA
+2467,Hospital,Dermatology,Charlotte,CA
+2468,Lab,Oncology,Phoenix,AZ
+2469,Hospital,Neurology,Philadelphia,TN
+2470,Ambulance,Dermatology,Indianapolis,OH
+2471,Hospital,Psychiatry,Milwaukee,KY
+2472,Hospital,Pulmonology,Kansas City,MN
+2473,Specialist,Endocrinology,Philadelphia,UT
+2474,Hospital,Cardiology,Miami,VA
+2475,Lab,Oncology,New York,VA
+2476,Clinic,General Surgery,Phoenix,MN
+2477,Hospital,Pulmonology,Phoenix,FL
+2478,Specialist,Oncology,Richmond,MI
+2479,Clinic,Psychiatry,Phoenix,KY
+2480,Lab,Oncology,Phoenix,IL
+2481,Pharmacy,Oncology,Kansas City,MA
+2482,Clinic,Endocrinology,Kansas City,AL
+2483,Hospital,Radiology,Chicago,MA
+2484,Hospital,Orthopedics,Atlanta,PA
+2485,Lab,Radiology,Newark,KY
+2486,Hospital,Neurology,Kansas City,OH
+2487,Hospital,Cardiology,Phoenix,MA
+2488,Hospital,Orthopedics,Nashville,MD
+2489,Hospital,Pulmonology,Milwaukee,UT
+2490,Clinic,General Surgery,Boston,MI
+2491,Specialist,Orthopedics,Seattle,TX
+2492,Specialist,General Surgery,Kansas City,OK
+2493,Pharmacy,Radiology,Indianapolis,MI
+2494,Hospital,Dermatology,Columbus,CT
+2495,Hospital,Psychiatry,New York,OH
+2496,Clinic,Pulmonology,Seattle,MO
+2497,Hospital,Cardiology,Chicago,AZ
+2498,Ambulance,Cardiology,Columbus,CO
+2499,Hospital,Endocrinology,New York,SC
+2500,Hospital,Dermatology,Chicago,AL
+2501,Clinic,Internal Medicine,Nashville,KY
+2502,Pharmacy,Oncology,Miami,MN
+2503,Specialist,Cardiology,Los Angeles,CA
+2504,Pharmacy,Endocrinology,Baltimore,IN
+2505,Pharmacy,Dermatology,Phoenix,MO
+2506,Hospital,General Surgery,Milwaukee,UT
+2507,Hospital,Radiology,Houston,MD
+2508,Pharmacy,Oncology,Houston,SC
+2509,Ambulance,Gastroenterology,New York,SC
+2510,Pharmacy,Orthopedics,Detroit,MO
+2511,Clinic,General Surgery,Los Angeles,FL
+2512,Specialist,Cardiology,Phoenix,NC
+2513,Hospital,Oncology,Kansas City,GA
+2514,Clinic,Cardiology,Detroit,CO
+2515,Hospital,Neurology,Los Angeles,AL
+2516,Hospital,General Surgery,Richmond,CO
+2517,Clinic,Gastroenterology,Atlanta,AZ
+2518,Specialist,Pulmonology,Newark,PA
+2519,Specialist,Internal Medicine,Boston,IL
+2520,Hospital,Dermatology,Seattle,LA
+2521,Lab,Radiology,Baltimore,AZ
+2522,Clinic,Endocrinology,Phoenix,TX
+2523,Hospital,Oncology,Houston,LA
+2524,Ambulance,Radiology,Miami,TX
+2525,Lab,Pulmonology,Detroit,AL
+2526,Specialist,Internal Medicine,Chicago,IN
+2527,Lab,Oncology,New York,NJ
+2528,Hospital,Pulmonology,Newark,GA
+2529,Specialist,Orthopedics,Miami,LA
+2530,Pharmacy,General Surgery,Seattle,WI
+2531,Lab,Endocrinology,Boston,NC
+2532,Hospital,General Surgery,Indianapolis,NJ
+2533,Clinic,Cardiology,Philadelphia,MD
+2534,Pharmacy,Cardiology,Seattle,VA
+2535,Clinic,Pediatrics,Houston,LA
+2536,Pharmacy,Psychiatry,Phoenix,UT
+2537,Clinic,Orthopedics,Newark,TN
+2538,Specialist,Pediatrics,Kansas City,LA
+2539,Clinic,Internal Medicine,Charlotte,CO
+2540,Clinic,Dermatology,Baltimore,UT
+2541,Lab,Endocrinology,Baltimore,GA
+2542,Hospital,Gastroenterology,Charlotte,AZ
+2543,Specialist,Neurology,Newark,NC
+2544,Specialist,Pediatrics,Indianapolis,AZ
+2545,Clinic,Pediatrics,Boston,AL
+2546,Lab,Gastroenterology,Newark,WI
+2547,Lab,Dermatology,New York,TX
+2548,Specialist,Internal Medicine,Phoenix,SC
+2549,Lab,Neurology,Miami,TX
+2550,Pharmacy,Pediatrics,Indianapolis,NC
+2551,Hospital,Dermatology,Kansas City,CA
+2552,Lab,Orthopedics,Charlotte,CO
+2553,Pharmacy,Orthopedics,Milwaukee,GA
+2554,Hospital,Psychiatry,Houston,NY
+2555,Specialist,Endocrinology,Phoenix,SC
+2556,Specialist,Pulmonology,Charlotte,TN
+2557,Specialist,Internal Medicine,New York,PA
+2558,Specialist,Dermatology,Columbus,TX
+2559,Hospital,Neurology,Philadelphia,LA
+2560,Specialist,Orthopedics,Seattle,MN
+2561,Lab,Internal Medicine,Phoenix,LA
+2562,Pharmacy,Neurology,Nashville,UT
+2563,Pharmacy,Pediatrics,Houston,NY
+2564,Clinic,Neurology,Phoenix,WI
+2565,Pharmacy,Internal Medicine,New York,MN
+2566,Ambulance,Cardiology,Baltimore,KY
+2567,Specialist,Orthopedics,Chicago,WA
+2568,Hospital,General Surgery,Houston,GA
+2569,Lab,Cardiology,Indianapolis,WI
+2570,Specialist,Orthopedics,Richmond,WI
+2571,Specialist,Dermatology,Baltimore,MN
+2572,Clinic,Endocrinology,Indianapolis,MA
+2573,Lab,Gastroenterology,Houston,IN
+2574,Pharmacy,Dermatology,Richmond,MD
+2575,Specialist,Gastroenterology,Boston,SC
+2576,Hospital,Oncology,Columbus,MO
+2577,Pharmacy,Pulmonology,Richmond,UT
+2578,Lab,Pediatrics,Kansas City,AZ
+2579,Pharmacy,Pediatrics,Milwaukee,CA
+2580,Pharmacy,Radiology,Los Angeles,MA
+2581,Lab,Neurology,Nashville,WI
+2582,Lab,Radiology,Houston,SC
+2583,Specialist,Pediatrics,Atlanta,OK
+2584,Pharmacy,Neurology,Baltimore,KY
+2585,Clinic,Internal Medicine,Phoenix,NY
+2586,Hospital,Orthopedics,Houston,CT
+2587,Hospital,Pulmonology,Milwaukee,MN
+2588,Pharmacy,Pediatrics,Philadelphia,CA
+2589,Hospital,General Surgery,Milwaukee,CT
+2590,Hospital,Dermatology,Newark,NY
+2591,Pharmacy,Orthopedics,Milwaukee,IN
+2592,Hospital,Orthopedics,Nashville,TN
+2593,Specialist,Radiology,Chicago,MO
+2594,Specialist,Oncology,Milwaukee,OK
+2595,Specialist,Orthopedics,Seattle,SC
+2596,Clinic,Gastroenterology,Boston,IN
+2597,Pharmacy,Internal Medicine,Richmond,CA
+2598,Hospital,Neurology,Nashville,MA
+2599,Hospital,Internal Medicine,Miami,OH
+2600,Specialist,Radiology,Kansas City,FL
+2601,Ambulance,Pediatrics,New York,OH
+2602,Hospital,Cardiology,Houston,GA
+2603,Specialist,Endocrinology,Boston,CO
+2604,Pharmacy,Gastroenterology,Seattle,WI
+2605,Hospital,General Surgery,Atlanta,LA
+2606,Specialist,Dermatology,Kansas City,MN
+2607,Clinic,Internal Medicine,Detroit,SC
+2608,Clinic,Gastroenterology,Phoenix,NC
+2609,Pharmacy,Orthopedics,Newark,OH
+2610,Pharmacy,Endocrinology,Atlanta,MD
+2611,Specialist,Psychiatry,Philadelphia,AZ
+2612,Hospital,Cardiology,Kansas City,GA
+2613,Pharmacy,Pediatrics,Indianapolis,AZ
+2614,Clinic,Cardiology,Boston,MD
+2615,Specialist,Psychiatry,Miami,VA
+2616,Hospital,General Surgery,Milwaukee,IL
+2617,Ambulance,Orthopedics,Charlotte,WA
+2618,Hospital,Pediatrics,Phoenix,CA
+2619,Hospital,Orthopedics,New York,NJ
+2620,Lab,Cardiology,Baltimore,IL
+2621,Lab,General Surgery,Los Angeles,MO
+2622,Clinic,Endocrinology,Atlanta,MA
+2623,Specialist,Internal Medicine,Kansas City,IL
+2624,Ambulance,Orthopedics,Indianapolis,TX
+2625,Hospital,General Surgery,Milwaukee,WA
+2626,Ambulance,Cardiology,Phoenix,IN
+2627,Hospital,Internal Medicine,Milwaukee,OR
+2628,Hospital,Pulmonology,Milwaukee,NC
+2629,Ambulance,Pediatrics,Houston,MI
+2630,Hospital,Endocrinology,Nashville,KY
+2631,Lab,Internal Medicine,New York,NJ
+2632,Hospital,Psychiatry,Chicago,NY
+2633,Clinic,Radiology,Detroit,VA
+2634,Hospital,Pulmonology,Philadelphia,WI
+2635,Hospital,Radiology,Chicago,OK
+2636,Lab,Endocrinology,Los Angeles,CA
+2637,Specialist,Pulmonology,Charlotte,FL
+2638,Hospital,Endocrinology,Atlanta,TN
+2639,Hospital,Neurology,Nashville,KY
+2640,Clinic,Psychiatry,Indianapolis,CT
+2641,Pharmacy,Dermatology,Chicago,FL
+2642,Hospital,Pediatrics,Seattle,IN
+2643,Specialist,Pediatrics,Houston,OH
+2644,Hospital,Psychiatry,Atlanta,MA
+2645,Hospital,Radiology,Newark,CT
+2646,Clinic,Pediatrics,Newark,PA
+2647,Specialist,Endocrinology,Milwaukee,MO
+2648,Clinic,Endocrinology,Detroit,IL
+2649,Hospital,Radiology,Atlanta,WI
+2650,Hospital,Neurology,Houston,SC
+2651,Specialist,Gastroenterology,Detroit,CA
+2652,Hospital,Oncology,Seattle,MO
+2653,Specialist,Oncology,Houston,MI
+2654,Clinic,Cardiology,Seattle,SC
+2655,Pharmacy,Pulmonology,Los Angeles,MD
+2656,Specialist,Pulmonology,Richmond,OH
+2657,Clinic,Psychiatry,Baltimore,NC
+2658,Hospital,Oncology,Baltimore,WA
+2659,Ambulance,Orthopedics,Phoenix,MD
+2660,Ambulance,Cardiology,Phoenix,MD
+2661,Clinic,Psychiatry,Baltimore,GA
+2662,Hospital,Neurology,Kansas City,TN
+2663,Pharmacy,Oncology,Columbus,MI
+2664,Hospital,Cardiology,Philadelphia,WA
+2665,Hospital,Psychiatry,New York,CA
+2666,Pharmacy,Dermatology,Columbus,TN
+2667,Specialist,Pulmonology,Phoenix,CT
+2668,Clinic,Internal Medicine,New York,AL
+2669,Hospital,Pediatrics,Detroit,WA
+2670,Clinic,General Surgery,Los Angeles,PA
+2671,Specialist,Pulmonology,Columbus,PA
+2672,Pharmacy,Dermatology,Charlotte,PA
+2673,Clinic,Internal Medicine,Boston,NC
+2674,Pharmacy,Pulmonology,Philadelphia,OH
+2675,Lab,Neurology,Phoenix,MD
+2676,Hospital,Endocrinology,Los Angeles,NY
+2677,Lab,Endocrinology,Columbus,VA
+2678,Hospital,Radiology,Baltimore,MI
+2679,Hospital,Pulmonology,New York,KY
+2680,Specialist,Dermatology,Chicago,GA
+2681,Hospital,Radiology,Indianapolis,AL
+2682,Clinic,Oncology,Phoenix,TX
+2683,Hospital,Oncology,Houston,GA
+2684,Specialist,Oncology,New York,MI
+2685,Clinic,Pediatrics,Seattle,AL
+2686,Hospital,Orthopedics,Indianapolis,OH
+2687,Specialist,Gastroenterology,Baltimore,FL
+2688,Hospital,Psychiatry,Miami,AZ
+2689,Hospital,Cardiology,Richmond,UT
+2690,Specialist,Internal Medicine,Boston,AZ
+2691,Hospital,Endocrinology,Columbus,OR
+2692,Hospital,Psychiatry,Seattle,NY
+2693,Pharmacy,Endocrinology,New York,SC
+2694,Specialist,Cardiology,Boston,TN
+2695,Hospital,Internal Medicine,Milwaukee,UT
+2696,Hospital,Neurology,Phoenix,CA
+2697,Hospital,Endocrinology,Charlotte,PA
+2698,Lab,Internal Medicine,Philadelphia,MI
+2699,Clinic,Pulmonology,Detroit,OH
+2700,Hospital,Pediatrics,Philadelphia,CA
+2701,Clinic,Pulmonology,Seattle,WI
+2702,Pharmacy,Pulmonology,Kansas City,MI
+2703,Specialist,Internal Medicine,Indianapolis,NC
+2704,Specialist,Pediatrics,Miami,WI
+2705,Hospital,Pediatrics,Newark,NC
+2706,Pharmacy,Oncology,Newark,TX
+2707,Hospital,Pediatrics,Houston,PA
+2708,Hospital,Gastroenterology,Atlanta,CO
+2709,Hospital,Psychiatry,Charlotte,SC
+2710,Pharmacy,Radiology,Seattle,MI
+2711,Clinic,Internal Medicine,Miami,NJ
+2712,Pharmacy,Gastroenterology,Atlanta,OK
+2713,Hospital,General Surgery,Indianapolis,TX
+2714,Hospital,General Surgery,Philadelphia,NJ
+2715,Hospital,Cardiology,Charlotte,OR
+2716,Hospital,Neurology,Richmond,OH
+2717,Ambulance,Endocrinology,Detroit,LA
+2718,Pharmacy,Psychiatry,Newark,WI
+2719,Clinic,Cardiology,Chicago,MO
+2720,Hospital,Oncology,Phoenix,WA
+2721,Hospital,Radiology,Nashville,WI
+2722,Pharmacy,Orthopedics,Kansas City,NY
+2723,Pharmacy,Internal Medicine,Phoenix,NJ
+2724,Hospital,Pediatrics,Los Angeles,TX
+2725,Lab,Radiology,Miami,CA
+2726,Ambulance,General Surgery,Atlanta,LA
+2727,Ambulance,Psychiatry,Phoenix,UT
+2728,Hospital,Pediatrics,Milwaukee,FL
+2729,Specialist,Radiology,Kansas City,PA
+2730,Lab,Pulmonology,Baltimore,IN
+2731,Clinic,Oncology,Houston,MA
+2732,Clinic,General Surgery,Detroit,NC
+2733,Hospital,Dermatology,Miami,TX
+2734,Hospital,Gastroenterology,Boston,MN
+2735,Clinic,Radiology,Newark,WA
+2736,Clinic,Gastroenterology,Los Angeles,WI
+2737,Clinic,Orthopedics,Kansas City,TN
+2738,Hospital,Radiology,Charlotte,UT
+2739,Ambulance,Orthopedics,Chicago,GA
+2740,Pharmacy,Oncology,Milwaukee,PA
+2741,Lab,Dermatology,Atlanta,KY
+2742,Lab,Psychiatry,Seattle,VA
+2743,Hospital,Oncology,Baltimore,CO
+2744,Clinic,Psychiatry,Kansas City,AL
+2745,Specialist,General Surgery,Detroit,LA
+2746,Hospital,General Surgery,Indianapolis,NJ
+2747,Hospital,Oncology,Charlotte,IN
+2748,Hospital,General Surgery,Charlotte,AL
+2749,Ambulance,Orthopedics,Philadelphia,CO
+2750,Hospital,Internal Medicine,Phoenix,LA
+2751,Hospital,Pulmonology,Kansas City,NY
+2752,Hospital,Dermatology,Kansas City,OH
+2753,Lab,Orthopedics,New York,AZ
+2754,Hospital,Oncology,Baltimore,CO
+2755,Clinic,Dermatology,Nashville,MD
+2756,Hospital,Pediatrics,Richmond,OK
+2757,Pharmacy,Pulmonology,New York,OH
+2758,Clinic,Internal Medicine,Detroit,PA
+2759,Pharmacy,Radiology,Phoenix,CA
+2760,Ambulance,Radiology,New York,NY
+2761,Hospital,Radiology,New York,CO
+2762,Clinic,Psychiatry,New York,MO
+2763,Hospital,Gastroenterology,Chicago,VA
+2764,Lab,General Surgery,Miami,MD
+2765,Hospital,Psychiatry,Los Angeles,TX
+2766,Lab,Internal Medicine,New York,MO
+2767,Hospital,Oncology,Charlotte,MA
+2768,Clinic,Endocrinology,Kansas City,TN
+2769,Hospital,Pediatrics,Chicago,NC
+2770,Hospital,Pulmonology,Charlotte,LA
+2771,Specialist,Dermatology,Kansas City,NJ
+2772,Clinic,Pediatrics,Nashville,IL
+2773,Specialist,Orthopedics,Columbus,MO
+2774,Clinic,Internal Medicine,Detroit,UT
+2775,Specialist,Neurology,Nashville,NY
+2776,Pharmacy,Orthopedics,Houston,FL
+2777,Specialist,Dermatology,Richmond,UT
+2778,Clinic,Pediatrics,Seattle,MN
+2779,Hospital,Dermatology,New York,FL
+2780,Hospital,Neurology,Boston,OH
+2781,Hospital,Pediatrics,Milwaukee,LA
+2782,Clinic,Psychiatry,Baltimore,CA
+2783,Hospital,Endocrinology,Richmond,WA
+2784,Pharmacy,Radiology,Atlanta,TN
+2785,Hospital,Endocrinology,New York,NJ
+2786,Hospital,Pediatrics,Richmond,MN
+2787,Hospital,Psychiatry,Los Angeles,KY
+2788,Specialist,Psychiatry,Kansas City,WI
+2789,Lab,Neurology,Miami,CA
+2790,Specialist,Pediatrics,Philadelphia,MD
+2791,Pharmacy,General Surgery,Baltimore,MA
+2792,Lab,Cardiology,Atlanta,PA
+2793,Specialist,Internal Medicine,Charlotte,VA
+2794,Hospital,Cardiology,Houston,MI
+2795,Pharmacy,Neurology,Los Angeles,PA
+2796,Clinic,Neurology,Nashville,NJ
+2797,Hospital,Endocrinology,Newark,CT
+2798,Hospital,Neurology,Miami,UT
+2799,Clinic,General Surgery,Chicago,CT
+2800,Hospital,Psychiatry,Atlanta,CT
+2801,Pharmacy,Oncology,Nashville,CT
+2802,Hospital,Psychiatry,Nashville,VA
+2803,Clinic,Radiology,Seattle,WI
+2804,Clinic,Endocrinology,New York,NC
+2805,Clinic,Oncology,Milwaukee,MA
+2806,Hospital,Neurology,Seattle,AL
+2807,Specialist,Pulmonology,Houston,PA
+2808,Clinic,Neurology,Phoenix,NY
+2809,Clinic,Cardiology,Richmond,MO
+2810,Pharmacy,Dermatology,Richmond,MO
+2811,Ambulance,Dermatology,Chicago,SC
+2812,Pharmacy,Radiology,Indianapolis,MN
+2813,Clinic,Orthopedics,Seattle,CA
+2814,Hospital,Psychiatry,Boston,OR
+2815,Specialist,Radiology,Richmond,KY
+2816,Specialist,Internal Medicine,Phoenix,TN
+2817,Hospital,Oncology,Philadelphia,WA
+2818,Clinic,Pulmonology,Los Angeles,MI
+2819,Clinic,Radiology,Kansas City,KY
+2820,Hospital,Pulmonology,Seattle,SC
+2821,Hospital,Radiology,Richmond,IN
+2822,Hospital,Oncology,Richmond,FL
+2823,Specialist,Psychiatry,Kansas City,TX
+2824,Pharmacy,Cardiology,Kansas City,MO
+2825,Hospital,Orthopedics,Boston,VA
+2826,Pharmacy,General Surgery,Chicago,OH
+2827,Hospital,General Surgery,Atlanta,SC
+2828,Hospital,Endocrinology,Richmond,SC
+2829,Hospital,Oncology,Miami,TX
+2830,Hospital,Radiology,Houston,MO
+2831,Hospital,Orthopedics,Baltimore,LA
+2832,Ambulance,Endocrinology,Seattle,WI
+2833,Pharmacy,Oncology,Nashville,TN
+2834,Clinic,Psychiatry,New York,SC
+2835,Specialist,Gastroenterology,Richmond,SC
+2836,Pharmacy,Cardiology,Indianapolis,TN
+2837,Pharmacy,Cardiology,Columbus,MN
+2838,Clinic,General Surgery,Newark,SC
+2839,Lab,Orthopedics,Houston,MD
+2840,Specialist,Neurology,Newark,IN
+2841,Hospital,Neurology,Atlanta,KY
+2842,Lab,Oncology,Milwaukee,OR
+2843,Hospital,Orthopedics,Baltimore,CO
+2844,Lab,Psychiatry,Miami,VA
+2845,Clinic,Psychiatry,Indianapolis,LA
+2846,Hospital,Radiology,Charlotte,IN
+2847,Specialist,Neurology,New York,TN
+2848,Specialist,Gastroenterology,Richmond,TN
+2849,Hospital,Internal Medicine,Columbus,LA
+2850,Clinic,Psychiatry,Atlanta,UT
+2851,Hospital,Neurology,Charlotte,NC
+2852,Hospital,Oncology,Miami,IL
+2853,Pharmacy,General Surgery,Detroit,AZ
+2854,Hospital,Dermatology,Baltimore,OH
+2855,Specialist,Gastroenterology,Seattle,OK
+2856,Hospital,Dermatology,Boston,VA
+2857,Specialist,Neurology,Richmond,TX
+2858,Ambulance,Dermatology,Columbus,IN
+2859,Hospital,Psychiatry,Boston,OK
+2860,Clinic,General Surgery,Nashville,PA
+2861,Lab,Radiology,Los Angeles,IN
+2862,Hospital,Dermatology,Indianapolis,TN
+2863,Hospital,Neurology,Los Angeles,AZ
+2864,Hospital,General Surgery,Columbus,MN
+2865,Hospital,Gastroenterology,Seattle,MD
+2866,Hospital,Oncology,Charlotte,CT
+2867,Clinic,Neurology,Detroit,OH
+2868,Specialist,Oncology,Indianapolis,CO
+2869,Hospital,Dermatology,Richmond,SC
+2870,Hospital,Oncology,Atlanta,WA
+2871,Clinic,Psychiatry,Atlanta,WI
+2872,Hospital,Neurology,Indianapolis,CT
+2873,Pharmacy,Neurology,Richmond,AL
+2874,Clinic,Radiology,Newark,MO
+2875,Clinic,Pulmonology,Boston,NJ
+2876,Hospital,Neurology,Newark,CO
+2877,Specialist,Internal Medicine,Los Angeles,OR
+2878,Hospital,Cardiology,Boston,MA
+2879,Clinic,Internal Medicine,Boston,UT
+2880,Clinic,Radiology,Kansas City,OK
+2881,Hospital,Orthopedics,Baltimore,MD
+2882,Specialist,General Surgery,Milwaukee,WA
+2883,Hospital,Pulmonology,Miami,MO
+2884,Hospital,Psychiatry,New York,SC
+2885,Hospital,Cardiology,Detroit,AL
+2886,Pharmacy,Pediatrics,Houston,MO
+2887,Clinic,Radiology,Phoenix,OK
+2888,Hospital,Orthopedics,New York,AL
+2889,Hospital,Cardiology,Los Angeles,TX
+2890,Pharmacy,Neurology,Charlotte,GA
+2891,Pharmacy,Psychiatry,Philadelphia,MN
+2892,Lab,Orthopedics,Chicago,SC
+2893,Specialist,Dermatology,Baltimore,SC
+2894,Hospital,Psychiatry,Atlanta,MO
+2895,Lab,Pediatrics,Baltimore,IL
+2896,Pharmacy,Endocrinology,Atlanta,FL
+2897,Specialist,General Surgery,Charlotte,MN
+2898,Specialist,Pediatrics,Boston,UT
+2899,Pharmacy,Dermatology,Newark,OH
+2900,Pharmacy,Gastroenterology,Boston,TX
+2901,Hospital,Internal Medicine,Milwaukee,LA
+2902,Hospital,Psychiatry,Richmond,NJ
+2903,Hospital,Radiology,Detroit,TN
+2904,Hospital,Endocrinology,Los Angeles,CA
+2905,Hospital,Endocrinology,Nashville,FL
+2906,Specialist,Orthopedics,Columbus,MN
+2907,Hospital,Pediatrics,Baltimore,CT
+2908,Hospital,Psychiatry,Seattle,MD
+2909,Pharmacy,Cardiology,Newark,CA
+2910,Hospital,Endocrinology,Boston,PA
+2911,Specialist,General Surgery,Nashville,PA
+2912,Pharmacy,Radiology,Newark,PA
+2913,Hospital,Endocrinology,Indianapolis,NC
+2914,Clinic,Gastroenterology,Columbus,OH
+2915,Specialist,Pediatrics,Columbus,PA
+2916,Clinic,Dermatology,Kansas City,MA
+2917,Clinic,Orthopedics,Houston,GA
+2918,Hospital,Orthopedics,Charlotte,OH
+2919,Clinic,Radiology,Phoenix,NC
+2920,Hospital,Radiology,Detroit,IN
+2921,Hospital,Dermatology,Chicago,OR
+2922,Pharmacy,Oncology,Newark,FL
+2923,Hospital,Cardiology,Baltimore,OK
+2924,Clinic,Gastroenterology,Nashville,IN
+2925,Hospital,Radiology,New York,AZ
+2926,Hospital,Cardiology,Phoenix,FL
+2927,Hospital,Cardiology,Newark,NC
+2928,Hospital,Gastroenterology,New York,NY
+2929,Specialist,Neurology,Detroit,SC
+2930,Specialist,Internal Medicine,Houston,TN
+2931,Hospital,Gastroenterology,Charlotte,IL
+2932,Pharmacy,Gastroenterology,Milwaukee,WA
+2933,Hospital,Oncology,Richmond,MO
+2934,Hospital,Neurology,Chicago,GA
+2935,Lab,Oncology,Columbus,MD
+2936,Clinic,Oncology,Detroit,OK
+2937,Clinic,General Surgery,Detroit,LA
+2938,Hospital,Pulmonology,Richmond,AZ
+2939,Hospital,Dermatology,New York,MN
+2940,Clinic,Radiology,Los Angeles,IL
+2941,Lab,Pediatrics,Columbus,TX
+2942,Pharmacy,Pediatrics,Columbus,NY
+2943,Ambulance,Gastroenterology,Boston,MI
+2944,Lab,Oncology,Detroit,NY
+2945,Clinic,Oncology,Indianapolis,AL
+2946,Pharmacy,Pulmonology,Houston,IL
+2947,Hospital,Pediatrics,Houston,WA
+2948,Lab,Endocrinology,Richmond,WA
+2949,Hospital,Cardiology,Baltimore,MO
+2950,Pharmacy,Orthopedics,Baltimore,MI
+2951,Clinic,Oncology,Charlotte,MN
+2952,Clinic,Dermatology,Phoenix,TN
+2953,Hospital,Pulmonology,Nashville,GA
+2954,Hospital,General Surgery,Houston,OK
+2955,Ambulance,Cardiology,Newark,OR
+2956,Hospital,Pulmonology,New York,VA
+2957,Specialist,Pediatrics,Atlanta,MN
+2958,Clinic,Endocrinology,Milwaukee,FL
+2959,Pharmacy,Internal Medicine,New York,PA
+2960,Specialist,Psychiatry,Boston,MD
+2961,Lab,Internal Medicine,Philadelphia,AZ
+2962,Hospital,Radiology,Indianapolis,PA
+2963,Lab,Orthopedics,Richmond,TX
+2964,Hospital,Psychiatry,Boston,OH
+2965,Lab,Pulmonology,Baltimore,NC
+2966,Lab,Psychiatry,Miami,WA
+2967,Hospital,Neurology,Miami,MN
+2968,Specialist,Internal Medicine,Miami,FL
+2969,Specialist,Pulmonology,Boston,NJ
+2970,Pharmacy,Gastroenterology,Chicago,LA
+2971,Hospital,Dermatology,Newark,SC
+2972,Lab,Pediatrics,Detroit,TN
+2973,Pharmacy,Gastroenterology,Los Angeles,MA
+2974,Lab,Orthopedics,Nashville,IN
+2975,Hospital,Internal Medicine,Miami,MN
+2976,Clinic,Orthopedics,Charlotte,MO
+2977,Pharmacy,Psychiatry,Phoenix,WA
+2978,Hospital,Pediatrics,Miami,TX
+2979,Specialist,Pulmonology,Boston,GA
+2980,Lab,Oncology,Boston,CA
+2981,Clinic,Endocrinology,Kansas City,CA
+2982,Hospital,General Surgery,Charlotte,PA
+2983,Hospital,Endocrinology,Detroit,NC
+2984,Ambulance,Cardiology,Kansas City,MI
+2985,Ambulance,Orthopedics,Chicago,MO
+2986,Hospital,Oncology,Atlanta,KY
+2987,Hospital,Cardiology,Houston,UT
+2988,Lab,Psychiatry,Los Angeles,MI
+2989,Specialist,Psychiatry,Los Angeles,MO
+2990,Specialist,Pulmonology,Philadelphia,UT
+2991,Clinic,Oncology,Kansas City,NY
+2992,Hospital,Radiology,Kansas City,FL
+2993,Pharmacy,Gastroenterology,Newark,MA
+2994,Ambulance,Radiology,Baltimore,CT
+2995,Clinic,Oncology,Columbus,OH
+2996,Lab,Pulmonology,Phoenix,KY
+2997,Hospital,Endocrinology,Chicago,FL
+2998,Hospital,Cardiology,Los Angeles,NY
+2999,Hospital,General Surgery,Miami,FL
+3000,Hospital,Pulmonology,Baltimore,OR
+3001,Hospital,Internal Medicine,Chicago,MA
+3002,Clinic,Endocrinology,Phoenix,KY
+3003,Hospital,Cardiology,Milwaukee,WI
+3004,Clinic,Endocrinology,New York,WI
+3005,Hospital,Cardiology,Phoenix,NC
+3006,Hospital,Pulmonology,Kansas City,MO
+3007,Lab,Radiology,Richmond,OR
+3008,Hospital,Pediatrics,New York,LA
+3009,Specialist,Pulmonology,Newark,WA
+3010,Hospital,Psychiatry,Phoenix,CO
+3011,Hospital,Neurology,Seattle,UT
+3012,Hospital,Internal Medicine,Boston,LA
+3013,Hospital,Psychiatry,Detroit,NY
+3014,Clinic,Radiology,Indianapolis,GA
+3015,Hospital,Orthopedics,New York,OR
+3016,Specialist,Dermatology,Philadelphia,MD
+3017,Hospital,Internal Medicine,Seattle,OH
+3018,Clinic,Cardiology,Miami,MD
+3019,Hospital,Neurology,Miami,MD
+3020,Clinic,General Surgery,Miami,MA
+3021,Hospital,Oncology,Phoenix,CA
+3022,Hospital,Oncology,Nashville,TX
+3023,Clinic,Endocrinology,Nashville,SC
+3024,Lab,Endocrinology,Richmond,OH
+3025,Hospital,Gastroenterology,Kansas City,MO
+3026,Ambulance,Orthopedics,Los Angeles,CA
+3027,Lab,Pediatrics,Milwaukee,CA
+3028,Hospital,Psychiatry,Indianapolis,MI
+3029,Hospital,Oncology,Richmond,TN
+3030,Lab,Gastroenterology,Columbus,UT
+3031,Clinic,Orthopedics,Newark,AZ
+3032,Pharmacy,General Surgery,Richmond,KY
+3033,Clinic,Pulmonology,New York,IL
+3034,Hospital,Cardiology,Chicago,IN
+3035,Hospital,Psychiatry,Newark,CO
+3036,Specialist,General Surgery,Nashville,FL
+3037,Clinic,Pulmonology,Houston,AL
+3038,Hospital,General Surgery,Newark,CA
+3039,Specialist,Internal Medicine,Richmond,MO
+3040,Specialist,General Surgery,Newark,PA
+3041,Pharmacy,Internal Medicine,Philadelphia,SC
+3042,Specialist,General Surgery,Columbus,NY
+3043,Hospital,Internal Medicine,New York,WA
+3044,Specialist,Internal Medicine,Columbus,AZ
+3045,Hospital,Neurology,Miami,AZ
+3046,Hospital,Orthopedics,Boston,NC
+3047,Hospital,Psychiatry,Columbus,TN
+3048,Hospital,Radiology,Columbus,NJ
+3049,Hospital,Internal Medicine,Kansas City,IN
+3050,Specialist,Pulmonology,Miami,CO
+3051,Clinic,Internal Medicine,Chicago,AL
+3052,Hospital,General Surgery,Miami,TN
+3053,Clinic,Internal Medicine,Columbus,CO
+3054,Hospital,Orthopedics,Houston,UT
+3055,Hospital,Orthopedics,Seattle,PA
+3056,Pharmacy,Orthopedics,Phoenix,PA
+3057,Specialist,Radiology,Charlotte,MI
+3058,Clinic,Dermatology,Charlotte,UT
+3059,Hospital,Cardiology,Newark,MA
+3060,Hospital,Internal Medicine,Chicago,UT
+3061,Clinic,Pediatrics,Philadelphia,TN
+3062,Ambulance,Endocrinology,Kansas City,AL
+3063,Pharmacy,Dermatology,Houston,CT
+3064,Lab,Endocrinology,Houston,KY
+3065,Hospital,Endocrinology,Boston,MI
+3066,Specialist,Radiology,Charlotte,CA
+3067,Hospital,Oncology,Nashville,AZ
+3068,Hospital,Cardiology,Philadelphia,NY
+3069,Hospital,Dermatology,Indianapolis,AZ
+3070,Hospital,Psychiatry,Atlanta,TN
+3071,Hospital,Dermatology,Seattle,GA
+3072,Specialist,Gastroenterology,Columbus,OR
+3073,Clinic,Dermatology,Chicago,VA
+3074,Pharmacy,General Surgery,Richmond,MA
+3075,Clinic,Orthopedics,Seattle,IL
+3076,Clinic,Dermatology,Charlotte,UT
+3077,Specialist,Cardiology,Philadelphia,GA
+3078,Pharmacy,General Surgery,Columbus,WA
+3079,Pharmacy,Cardiology,Charlotte,WI
+3080,Hospital,Orthopedics,Newark,MA
+3081,Specialist,Endocrinology,New York,OR
+3082,Ambulance,Endocrinology,Miami,MD
+3083,Clinic,Orthopedics,Houston,MI
+3084,Hospital,Internal Medicine,Charlotte,MN
+3085,Hospital,Endocrinology,Newark,TN
+3086,Clinic,General Surgery,Phoenix,SC
+3087,Hospital,Internal Medicine,Newark,CO
+3088,Clinic,Oncology,Seattle,SC
+3089,Hospital,Oncology,Houston,NJ
+3090,Clinic,Neurology,Detroit,VA
+3091,Hospital,Radiology,Newark,OR
+3092,Clinic,Cardiology,Newark,OR
+3093,Hospital,Oncology,Philadelphia,OR
+3094,Specialist,Dermatology,Chicago,MD
+3095,Clinic,Pediatrics,Charlotte,SC
+3096,Lab,Endocrinology,Boston,MA
+3097,Ambulance,Internal Medicine,Detroit,OH
+3098,Pharmacy,Neurology,Charlotte,IL
+3099,Pharmacy,Pulmonology,Newark,IN
+3100,Pharmacy,Radiology,Richmond,NY
+3101,Hospital,Radiology,Milwaukee,MA
+3102,Clinic,Pediatrics,Milwaukee,MO
+3103,Clinic,Endocrinology,New York,CO
+3104,Hospital,Oncology,Newark,IL
+3105,Specialist,Endocrinology,Atlanta,CO
+3106,Pharmacy,Dermatology,Newark,OR
+3107,Hospital,Endocrinology,Milwaukee,OH
+3108,Specialist,Endocrinology,Kansas City,OH
+3109,Specialist,Radiology,Boston,OR
+3110,Pharmacy,Radiology,Newark,TX
+3111,Clinic,General Surgery,Newark,MO
+3112,Clinic,Orthopedics,Los Angeles,TX
+3113,Lab,Orthopedics,Atlanta,TN
+3114,Hospital,Neurology,Charlotte,MD
+3115,Clinic,Neurology,New York,MN
+3116,Hospital,Endocrinology,Phoenix,OR
+3117,Lab,General Surgery,Columbus,MO
+3118,Clinic,General Surgery,Milwaukee,MO
+3119,Pharmacy,Pediatrics,Newark,OR
+3120,Specialist,Orthopedics,Richmond,MO
+3121,Clinic,Endocrinology,Philadelphia,AZ
+3122,Clinic,Oncology,Richmond,MD
+3123,Specialist,Internal Medicine,Kansas City,LA
+3124,Hospital,Pediatrics,Baltimore,CT
+3125,Pharmacy,Internal Medicine,Richmond,AL
+3126,Pharmacy,Psychiatry,Los Angeles,MD
+3127,Hospital,Internal Medicine,Miami,MI
+3128,Clinic,Psychiatry,Houston,IL
+3129,Hospital,General Surgery,Richmond,CA
+3130,Lab,Dermatology,Kansas City,CO
+3131,Hospital,Cardiology,Phoenix,LA
+3132,Hospital,Psychiatry,Nashville,NY
+3133,Clinic,Neurology,Indianapolis,AL
+3134,Specialist,Pediatrics,Atlanta,LA
+3135,Clinic,Neurology,Los Angeles,NY
+3136,Hospital,Oncology,Charlotte,PA
+3137,Specialist,Internal Medicine,Newark,NC
+3138,Pharmacy,Psychiatry,Los Angeles,FL
+3139,Specialist,Internal Medicine,Nashville,GA
+3140,Clinic,Radiology,Boston,UT
+3141,Lab,Gastroenterology,Kansas City,IN
+3142,Hospital,Pediatrics,Milwaukee,TX
+3143,Hospital,Pulmonology,Boston,PA
+3144,Pharmacy,Dermatology,Richmond,LA
+3145,Hospital,Pediatrics,Philadelphia,MO
+3146,Clinic,Internal Medicine,Boston,OK
+3147,Pharmacy,Orthopedics,Kansas City,MI
+3148,Specialist,Internal Medicine,Detroit,MI
+3149,Clinic,Pediatrics,Philadelphia,MN
+3150,Specialist,Orthopedics,Columbus,WA
+3151,Hospital,Pulmonology,Philadelphia,VA
+3152,Hospital,Oncology,Detroit,OR
+3153,Ambulance,Pulmonology,New York,IN
+3154,Lab,Orthopedics,Seattle,VA
+3155,Pharmacy,Neurology,Richmond,SC
+3156,Specialist,Orthopedics,Detroit,MA
+3157,Clinic,Gastroenterology,Chicago,SC
+3158,Specialist,General Surgery,Nashville,MI
+3159,Hospital,Dermatology,Detroit,VA
+3160,Clinic,General Surgery,Columbus,IN
+3161,Specialist,Gastroenterology,Milwaukee,IL
+3162,Hospital,Gastroenterology,Atlanta,IL
+3163,Pharmacy,General Surgery,New York,MO
+3164,Specialist,Neurology,Nashville,OK
+3165,Lab,Gastroenterology,Columbus,IN
+3166,Hospital,General Surgery,Indianapolis,OR
+3167,Specialist,Psychiatry,Baltimore,SC
+3168,Clinic,Cardiology,Baltimore,VA
+3169,Lab,Internal Medicine,Seattle,KY
+3170,Lab,Neurology,Miami,OR
+3171,Specialist,Dermatology,Milwaukee,UT
+3172,Pharmacy,Endocrinology,Houston,CO
+3173,Specialist,Orthopedics,Charlotte,NC
+3174,Specialist,Pediatrics,Philadelphia,IN
+3175,Clinic,Dermatology,Houston,OH
+3176,Hospital,Radiology,Los Angeles,LA
+3177,Pharmacy,Pulmonology,Milwaukee,TX
+3178,Pharmacy,Gastroenterology,Nashville,GA
+3179,Hospital,Endocrinology,Detroit,IN
+3180,Clinic,General Surgery,Richmond,AZ
+3181,Clinic,Internal Medicine,Charlotte,LA
+3182,Clinic,Oncology,Houston,IN
+3183,Lab,Endocrinology,Miami,MO
+3184,Pharmacy,General Surgery,Atlanta,OK
+3185,Ambulance,Pediatrics,Baltimore,UT
+3186,Pharmacy,Radiology,Baltimore,PA
+3187,Lab,Psychiatry,Houston,IN
+3188,Specialist,General Surgery,Miami,WA
+3189,Pharmacy,Dermatology,Phoenix,VA
+3190,Hospital,Oncology,Milwaukee,AL
+3191,Lab,Neurology,Indianapolis,KY
+3192,Hospital,Radiology,Houston,KY
+3193,Hospital,Endocrinology,New York,OK
+3194,Hospital,Radiology,Nashville,TX
+3195,Hospital,Dermatology,Newark,MO
+3196,Pharmacy,Internal Medicine,Nashville,WA
+3197,Lab,Dermatology,Columbus,PA
+3198,Hospital,Dermatology,Miami,MI
+3199,Specialist,Orthopedics,Los Angeles,MN
+3200,Specialist,Radiology,Baltimore,OK
+3201,Specialist,Psychiatry,New York,TX
+3202,Specialist,Cardiology,Milwaukee,GA
+3203,Specialist,Internal Medicine,Richmond,CA
+3204,Hospital,Gastroenterology,Philadelphia,PA
+3205,Ambulance,Psychiatry,Chicago,VA
+3206,Specialist,Neurology,Los Angeles,MN
+3207,Clinic,Pulmonology,Chicago,IN
+3208,Hospital,Pediatrics,Los Angeles,TX
+3209,Hospital,Dermatology,Nashville,MA
+3210,Hospital,Neurology,Richmond,IL
+3211,Hospital,Cardiology,Phoenix,OK
+3212,Specialist,Gastroenterology,Boston,MN
+3213,Hospital,Pulmonology,Columbus,AZ
+3214,Clinic,Neurology,Seattle,IN
+3215,Hospital,Internal Medicine,Columbus,NY
+3216,Hospital,Pulmonology,Philadelphia,MI
+3217,Pharmacy,Oncology,Newark,CO
+3218,Hospital,Gastroenterology,Detroit,VA
+3219,Pharmacy,General Surgery,Kansas City,SC
+3220,Clinic,Endocrinology,Nashville,VA
+3221,Hospital,Gastroenterology,Kansas City,SC
+3222,Specialist,Neurology,Columbus,MI
+3223,Pharmacy,Cardiology,Kansas City,IN
+3224,Hospital,Oncology,Houston,MA
+3225,Specialist,Psychiatry,New York,CA
+3226,Hospital,Endocrinology,Los Angeles,PA
+3227,Clinic,Gastroenterology,Milwaukee,PA
+3228,Clinic,Pediatrics,Indianapolis,CA
+3229,Hospital,Cardiology,Baltimore,LA
+3230,Lab,Oncology,Miami,OH
+3231,Lab,Radiology,Seattle,PA
+3232,Pharmacy,Cardiology,Atlanta,IN
+3233,Clinic,Neurology,Kansas City,MD
+3234,Specialist,Endocrinology,Phoenix,AZ
+3235,Specialist,General Surgery,Columbus,NC
+3236,Clinic,Internal Medicine,New York,CT
+3237,Hospital,Pulmonology,Philadelphia,MI
+3238,Hospital,Dermatology,Los Angeles,AZ
+3239,Ambulance,Oncology,Indianapolis,SC
+3240,Clinic,Neurology,Kansas City,WA
+3241,Lab,Pediatrics,Indianapolis,NC
+3242,Hospital,Endocrinology,Los Angeles,SC
+3243,Ambulance,Radiology,Chicago,NJ
+3244,Lab,Psychiatry,New York,AZ
+3245,Hospital,Cardiology,Houston,FL
+3246,Hospital,General Surgery,Columbus,PA
+3247,Clinic,Dermatology,Newark,AZ
+3248,Clinic,Pulmonology,Phoenix,MO
+3249,Clinic,Dermatology,Chicago,CO
+3250,Hospital,Gastroenterology,Kansas City,FL
+3251,Pharmacy,Pulmonology,Philadelphia,UT
+3252,Hospital,Psychiatry,Richmond,GA
+3253,Specialist,Cardiology,Philadelphia,TN
+3254,Specialist,Neurology,Boston,IL
+3255,Pharmacy,Psychiatry,Charlotte,WA
+3256,Hospital,General Surgery,Charlotte,MD
+3257,Clinic,Dermatology,Los Angeles,CT
+3258,Hospital,Oncology,Newark,MN
+3259,Specialist,General Surgery,Seattle,OR
+3260,Hospital,Cardiology,Seattle,MN
+3261,Hospital,Pulmonology,Richmond,CT
+3262,Hospital,Cardiology,Kansas City,LA
+3263,Pharmacy,Pulmonology,Boston,NJ
+3264,Ambulance,Neurology,Boston,MD
+3265,Hospital,Gastroenterology,Milwaukee,CA
+3266,Hospital,Gastroenterology,Columbus,MD
+3267,Pharmacy,General Surgery,Chicago,CO
+3268,Hospital,Radiology,Nashville,SC
+3269,Pharmacy,General Surgery,Seattle,CT
+3270,Clinic,Dermatology,Miami,NC
+3271,Hospital,Oncology,Milwaukee,MO
+3272,Hospital,Pediatrics,Nashville,CA
+3273,Pharmacy,Radiology,Miami,OH
+3274,Hospital,Psychiatry,Nashville,CA
+3275,Hospital,Internal Medicine,New York,OR
+3276,Hospital,Psychiatry,Chicago,WI
+3277,Clinic,Psychiatry,Philadelphia,CA
+3278,Hospital,Neurology,Boston,WI
+3279,Pharmacy,General Surgery,Chicago,CT
+3280,Specialist,General Surgery,Houston,NC
+3281,Clinic,Pediatrics,Baltimore,NJ
+3282,Hospital,Cardiology,Philadelphia,CO
+3283,Clinic,Neurology,Charlotte,MN
+3284,Specialist,Pediatrics,Indianapolis,MA
+3285,Hospital,Dermatology,Philadelphia,AL
+3286,Hospital,Psychiatry,New York,FL
+3287,Pharmacy,Neurology,Baltimore,CA
+3288,Clinic,Pulmonology,Kansas City,LA
+3289,Specialist,Oncology,New York,OH
+3290,Pharmacy,Internal Medicine,Columbus,GA
+3291,Hospital,Pulmonology,Seattle,IN
+3292,Lab,Dermatology,Nashville,NJ
+3293,Hospital,Neurology,Charlotte,AL
+3294,Hospital,Oncology,New York,PA
+3295,Clinic,Psychiatry,Seattle,SC
+3296,Clinic,Pediatrics,Seattle,MA
+3297,Specialist,Pulmonology,Milwaukee,TX
+3298,Hospital,Endocrinology,Chicago,AL
+3299,Hospital,Cardiology,Detroit,VA
+3300,Hospital,Oncology,Chicago,OK
+3301,Hospital,Psychiatry,Phoenix,GA
+3302,Hospital,Radiology,New York,CT
+3303,Clinic,Cardiology,Charlotte,FL
+3304,Lab,Pulmonology,New York,MO
+3305,Clinic,Oncology,Richmond,IL
+3306,Hospital,Pediatrics,Milwaukee,AZ
+3307,Hospital,Dermatology,Nashville,MI
+3308,Pharmacy,Pulmonology,Richmond,OH
+3309,Pharmacy,General Surgery,Baltimore,MO
+3310,Clinic,Orthopedics,Richmond,SC
+3311,Specialist,Psychiatry,Newark,IL
+3312,Pharmacy,Orthopedics,Atlanta,MI
+3313,Specialist,Orthopedics,Boston,IN
+3314,Lab,Neurology,Newark,CO
+3315,Clinic,Psychiatry,Miami,MN
+3316,Specialist,Cardiology,Columbus,KY
+3317,Pharmacy,Oncology,Miami,MN
+3318,Hospital,Gastroenterology,Richmond,WI
+3319,Specialist,Pediatrics,New York,CT
+3320,Lab,Pulmonology,Milwaukee,MI
+3321,Pharmacy,Psychiatry,Miami,TX
+3322,Clinic,Endocrinology,Seattle,GA
+3323,Hospital,Pulmonology,Boston,OR
+3324,Clinic,Endocrinology,Detroit,FL
+3325,Specialist,Dermatology,Nashville,MO
+3326,Hospital,Gastroenterology,Phoenix,AZ
+3327,Ambulance,Internal Medicine,Indianapolis,MA
+3328,Specialist,Endocrinology,Philadelphia,AZ
+3329,Pharmacy,Internal Medicine,Nashville,CO
+3330,Specialist,Dermatology,Phoenix,IL
+3331,Clinic,Internal Medicine,Miami,TN
+3332,Hospital,Orthopedics,Indianapolis,WA
+3333,Hospital,Pulmonology,Philadelphia,OH
+3334,Specialist,Pulmonology,Baltimore,WI
+3335,Lab,Radiology,New York,UT
+3336,Pharmacy,Dermatology,Seattle,OH
+3337,Pharmacy,Dermatology,Phoenix,AZ
+3338,Clinic,Endocrinology,Charlotte,VA
+3339,Hospital,Internal Medicine,Columbus,SC
+3340,Hospital,Oncology,Philadelphia,MO
+3341,Pharmacy,Dermatology,Chicago,OK
+3342,Clinic,Endocrinology,Charlotte,VA
+3343,Hospital,Neurology,Atlanta,IL
+3344,Pharmacy,Oncology,Los Angeles,KY
+3345,Clinic,Dermatology,Indianapolis,MA
+3346,Pharmacy,Neurology,Miami,OK
+3347,Specialist,Endocrinology,Philadelphia,MI
+3348,Pharmacy,Endocrinology,Nashville,MI
+3349,Lab,Oncology,Philadelphia,TX
+3350,Specialist,Cardiology,New York,CT
+3351,Pharmacy,Pulmonology,Philadelphia,CA
+3352,Hospital,Internal Medicine,Milwaukee,TN
+3353,Hospital,Cardiology,Milwaukee,TN
+3354,Hospital,Psychiatry,Chicago,WA
+3355,Specialist,Psychiatry,Philadelphia,KY
+3356,Clinic,Psychiatry,Phoenix,VA
+3357,Hospital,Pulmonology,Los Angeles,WI
+3358,Hospital,General Surgery,Philadelphia,OH
+3359,Lab,Pulmonology,Milwaukee,MN
+3360,Specialist,Orthopedics,Seattle,TX
+3361,Specialist,Oncology,Miami,WA
+3362,Pharmacy,Psychiatry,Milwaukee,TN
+3363,Hospital,General Surgery,Boston,AZ
+3364,Clinic,Neurology,Chicago,NC
+3365,Ambulance,General Surgery,Detroit,CA
+3366,Clinic,General Surgery,Philadelphia,LA
+3367,Pharmacy,Endocrinology,Atlanta,AL
+3368,Lab,Orthopedics,Richmond,IN
+3369,Hospital,Radiology,Kansas City,SC
+3370,Clinic,Orthopedics,Charlotte,SC
+3371,Hospital,Internal Medicine,Indianapolis,OK
+3372,Clinic,Dermatology,Baltimore,TN
+3373,Specialist,Dermatology,New York,KY
+3374,Specialist,Cardiology,New York,LA
+3375,Ambulance,Radiology,Richmond,NY
+3376,Pharmacy,Psychiatry,Phoenix,VA
+3377,Specialist,Internal Medicine,Kansas City,KY
+3378,Specialist,Pulmonology,Richmond,OR
+3379,Hospital,Neurology,Philadelphia,SC
+3380,Hospital,Internal Medicine,Philadelphia,NY
+3381,Hospital,Radiology,Miami,MN
+3382,Hospital,Pulmonology,Nashville,UT
+3383,Clinic,Dermatology,Baltimore,MI
+3384,Lab,Oncology,Detroit,MN
+3385,Hospital,Psychiatry,Philadelphia,MD
+3386,Specialist,Orthopedics,Milwaukee,VA
+3387,Hospital,Oncology,Nashville,MN
+3388,Specialist,Oncology,Nashville,UT
+3389,Hospital,Orthopedics,Chicago,MO
+3390,Pharmacy,Endocrinology,Philadelphia,VA
+3391,Clinic,Pulmonology,Detroit,MN
+3392,Clinic,Pulmonology,Columbus,NJ
+3393,Clinic,Dermatology,Seattle,VA
+3394,Clinic,Dermatology,Miami,NY
+3395,Hospital,Orthopedics,Chicago,CO
+3396,Clinic,Internal Medicine,Kansas City,KY
+3397,Clinic,Radiology,Chicago,CT
+3398,Pharmacy,Neurology,Baltimore,WI
+3399,Lab,General Surgery,Detroit,FL
+3400,Pharmacy,Oncology,Atlanta,CO
+3401,Clinic,Dermatology,Baltimore,MI
+3402,Clinic,General Surgery,Richmond,MN
+3403,Lab,Radiology,Milwaukee,MO
+3404,Pharmacy,Pediatrics,Chicago,TN
+3405,Hospital,Psychiatry,New York,TN
+3406,Clinic,Oncology,Chicago,VA
+3407,Pharmacy,Dermatology,Seattle,OR
+3408,Specialist,Neurology,Houston,WA
+3409,Clinic,Orthopedics,Baltimore,OR
+3410,Lab,Pulmonology,Indianapolis,OK
+3411,Hospital,Endocrinology,Atlanta,NY
+3412,Specialist,Radiology,Kansas City,NJ
+3413,Specialist,Psychiatry,Phoenix,CA
+3414,Hospital,Pediatrics,Phoenix,NY
+3415,Pharmacy,Pediatrics,Philadelphia,GA
+3416,Pharmacy,Orthopedics,Atlanta,CO
+3417,Specialist,Orthopedics,Columbus,AL
+3418,Hospital,Gastroenterology,Houston,UT
+3419,Pharmacy,Pediatrics,New York,CA
+3420,Pharmacy,Pediatrics,Los Angeles,MD
+3421,Specialist,Oncology,Atlanta,LA
+3422,Clinic,Neurology,Atlanta,VA
+3423,Clinic,Neurology,Indianapolis,CA
+3424,Hospital,Dermatology,Phoenix,FL
+3425,Hospital,Endocrinology,Indianapolis,TN
+3426,Hospital,General Surgery,Nashville,OR
+3427,Hospital,Pediatrics,Los Angeles,FL
+3428,Hospital,Cardiology,Kansas City,MD
+3429,Hospital,Endocrinology,Nashville,WA
+3430,Hospital,Neurology,Charlotte,AZ
+3431,Hospital,Radiology,Seattle,NY
+3432,Hospital,Orthopedics,Philadelphia,MD
+3433,Lab,General Surgery,Baltimore,LA
+3434,Clinic,Neurology,Boston,MO
+3435,Hospital,Psychiatry,Houston,WI
+3436,Lab,General Surgery,Phoenix,NY
+3437,Specialist,Gastroenterology,Phoenix,OK
+3438,Pharmacy,General Surgery,Richmond,MI
+3439,Clinic,Psychiatry,Philadelphia,GA
+3440,Pharmacy,Endocrinology,Miami,NJ
+3441,Ambulance,Radiology,Houston,NJ
+3442,Ambulance,Orthopedics,New York,AZ
+3443,Hospital,Oncology,Seattle,KY
+3444,Specialist,Endocrinology,Atlanta,AZ
+3445,Lab,Oncology,Indianapolis,OH
+3446,Hospital,Psychiatry,Milwaukee,MA
+3447,Pharmacy,Gastroenterology,Richmond,UT
+3448,Clinic,Cardiology,Columbus,SC
+3449,Clinic,Dermatology,Kansas City,CA
+3450,Clinic,Dermatology,Chicago,SC
+3451,Specialist,General Surgery,Nashville,GA
+3452,Specialist,Radiology,Los Angeles,WA
+3453,Specialist,Internal Medicine,Indianapolis,TN
+3454,Pharmacy,General Surgery,Houston,OR
+3455,Ambulance,Internal Medicine,Detroit,MN
+3456,Ambulance,Internal Medicine,Atlanta,WI
+3457,Specialist,Psychiatry,Atlanta,OH
+3458,Clinic,Cardiology,Columbus,MI
+3459,Specialist,Pulmonology,Newark,TN
+3460,Clinic,Dermatology,Boston,NJ
+3461,Hospital,Psychiatry,New York,OR
+3462,Hospital,Neurology,Seattle,MA
+3463,Clinic,Radiology,Atlanta,CO
+3464,Clinic,Gastroenterology,New York,AL
+3465,Hospital,Cardiology,Indianapolis,OR
+3466,Lab,Internal Medicine,Detroit,CA
+3467,Pharmacy,Psychiatry,Kansas City,TX
+3468,Pharmacy,Gastroenterology,Newark,MA
+3469,Hospital,Oncology,Seattle,GA
+3470,Hospital,Psychiatry,Milwaukee,CO
+3471,Lab,Pediatrics,Philadelphia,MO
+3472,Hospital,Gastroenterology,Richmond,OR
+3473,Specialist,Pediatrics,Columbus,CA
+3474,Specialist,Pulmonology,Boston,CT
+3475,Hospital,Pediatrics,Houston,WA
+3476,Clinic,Radiology,Indianapolis,GA
+3477,Pharmacy,Cardiology,Phoenix,OH
+3478,Hospital,Orthopedics,New York,AL
+3479,Lab,Psychiatry,Baltimore,VA
+3480,Lab,Neurology,Nashville,IN
+3481,Hospital,Orthopedics,New York,MO
+3482,Clinic,Radiology,Baltimore,WA
+3483,Pharmacy,Cardiology,Indianapolis,WI
+3484,Clinic,Oncology,Los Angeles,AL
+3485,Clinic,Internal Medicine,Boston,WA
+3486,Specialist,Cardiology,Houston,PA
+3487,Clinic,Dermatology,Houston,GA
+3488,Hospital,General Surgery,Boston,OK
+3489,Specialist,Cardiology,Newark,MI
+3490,Pharmacy,Pediatrics,Los Angeles,UT
+3491,Hospital,Dermatology,Newark,IL
+3492,Ambulance,Cardiology,Los Angeles,NC
+3493,Pharmacy,Dermatology,Seattle,OH
+3494,Clinic,Dermatology,New York,NY
+3495,Hospital,Cardiology,Baltimore,MD
+3496,Hospital,Pulmonology,Boston,TX
+3497,Hospital,Radiology,New York,AZ
+3498,Hospital,Psychiatry,Nashville,CA
+3499,Hospital,Cardiology,Phoenix,AZ
+3500,Hospital,Neurology,Milwaukee,CO
+3501,Specialist,Neurology,Houston,VA
+3502,Specialist,Psychiatry,Seattle,AL
+3503,Clinic,Oncology,Nashville,WA
+3504,Specialist,Dermatology,Los Angeles,OK
+3505,Lab,Radiology,Atlanta,MN
+3506,Clinic,Pediatrics,Detroit,CO
+3507,Hospital,Pediatrics,Boston,NY
+3508,Pharmacy,Gastroenterology,Richmond,CT
+3509,Specialist,General Surgery,Miami,MI
+3510,Clinic,Pediatrics,New York,FL
+3511,Hospital,Radiology,Baltimore,AZ
+3512,Hospital,Pediatrics,Nashville,NC
+3513,Ambulance,Radiology,Miami,KY
+3514,Specialist,Orthopedics,Chicago,CT
+3515,Clinic,Pediatrics,Los Angeles,KY
+3516,Clinic,Cardiology,Philadelphia,NY
+3517,Specialist,Endocrinology,Baltimore,IL
+3518,Clinic,Orthopedics,Baltimore,MI
+3519,Hospital,Gastroenterology,Detroit,TX
+3520,Hospital,Gastroenterology,Newark,PA
+3521,Specialist,Oncology,Seattle,PA
+3522,Hospital,Pediatrics,Richmond,LA
+3523,Specialist,Neurology,Los Angeles,FL
+3524,Hospital,Radiology,Baltimore,MO
+3525,Hospital,Cardiology,Houston,PA
+3526,Hospital,Pediatrics,Detroit,IL
+3527,Clinic,Radiology,Los Angeles,TX
+3528,Pharmacy,Gastroenterology,Milwaukee,FL
+3529,Pharmacy,Cardiology,Miami,AL
+3530,Hospital,Cardiology,Phoenix,CO
+3531,Hospital,Oncology,Detroit,OK
+3532,Specialist,Radiology,Miami,AZ
+3533,Ambulance,Gastroenterology,Detroit,KY
+3534,Hospital,General Surgery,Columbus,LA
+3535,Pharmacy,Gastroenterology,Columbus,GA
+3536,Hospital,General Surgery,Charlotte,AL
+3537,Pharmacy,Endocrinology,Milwaukee,OK
+3538,Pharmacy,Dermatology,Los Angeles,WI
+3539,Hospital,Oncology,Houston,MA
+3540,Pharmacy,Psychiatry,Columbus,NC
+3541,Ambulance,Pediatrics,Nashville,WA
+3542,Pharmacy,Dermatology,Chicago,WA
+3543,Lab,Radiology,Detroit,GA
+3544,Clinic,Pulmonology,Miami,LA
+3545,Specialist,Psychiatry,Houston,WI
+3546,Hospital,Pediatrics,Richmond,GA
+3547,Lab,General Surgery,Chicago,LA
+3548,Hospital,Psychiatry,Indianapolis,VA
+3549,Hospital,Orthopedics,Richmond,WA
+3550,Clinic,Pulmonology,Boston,TX
+3551,Clinic,Psychiatry,Seattle,CA
+3552,Hospital,Neurology,Philadelphia,MA
+3553,Clinic,Oncology,Columbus,LA
+3554,Pharmacy,Orthopedics,Newark,PA
+3555,Ambulance,Oncology,Indianapolis,NY
+3556,Clinic,Radiology,Richmond,OK
+3557,Hospital,Gastroenterology,Detroit,MN
+3558,Lab,Neurology,Detroit,KY
+3559,Clinic,Neurology,Richmond,FL
+3560,Lab,Internal Medicine,Indianapolis,NJ
+3561,Hospital,Radiology,Boston,KY
+3562,Clinic,Internal Medicine,Houston,NY
+3563,Hospital,Orthopedics,Seattle,LA
+3564,Clinic,Oncology,Nashville,MI
+3565,Clinic,Oncology,Los Angeles,IN
+3566,Clinic,Endocrinology,New York,IL
+3567,Hospital,Dermatology,Miami,WA
+3568,Hospital,Orthopedics,Philadelphia,NJ
+3569,Specialist,Radiology,Indianapolis,WI
+3570,Hospital,Dermatology,Boston,MA
+3571,Hospital,Gastroenterology,Los Angeles,GA
+3572,Specialist,General Surgery,Kansas City,SC
+3573,Pharmacy,Psychiatry,Indianapolis,GA
+3574,Pharmacy,Endocrinology,Phoenix,WI
+3575,Hospital,Radiology,Kansas City,KY
+3576,Pharmacy,Radiology,Milwaukee,MD
+3577,Pharmacy,Radiology,Atlanta,MO
+3578,Specialist,Radiology,Chicago,VA
+3579,Clinic,Gastroenterology,Detroit,MO
+3580,Hospital,Pediatrics,Phoenix,TN
+3581,Clinic,Oncology,Los Angeles,TX
+3582,Hospital,Gastroenterology,Nashville,TN
+3583,Lab,Neurology,Detroit,MN
+3584,Clinic,Orthopedics,Atlanta,MA
+3585,Hospital,Endocrinology,Kansas City,SC
+3586,Hospital,Radiology,Miami,LA
+3587,Hospital,Neurology,Milwaukee,TN
+3588,Pharmacy,Orthopedics,Kansas City,LA
+3589,Specialist,Pediatrics,Baltimore,WI
+3590,Hospital,Internal Medicine,Richmond,OK
+3591,Pharmacy,Pediatrics,Richmond,VA
+3592,Clinic,Neurology,Detroit,MD
+3593,Hospital,Neurology,Detroit,MO
+3594,Hospital,Pediatrics,New York,OK
+3595,Lab,Dermatology,Columbus,CO
+3596,Specialist,Endocrinology,Baltimore,UT
+3597,Specialist,Oncology,Atlanta,FL
+3598,Hospital,Neurology,Kansas City,GA
+3599,Hospital,Psychiatry,Philadelphia,CA
+3600,Clinic,Internal Medicine,Philadelphia,AL
+3601,Hospital,Neurology,Milwaukee,FL
+3602,Ambulance,Endocrinology,Phoenix,MI
+3603,Clinic,Dermatology,Milwaukee,WA
+3604,Lab,Endocrinology,Detroit,KY
+3605,Clinic,Pulmonology,Newark,FL
+3606,Specialist,General Surgery,Richmond,GA
+3607,Clinic,Psychiatry,New York,IN
+3608,Hospital,Endocrinology,New York,CA
+3609,Pharmacy,Pediatrics,Houston,NC
+3610,Hospital,Pediatrics,Newark,MN
+3611,Clinic,Cardiology,Boston,KY
+3612,Specialist,Oncology,Miami,PA
+3613,Pharmacy,Radiology,Kansas City,MD
+3614,Specialist,Radiology,Columbus,MI
+3615,Hospital,Pediatrics,Nashville,MN
+3616,Clinic,Psychiatry,Columbus,PA
+3617,Specialist,Neurology,Baltimore,IL
+3618,Lab,Endocrinology,Indianapolis,WA
+3619,Specialist,General Surgery,Boston,PA
+3620,Pharmacy,Gastroenterology,Newark,MI
+3621,Ambulance,Orthopedics,Charlotte,MA
+3622,Hospital,Dermatology,Philadelphia,TN
+3623,Pharmacy,Neurology,New York,FL
+3624,Hospital,Orthopedics,Baltimore,MN
+3625,Hospital,Psychiatry,New York,MD
+3626,Hospital,Neurology,Detroit,MD
+3627,Hospital,General Surgery,Charlotte,PA
+3628,Lab,Internal Medicine,New York,MO
+3629,Clinic,Dermatology,Phoenix,OR
+3630,Hospital,Oncology,Chicago,MO
+3631,Pharmacy,Endocrinology,Columbus,UT
+3632,Hospital,Dermatology,Columbus,KY
+3633,Hospital,Pulmonology,Milwaukee,FL
+3634,Hospital,Radiology,Atlanta,OR
+3635,Hospital,Oncology,Miami,FL
+3636,Hospital,Cardiology,Phoenix,GA
+3637,Clinic,Cardiology,Philadelphia,OK
+3638,Specialist,Psychiatry,Charlotte,MD
+3639,Specialist,Oncology,Baltimore,OH
+3640,Hospital,Radiology,Milwaukee,TN
+3641,Hospital,Gastroenterology,Miami,WI
+3642,Hospital,Dermatology,Atlanta,MI
+3643,Hospital,Cardiology,Los Angeles,UT
+3644,Hospital,Psychiatry,Boston,IL
+3645,Ambulance,Dermatology,Columbus,SC
+3646,Hospital,Neurology,Philadelphia,CO
+3647,Pharmacy,Internal Medicine,Phoenix,OK
+3648,Hospital,Gastroenterology,Phoenix,MD
+3649,Lab,Dermatology,Houston,GA
+3650,Hospital,Internal Medicine,Columbus,AL
+3651,Clinic,Internal Medicine,Atlanta,MD
+3652,Hospital,Gastroenterology,Boston,OR
+3653,Pharmacy,Psychiatry,Seattle,MA
+3654,Hospital,Gastroenterology,Nashville,KY
+3655,Pharmacy,Oncology,Charlotte,PA
+3656,Clinic,Pediatrics,Columbus,IN
+3657,Ambulance,Pediatrics,Los Angeles,OK
+3658,Specialist,Psychiatry,Chicago,LA
+3659,Hospital,Radiology,Los Angeles,VA
+3660,Specialist,Dermatology,Los Angeles,AL
+3661,Specialist,Pediatrics,New York,MD
+3662,Clinic,Pulmonology,Houston,NC
+3663,Specialist,Cardiology,Houston,AL
+3664,Specialist,Dermatology,Kansas City,IL
+3665,Pharmacy,Radiology,Houston,OH
+3666,Hospital,Endocrinology,Miami,MO
+3667,Hospital,Endocrinology,Milwaukee,GA
+3668,Specialist,Gastroenterology,Seattle,MN
+3669,Pharmacy,Internal Medicine,Chicago,IN
+3670,Hospital,Radiology,Baltimore,NC
+3671,Pharmacy,Neurology,Kansas City,TN
+3672,Hospital,Pulmonology,Los Angeles,LA
+3673,Hospital,Orthopedics,Baltimore,WI
+3674,Lab,Gastroenterology,Houston,OH
+3675,Lab,Orthopedics,Los Angeles,FL
+3676,Clinic,Cardiology,Boston,VA
+3677,Clinic,Gastroenterology,Baltimore,OK
+3678,Ambulance,Gastroenterology,Chicago,CA
+3679,Hospital,Orthopedics,Detroit,IL
+3680,Clinic,Neurology,New York,KY
+3681,Hospital,Gastroenterology,Houston,MI
+3682,Hospital,Gastroenterology,Kansas City,KY
+3683,Specialist,Psychiatry,Detroit,IN
+3684,Lab,Oncology,Boston,MA
+3685,Clinic,Endocrinology,Newark,MN
+3686,Clinic,Pediatrics,Nashville,TN
+3687,Hospital,Radiology,Newark,AL
+3688,Pharmacy,Neurology,Boston,TN
+3689,Lab,General Surgery,Seattle,NJ
+3690,Hospital,Pulmonology,Columbus,IN
+3691,Clinic,General Surgery,New York,KY
+3692,Clinic,Pediatrics,Newark,CA
+3693,Hospital,Pulmonology,Newark,GA
+3694,Hospital,Gastroenterology,Atlanta,AL
+3695,Lab,Pulmonology,Miami,MO
+3696,Clinic,Neurology,Milwaukee,SC
+3697,Clinic,Oncology,Kansas City,OK
+3698,Ambulance,Dermatology,Nashville,WA
+3699,Hospital,Dermatology,Milwaukee,WI
+3700,Specialist,Gastroenterology,Nashville,IN
+3701,Pharmacy,Radiology,Miami,NC
+3702,Pharmacy,Psychiatry,Miami,PA
+3703,Hospital,Neurology,Nashville,SC
+3704,Hospital,Oncology,Baltimore,WI
+3705,Pharmacy,Psychiatry,Atlanta,PA
+3706,Specialist,Endocrinology,Indianapolis,OH
+3707,Clinic,Psychiatry,Chicago,IN
+3708,Hospital,Pediatrics,Columbus,AL
+3709,Hospital,Dermatology,Milwaukee,MD
+3710,Pharmacy,Dermatology,Philadelphia,WI
+3711,Hospital,Neurology,Columbus,UT
+3712,Clinic,Pulmonology,Kansas City,NC
+3713,Ambulance,Psychiatry,Milwaukee,NY
+3714,Hospital,Neurology,Boston,CO
+3715,Specialist,Radiology,Miami,UT
+3716,Hospital,Pulmonology,Detroit,WI
+3717,Pharmacy,Pulmonology,Kansas City,AL
+3718,Ambulance,Oncology,Atlanta,CO
+3719,Hospital,Pulmonology,Nashville,NC
+3720,Clinic,General Surgery,Nashville,FL
+3721,Hospital,Endocrinology,Chicago,GA
+3722,Clinic,Orthopedics,Charlotte,MN
+3723,Specialist,Gastroenterology,Columbus,GA
+3724,Hospital,Endocrinology,Detroit,IN
+3725,Ambulance,Neurology,New York,OK
+3726,Lab,Dermatology,Columbus,CA
+3727,Hospital,Neurology,Charlotte,IN
+3728,Hospital,Cardiology,Richmond,IL
+3729,Clinic,Psychiatry,Charlotte,AL
+3730,Hospital,Radiology,Atlanta,OR
+3731,Specialist,Cardiology,Charlotte,GA
+3732,Clinic,Cardiology,Milwaukee,OH
+3733,Clinic,Radiology,Indianapolis,WI
+3734,Clinic,Radiology,Los Angeles,OH
+3735,Clinic,Internal Medicine,Los Angeles,LA
+3736,Pharmacy,Internal Medicine,Milwaukee,MD
+3737,Specialist,Internal Medicine,Los Angeles,TX
+3738,Hospital,Oncology,Milwaukee,SC
+3739,Pharmacy,Endocrinology,Atlanta,OH
+3740,Hospital,Orthopedics,Indianapolis,PA
+3741,Pharmacy,Gastroenterology,Miami,MN
+3742,Specialist,Psychiatry,Newark,NC
+3743,Clinic,Gastroenterology,Atlanta,OK
+3744,Ambulance,Internal Medicine,Atlanta,OK
+3745,Clinic,Cardiology,Los Angeles,OR
+3746,Clinic,Pediatrics,Newark,MD
+3747,Pharmacy,Radiology,Boston,MA
+3748,Clinic,Oncology,Charlotte,SC
+3749,Clinic,Pediatrics,Detroit,PA
+3750,Hospital,Orthopedics,Richmond,TX
+3751,Lab,Orthopedics,Baltimore,CT
+3752,Clinic,Dermatology,Kansas City,UT
+3753,Specialist,Orthopedics,New York,FL
+3754,Lab,Dermatology,Newark,OR
+3755,Clinic,Gastroenterology,Detroit,FL
+3756,Pharmacy,Psychiatry,Boston,CO
+3757,Clinic,Pulmonology,Atlanta,FL
+3758,Lab,Internal Medicine,Milwaukee,TN
+3759,Hospital,Pulmonology,Indianapolis,OR
+3760,Clinic,Psychiatry,Charlotte,OR
+3761,Hospital,Orthopedics,Newark,CA
+3762,Pharmacy,Internal Medicine,Houston,WI
+3763,Specialist,Pediatrics,Boston,OK
+3764,Hospital,Pulmonology,Milwaukee,OK
+3765,Specialist,Orthopedics,Nashville,TX
+3766,Hospital,General Surgery,Charlotte,KY
+3767,Hospital,Dermatology,Los Angeles,SC
+3768,Specialist,Gastroenterology,Charlotte,NY
+3769,Clinic,Internal Medicine,Milwaukee,NY
+3770,Pharmacy,General Surgery,Baltimore,NY
+3771,Clinic,Neurology,Nashville,LA
+3772,Pharmacy,Radiology,Chicago,NC
+3773,Specialist,Pediatrics,Houston,CO
+3774,Clinic,Orthopedics,New York,LA
+3775,Hospital,General Surgery,Houston,MO
+3776,Specialist,Endocrinology,Seattle,KY
+3777,Hospital,Psychiatry,Baltimore,OH
+3778,Hospital,Orthopedics,Charlotte,IN
+3779,Ambulance,Pulmonology,Richmond,MO
+3780,Specialist,Gastroenterology,Newark,KY
+3781,Pharmacy,Neurology,Baltimore,TX
+3782,Hospital,Pulmonology,Detroit,VA
+3783,Pharmacy,Radiology,Houston,PA
+3784,Pharmacy,Radiology,Columbus,VA
+3785,Clinic,Neurology,Kansas City,UT
+3786,Specialist,Endocrinology,Atlanta,NJ
+3787,Clinic,Neurology,Newark,MA
+3788,Pharmacy,Neurology,Boston,NC
+3789,Pharmacy,General Surgery,Detroit,PA
+3790,Lab,Neurology,Charlotte,CT
+3791,Hospital,Radiology,Richmond,VA
+3792,Pharmacy,Pulmonology,Kansas City,MN
+3793,Specialist,Pediatrics,Chicago,MN
+3794,Specialist,General Surgery,Chicago,GA
+3795,Hospital,Pulmonology,Detroit,SC
+3796,Specialist,Internal Medicine,Richmond,CO
+3797,Specialist,Endocrinology,Milwaukee,MI
+3798,Specialist,Endocrinology,Baltimore,CO
+3799,Clinic,Oncology,Columbus,AZ
+3800,Hospital,Orthopedics,Los Angeles,NY
+3801,Clinic,Endocrinology,Milwaukee,IL
+3802,Hospital,Gastroenterology,Milwaukee,MO
+3803,Hospital,Pediatrics,Columbus,OK
+3804,Pharmacy,Radiology,Boston,TN
+3805,Clinic,Psychiatry,Milwaukee,IN
+3806,Specialist,Oncology,Miami,AL
+3807,Hospital,Dermatology,Charlotte,MO
+3808,Specialist,Orthopedics,Houston,AL
+3809,Specialist,Pediatrics,Newark,IN
+3810,Specialist,Dermatology,Richmond,FL
+3811,Clinic,Psychiatry,Nashville,KY
+3812,Specialist,Dermatology,Los Angeles,CA
+3813,Pharmacy,Radiology,Phoenix,FL
+3814,Clinic,Pulmonology,Atlanta,MD
+3815,Specialist,Orthopedics,Philadelphia,MO
+3816,Hospital,Pediatrics,Phoenix,PA
+3817,Pharmacy,Psychiatry,Charlotte,TN
+3818,Pharmacy,Psychiatry,Charlotte,FL
+3819,Lab,Pulmonology,Columbus,AL
+3820,Specialist,Radiology,Los Angeles,CO
+3821,Hospital,Pediatrics,Detroit,OK
+3822,Hospital,Orthopedics,Indianapolis,VA
+3823,Pharmacy,Dermatology,Charlotte,NC
+3824,Hospital,Orthopedics,Columbus,MI
+3825,Ambulance,Psychiatry,Atlanta,IL
+3826,Hospital,Orthopedics,Kansas City,OR
+3827,Clinic,Endocrinology,Richmond,MO
+3828,Specialist,Orthopedics,Miami,OH
+3829,Clinic,Gastroenterology,Charlotte,OR
+3830,Pharmacy,Gastroenterology,Baltimore,GA
+3831,Hospital,Gastroenterology,Chicago,OH
+3832,Specialist,Pediatrics,Miami,IN
+3833,Hospital,Pediatrics,Nashville,CA
+3834,Clinic,General Surgery,Milwaukee,OK
+3835,Lab,Neurology,New York,CA
+3836,Lab,Psychiatry,Nashville,PA
+3837,Hospital,Gastroenterology,Boston,OK
+3838,Pharmacy,Psychiatry,Detroit,PA
+3839,Clinic,Psychiatry,Philadelphia,OH
+3840,Hospital,Endocrinology,Los Angeles,TX
+3841,Clinic,Cardiology,Seattle,IL
+3842,Hospital,Dermatology,Phoenix,CO
+3843,Specialist,Neurology,Boston,LA
+3844,Specialist,Internal Medicine,Los Angeles,TN
+3845,Hospital,Radiology,Houston,IN
+3846,Hospital,Neurology,Houston,MD
+3847,Ambulance,Radiology,Charlotte,FL
+3848,Clinic,General Surgery,Richmond,UT
+3849,Pharmacy,Dermatology,Philadelphia,MA
+3850,Pharmacy,General Surgery,Phoenix,IN
+3851,Specialist,Cardiology,Columbus,LA
+3852,Lab,Neurology,Columbus,MA
+3853,Pharmacy,Psychiatry,Phoenix,NJ
+3854,Specialist,Neurology,Newark,NY
+3855,Hospital,Cardiology,Philadelphia,PA
+3856,Hospital,Endocrinology,Chicago,MD
+3857,Specialist,General Surgery,Baltimore,WI
+3858,Pharmacy,Internal Medicine,Houston,OR
+3859,Specialist,Pulmonology,New York,FL
+3860,Clinic,Internal Medicine,New York,NC
+3861,Hospital,Neurology,Philadelphia,PA
+3862,Lab,Gastroenterology,Kansas City,OK
+3863,Lab,General Surgery,Nashville,TN
+3864,Hospital,Dermatology,Boston,CA
+3865,Pharmacy,Dermatology,Columbus,NY
+3866,Hospital,Pulmonology,Kansas City,NJ
+3867,Lab,Radiology,Atlanta,MI
+3868,Specialist,Pulmonology,Chicago,MO
+3869,Clinic,Psychiatry,Phoenix,PA
+3870,Hospital,Cardiology,Seattle,GA
+3871,Lab,Pulmonology,Atlanta,PA
+3872,Clinic,Orthopedics,Miami,IL
+3873,Ambulance,Psychiatry,Philadelphia,OR
+3874,Specialist,Pediatrics,New York,FL
+3875,Specialist,Radiology,Philadelphia,WA
+3876,Hospital,Dermatology,Miami,UT
+3877,Hospital,Internal Medicine,Baltimore,MI
+3878,Clinic,Endocrinology,Miami,CO
+3879,Hospital,Psychiatry,Houston,UT
+3880,Clinic,Radiology,Charlotte,KY
+3881,Hospital,General Surgery,Indianapolis,GA
+3882,Hospital,Psychiatry,Richmond,MD
+3883,Hospital,General Surgery,Philadelphia,UT
+3884,Lab,Oncology,Seattle,VA
+3885,Clinic,Internal Medicine,Atlanta,OH
+3886,Clinic,General Surgery,Miami,CO
+3887,Hospital,Pulmonology,Columbus,MD
+3888,Clinic,Dermatology,Nashville,MO
+3889,Hospital,Orthopedics,Philadelphia,WA
+3890,Hospital,Dermatology,Newark,AL
+3891,Hospital,Psychiatry,Indianapolis,IL
+3892,Clinic,Internal Medicine,Kansas City,MA
+3893,Clinic,Endocrinology,Phoenix,TX
+3894,Hospital,Oncology,New York,FL
+3895,Hospital,Pulmonology,Nashville,AL
+3896,Clinic,Pulmonology,Detroit,CO
+3897,Hospital,Cardiology,Chicago,MD
+3898,Clinic,Internal Medicine,Baltimore,FL
+3899,Specialist,Oncology,Indianapolis,CO
+3900,Clinic,Orthopedics,Newark,TX
+3901,Specialist,Endocrinology,Los Angeles,TN
+3902,Pharmacy,Neurology,Philadelphia,SC
+3903,Lab,Neurology,Chicago,CO
+3904,Ambulance,Radiology,Atlanta,CT
+3905,Hospital,Orthopedics,Atlanta,TN
+3906,Specialist,Cardiology,Los Angeles,MI
+3907,Ambulance,Pulmonology,Atlanta,MI
+3908,Clinic,General Surgery,Newark,CA
+3909,Pharmacy,Gastroenterology,Seattle,CT
+3910,Pharmacy,Endocrinology,Houston,IN
+3911,Pharmacy,General Surgery,Houston,OR
+3912,Pharmacy,Gastroenterology,Newark,PA
+3913,Pharmacy,Dermatology,Philadelphia,OH
+3914,Hospital,Pediatrics,Chicago,IL
+3915,Hospital,Neurology,Baltimore,IN
+3916,Ambulance,Endocrinology,Nashville,AL
+3917,Specialist,Dermatology,Baltimore,MD
+3918,Clinic,General Surgery,Houston,IL
+3919,Hospital,Oncology,Baltimore,NC
+3920,Clinic,Cardiology,Kansas City,CO
+3921,Hospital,General Surgery,Miami,PA
+3922,Clinic,Internal Medicine,Baltimore,FL
+3923,Hospital,Cardiology,Los Angeles,GA
+3924,Hospital,General Surgery,Seattle,CO
+3925,Clinic,General Surgery,Newark,MA
+3926,Hospital,Dermatology,Charlotte,OR
+3927,Hospital,Orthopedics,Chicago,LA
+3928,Clinic,Radiology,Miami,SC
+3929,Pharmacy,Orthopedics,Seattle,MA
+3930,Hospital,General Surgery,Detroit,NY
+3931,Clinic,Dermatology,Chicago,OK
+3932,Pharmacy,Dermatology,Baltimore,NY
+3933,Ambulance,Psychiatry,Detroit,GA
+3934,Pharmacy,Dermatology,Boston,NJ
+3935,Specialist,General Surgery,Newark,TN
+3936,Hospital,Pulmonology,Chicago,AZ
+3937,Hospital,Neurology,Phoenix,PA
+3938,Hospital,Radiology,Phoenix,MA
+3939,Lab,Oncology,Charlotte,WI
+3940,Clinic,Oncology,Nashville,NC
+3941,Lab,Orthopedics,Atlanta,FL
+3942,Specialist,Pulmonology,Chicago,KY
+3943,Hospital,Pediatrics,Baltimore,TX
+3944,Ambulance,Gastroenterology,Milwaukee,MO
+3945,Specialist,Orthopedics,Boston,FL
+3946,Clinic,Orthopedics,Milwaukee,NJ
+3947,Pharmacy,Neurology,Seattle,IN
+3948,Hospital,Cardiology,Columbus,NY
+3949,Hospital,Pulmonology,Atlanta,WA
+3950,Lab,Orthopedics,New York,NC
+3951,Pharmacy,Orthopedics,Indianapolis,KY
+3952,Lab,General Surgery,Indianapolis,NJ
+3953,Hospital,Gastroenterology,Baltimore,NJ
+3954,Hospital,Cardiology,Chicago,WA
+3955,Hospital,Endocrinology,Indianapolis,VA
+3956,Pharmacy,Psychiatry,Houston,UT
+3957,Hospital,Dermatology,Atlanta,OK
+3958,Hospital,Pediatrics,Miami,LA
+3959,Hospital,Pulmonology,Phoenix,IN
+3960,Pharmacy,Neurology,Seattle,KY
+3961,Hospital,Cardiology,Atlanta,UT
+3962,Clinic,Pulmonology,Indianapolis,FL
+3963,Hospital,Cardiology,Phoenix,OR
+3964,Ambulance,Radiology,Richmond,CO
+3965,Pharmacy,Pulmonology,Milwaukee,OK
+3966,Hospital,Psychiatry,Seattle,NJ
+3967,Hospital,Oncology,Houston,LA
+3968,Hospital,Pediatrics,Milwaukee,CT
+3969,Clinic,Pulmonology,Nashville,MA
+3970,Hospital,Oncology,Boston,MO
+3971,Hospital,Endocrinology,Columbus,GA
+3972,Specialist,Pulmonology,Columbus,OK
+3973,Hospital,General Surgery,Columbus,WA
+3974,Hospital,Neurology,Seattle,GA
+3975,Hospital,Dermatology,Nashville,IL
+3976,Clinic,Psychiatry,Milwaukee,CO
+3977,Pharmacy,Endocrinology,Atlanta,OH
+3978,Hospital,Neurology,Atlanta,CO
+3979,Pharmacy,Radiology,Baltimore,CT
+3980,Hospital,Dermatology,Indianapolis,CT
+3981,Lab,Pediatrics,Atlanta,TX
+3982,Ambulance,Radiology,Charlotte,NJ
+3983,Pharmacy,Internal Medicine,Boston,GA
+3984,Hospital,Radiology,Richmond,WA
+3985,Clinic,Endocrinology,Kansas City,LA
+3986,Clinic,Gastroenterology,Baltimore,NJ
+3987,Specialist,Psychiatry,Phoenix,CO
+3988,Hospital,Cardiology,Charlotte,NJ
+3989,Hospital,Orthopedics,Nashville,CT
+3990,Hospital,Gastroenterology,Atlanta,IL
+3991,Clinic,Endocrinology,Miami,OK
+3992,Hospital,Psychiatry,Milwaukee,OR
+3993,Lab,Dermatology,Newark,FL
+3994,Ambulance,Gastroenterology,Charlotte,KY
+3995,Clinic,Pediatrics,Los Angeles,CO
+3996,Clinic,Dermatology,Baltimore,OH
+3997,Hospital,Neurology,Philadelphia,LA
+3998,Specialist,Psychiatry,Nashville,CT
+3999,Lab,Psychiatry,Kansas City,OH
+4000,Pharmacy,Internal Medicine,Charlotte,IN
+4001,Lab,Psychiatry,Miami,WI
+4002,Hospital,Pulmonology,Boston,TX
+4003,Hospital,Endocrinology,Chicago,LA
+4004,Hospital,Oncology,Newark,UT
+4005,Hospital,Pediatrics,Nashville,SC
+4006,Hospital,Dermatology,Los Angeles,CT
+4007,Hospital,Neurology,Miami,LA
+4008,Clinic,Oncology,Nashville,OH
+4009,Pharmacy,Internal Medicine,Chicago,TX
+4010,Lab,Gastroenterology,Milwaukee,MI
+4011,Clinic,Orthopedics,Phoenix,MO
+4012,Clinic,Gastroenterology,Milwaukee,CA
+4013,Specialist,Neurology,Philadelphia,NY
+4014,Pharmacy,Radiology,Houston,PA
+4015,Hospital,Internal Medicine,Atlanta,GA
+4016,Ambulance,Cardiology,Miami,NJ
+4017,Clinic,Endocrinology,Charlotte,AZ
+4018,Lab,Internal Medicine,Chicago,KY
+4019,Clinic,Orthopedics,Nashville,IL
+4020,Hospital,Gastroenterology,Baltimore,SC
+4021,Hospital,Pulmonology,Chicago,MD
+4022,Pharmacy,Pulmonology,Nashville,MA
+4023,Hospital,Dermatology,Richmond,CA
+4024,Clinic,Pediatrics,Columbus,AL
+4025,Hospital,Endocrinology,Boston,IL
+4026,Hospital,Pediatrics,Nashville,CT
+4027,Pharmacy,Oncology,Chicago,SC
+4028,Clinic,General Surgery,Newark,MI
+4029,Pharmacy,Oncology,Atlanta,KY
+4030,Hospital,Cardiology,Baltimore,OH
+4031,Pharmacy,Orthopedics,Columbus,AL
+4032,Clinic,Neurology,New York,NJ
+4033,Pharmacy,General Surgery,Richmond,NC
+4034,Hospital,Gastroenterology,Nashville,WI
+4035,Hospital,Dermatology,Philadelphia,MD
+4036,Ambulance,Endocrinology,Detroit,MD
+4037,Specialist,Gastroenterology,Milwaukee,FL
+4038,Pharmacy,Orthopedics,Seattle,UT
+4039,Hospital,Pulmonology,New York,MO
+4040,Hospital,Psychiatry,Milwaukee,UT
+4041,Clinic,Cardiology,Miami,OK
+4042,Clinic,General Surgery,Charlotte,CO
+4043,Hospital,Pediatrics,Los Angeles,AL
+4044,Hospital,Endocrinology,Phoenix,CO
+4045,Hospital,Pediatrics,Atlanta,TN
+4046,Lab,Gastroenterology,Phoenix,GA
+4047,Specialist,Cardiology,Houston,IN
+4048,Hospital,Pediatrics,Richmond,AZ
+4049,Specialist,Radiology,Newark,AZ
+4050,Hospital,Dermatology,Kansas City,AL
+4051,Ambulance,Radiology,Kansas City,MD
+4052,Clinic,Internal Medicine,Milwaukee,SC
+4053,Clinic,Endocrinology,Charlotte,LA
+4054,Clinic,Pulmonology,Philadelphia,CO
+4055,Clinic,Radiology,Chicago,AL
+4056,Specialist,Neurology,Newark,NY
+4057,Lab,Cardiology,Kansas City,FL
+4058,Hospital,Oncology,Boston,WA
+4059,Specialist,Pulmonology,Houston,WA
+4060,Hospital,Psychiatry,Chicago,TN
+4061,Pharmacy,Orthopedics,Philadelphia,SC
+4062,Specialist,Orthopedics,Los Angeles,MN
+4063,Pharmacy,Internal Medicine,Kansas City,MA
+4064,Specialist,Neurology,Baltimore,WA
+4065,Pharmacy,Psychiatry,Milwaukee,IL
+4066,Hospital,Pediatrics,Seattle,CA
+4067,Ambulance,Pediatrics,Newark,CO
+4068,Pharmacy,Endocrinology,Kansas City,NJ
+4069,Lab,Radiology,Boston,MO
+4070,Hospital,Internal Medicine,Columbus,WI
+4071,Hospital,Dermatology,Indianapolis,NY
+4072,Clinic,Dermatology,Boston,FL
+4073,Pharmacy,Oncology,Indianapolis,MO
+4074,Ambulance,Radiology,New York,OK
+4075,Lab,Dermatology,Richmond,MO
+4076,Hospital,General Surgery,Milwaukee,MI
+4077,Lab,Psychiatry,Chicago,MN
+4078,Clinic,Pediatrics,Los Angeles,MA
+4079,Hospital,Neurology,Philadelphia,MN
+4080,Hospital,Psychiatry,Baltimore,OH
+4081,Ambulance,Cardiology,Houston,PA
+4082,Pharmacy,Cardiology,Chicago,VA
+4083,Hospital,Neurology,Columbus,NY
+4084,Clinic,Dermatology,Houston,MD
+4085,Lab,Psychiatry,Boston,MA
+4086,Clinic,Psychiatry,Phoenix,WA
+4087,Pharmacy,Dermatology,Boston,FL
+4088,Pharmacy,Neurology,Nashville,GA
+4089,Clinic,Dermatology,Los Angeles,LA
+4090,Ambulance,Oncology,Detroit,PA
+4091,Pharmacy,Dermatology,Indianapolis,MN
+4092,Hospital,Endocrinology,Newark,CT
+4093,Specialist,Internal Medicine,Richmond,AZ
+4094,Ambulance,Radiology,Milwaukee,AZ
+4095,Lab,Internal Medicine,Nashville,MO
+4096,Hospital,Gastroenterology,Atlanta,TN
+4097,Specialist,General Surgery,Indianapolis,OK
+4098,Hospital,Endocrinology,Boston,IN
+4099,Clinic,General Surgery,New York,VA
+4100,Clinic,Gastroenterology,Indianapolis,FL
+4101,Pharmacy,Dermatology,Nashville,LA
+4102,Ambulance,General Surgery,Columbus,GA
+4103,Hospital,Neurology,Newark,MO
+4104,Clinic,Radiology,Columbus,PA
+4105,Clinic,Pulmonology,Richmond,MD
+4106,Pharmacy,Orthopedics,Seattle,GA
+4107,Hospital,Psychiatry,Richmond,OH
+4108,Hospital,Psychiatry,Los Angeles,AL
+4109,Hospital,Oncology,Chicago,MO
+4110,Lab,Dermatology,Nashville,IN
+4111,Clinic,Cardiology,New York,UT
+4112,Lab,Psychiatry,New York,OK
+4113,Ambulance,Dermatology,Baltimore,GA
+4114,Pharmacy,Gastroenterology,Nashville,PA
+4115,Clinic,Endocrinology,Seattle,MD
+4116,Hospital,Gastroenterology,Detroit,OR
+4117,Specialist,Cardiology,Miami,UT
+4118,Clinic,General Surgery,Kansas City,NC
+4119,Pharmacy,Dermatology,Newark,OK
+4120,Ambulance,Neurology,Nashville,MA
+4121,Clinic,Orthopedics,Nashville,NC
+4122,Ambulance,Internal Medicine,Charlotte,WI
+4123,Hospital,Neurology,Miami,FL
+4124,Specialist,Endocrinology,Phoenix,MI
+4125,Clinic,Psychiatry,Nashville,OK
+4126,Hospital,Pediatrics,Charlotte,CA
+4127,Pharmacy,Dermatology,Boston,OK
+4128,Hospital,Neurology,Charlotte,MO
+4129,Pharmacy,Pediatrics,Phoenix,CO
+4130,Specialist,Orthopedics,Richmond,TX
+4131,Hospital,General Surgery,Nashville,GA
+4132,Hospital,Oncology,Phoenix,MD
+4133,Hospital,Oncology,Charlotte,MA
+4134,Ambulance,Oncology,Nashville,WI
+4135,Pharmacy,Pulmonology,Milwaukee,AL
+4136,Lab,Radiology,Houston,NC
+4137,Hospital,Psychiatry,Indianapolis,KY
+4138,Pharmacy,Radiology,Nashville,OR
+4139,Hospital,Neurology,Baltimore,AL
+4140,Hospital,Radiology,Miami,UT
+4141,Pharmacy,Pulmonology,Seattle,LA
+4142,Hospital,Pediatrics,Nashville,IL
+4143,Specialist,Neurology,Detroit,OH
+4144,Specialist,Cardiology,Richmond,MI
+4145,Hospital,Psychiatry,Milwaukee,SC
+4146,Hospital,Internal Medicine,Philadelphia,FL
+4147,Clinic,Dermatology,Chicago,NC
+4148,Hospital,Pediatrics,Milwaukee,UT
+4149,Pharmacy,General Surgery,Phoenix,FL
+4150,Lab,Gastroenterology,Boston,CA
+4151,Hospital,Cardiology,Richmond,CT
+4152,Hospital,Pulmonology,Phoenix,WI
+4153,Ambulance,Pediatrics,Milwaukee,AL
+4154,Pharmacy,Endocrinology,New York,OK
+4155,Specialist,Internal Medicine,Columbus,IL
+4156,Specialist,Gastroenterology,Kansas City,GA
+4157,Clinic,Gastroenterology,Milwaukee,TN
+4158,Hospital,Cardiology,Indianapolis,CA
+4159,Lab,Psychiatry,Atlanta,OK
+4160,Ambulance,Dermatology,Charlotte,MN
+4161,Lab,Dermatology,Charlotte,CT
+4162,Hospital,Endocrinology,Boston,CA
+4163,Clinic,Internal Medicine,Detroit,MD
+4164,Hospital,Radiology,Atlanta,MI
+4165,Hospital,Psychiatry,Boston,GA
+4166,Specialist,Neurology,Los Angeles,OK
+4167,Lab,Radiology,Columbus,FL
+4168,Hospital,Endocrinology,Richmond,OK
+4169,Specialist,Cardiology,Charlotte,LA
+4170,Ambulance,Oncology,Seattle,OH
+4171,Clinic,Endocrinology,Philadelphia,SC
+4172,Hospital,Dermatology,Detroit,OH
+4173,Hospital,Cardiology,Philadelphia,NC
+4174,Pharmacy,Gastroenterology,Miami,CO
+4175,Lab,Cardiology,Los Angeles,CT
+4176,Hospital,Pulmonology,Chicago,IN
+4177,Hospital,Gastroenterology,Boston,MA
+4178,Pharmacy,Psychiatry,Kansas City,MN
+4179,Pharmacy,Oncology,Nashville,NC
+4180,Lab,Gastroenterology,Indianapolis,FL
+4181,Hospital,Pulmonology,Indianapolis,MD
+4182,Hospital,Radiology,Richmond,KY
+4183,Hospital,Gastroenterology,Newark,MI
+4184,Lab,Neurology,Seattle,SC
+4185,Hospital,Internal Medicine,Seattle,CO
+4186,Specialist,Neurology,Detroit,NY
+4187,Clinic,Psychiatry,Boston,MN
+4188,Hospital,Cardiology,Philadelphia,IN
+4189,Specialist,General Surgery,Seattle,UT
+4190,Lab,Orthopedics,Miami,MD
+4191,Hospital,Endocrinology,Los Angeles,MI
+4192,Pharmacy,Internal Medicine,Houston,CA
+4193,Hospital,Internal Medicine,Miami,CT
+4194,Pharmacy,Dermatology,Atlanta,LA
+4195,Specialist,Pulmonology,Los Angeles,GA
+4196,Clinic,Radiology,Los Angeles,WA
+4197,Hospital,Dermatology,Milwaukee,KY
+4198,Specialist,Orthopedics,Detroit,CO
+4199,Specialist,Pulmonology,Seattle,WA
+4200,Pharmacy,Psychiatry,Boston,NY
+4201,Lab,Neurology,Nashville,LA
+4202,Pharmacy,Gastroenterology,Detroit,AZ
+4203,Pharmacy,Oncology,Baltimore,IN
+4204,Clinic,Dermatology,New York,FL
+4205,Specialist,Pediatrics,Milwaukee,IL
+4206,Specialist,General Surgery,Atlanta,OK
+4207,Pharmacy,Pediatrics,Atlanta,WI
+4208,Clinic,Endocrinology,Milwaukee,AZ
+4209,Lab,Orthopedics,Baltimore,LA
+4210,Specialist,Dermatology,Newark,CO
+4211,Pharmacy,Neurology,Kansas City,IN
+4212,Hospital,Internal Medicine,Milwaukee,CA
+4213,Specialist,Internal Medicine,Newark,OH
+4214,Hospital,General Surgery,New York,MO
+4215,Pharmacy,Dermatology,Miami,OH
+4216,Hospital,Gastroenterology,Baltimore,UT
+4217,Hospital,Dermatology,Los Angeles,VA
+4218,Specialist,Neurology,Houston,FL
+4219,Hospital,Pulmonology,Miami,UT
+4220,Lab,Cardiology,Baltimore,IN
+4221,Lab,Cardiology,Charlotte,AZ
+4222,Lab,Dermatology,Indianapolis,LA
+4223,Specialist,Radiology,Milwaukee,IN
+4224,Specialist,Endocrinology,Richmond,MN
+4225,Hospital,Internal Medicine,Chicago,TN
+4226,Specialist,Neurology,New York,OR
+4227,Hospital,Orthopedics,Houston,NY
+4228,Clinic,Oncology,Indianapolis,LA
+4229,Pharmacy,Oncology,Houston,CA
+4230,Hospital,General Surgery,Boston,MA
+4231,Specialist,Gastroenterology,Detroit,PA
+4232,Hospital,Oncology,Baltimore,GA
+4233,Hospital,Gastroenterology,New York,UT
+4234,Clinic,Oncology,Charlotte,LA
+4235,Hospital,Pediatrics,Philadelphia,NC
+4236,Lab,Radiology,Kansas City,PA
+4237,Clinic,Endocrinology,Philadelphia,CO
+4238,Lab,Gastroenterology,Miami,MD
+4239,Ambulance,Pediatrics,Philadelphia,GA
+4240,Pharmacy,Gastroenterology,Boston,IN
+4241,Clinic,Psychiatry,Kansas City,VA
+4242,Specialist,Dermatology,Chicago,MN
+4243,Lab,Pulmonology,Charlotte,IL
+4244,Hospital,Oncology,Columbus,IN
+4245,Hospital,Psychiatry,Philadelphia,MN
+4246,Clinic,Dermatology,Phoenix,CA
+4247,Clinic,Gastroenterology,Chicago,MD
+4248,Clinic,Orthopedics,Los Angeles,AZ
+4249,Clinic,Internal Medicine,Charlotte,AZ
+4250,Specialist,Pulmonology,Nashville,GA
+4251,Hospital,Neurology,Columbus,OH
+4252,Hospital,Pediatrics,Newark,NC
+4253,Clinic,Psychiatry,Baltimore,OK
+4254,Hospital,Dermatology,Houston,CO
+4255,Hospital,Cardiology,Richmond,IN
+4256,Hospital,Orthopedics,Charlotte,IN
+4257,Hospital,Pediatrics,Milwaukee,MD
+4258,Clinic,Gastroenterology,Indianapolis,MO
+4259,Hospital,Radiology,Detroit,MA
+4260,Specialist,Pulmonology,Seattle,KY
+4261,Pharmacy,Dermatology,Columbus,NC
+4262,Lab,Pediatrics,Newark,SC
+4263,Hospital,Pulmonology,Houston,FL
+4264,Hospital,Dermatology,Columbus,FL
+4265,Hospital,Oncology,Chicago,AL
+4266,Specialist,Neurology,Los Angeles,AL
+4267,Hospital,General Surgery,Boston,FL
+4268,Specialist,Cardiology,Seattle,MA
+4269,Ambulance,Pediatrics,Atlanta,MO
+4270,Lab,Oncology,Charlotte,AZ
+4271,Pharmacy,Pediatrics,Kansas City,UT
+4272,Hospital,Orthopedics,Columbus,TN
+4273,Hospital,Dermatology,Charlotte,KY
+4274,Pharmacy,Internal Medicine,New York,MO
+4275,Pharmacy,Orthopedics,Indianapolis,OR
+4276,Clinic,Internal Medicine,New York,AL
+4277,Pharmacy,General Surgery,Los Angeles,WA
+4278,Clinic,Psychiatry,Seattle,MO
+4279,Hospital,Psychiatry,Philadelphia,SC
+4280,Specialist,Endocrinology,Nashville,VA
+4281,Hospital,Endocrinology,Miami,MO
+4282,Hospital,Pediatrics,Nashville,MA
+4283,Hospital,Dermatology,Detroit,WI
+4284,Ambulance,Psychiatry,Charlotte,IN
+4285,Lab,Psychiatry,Phoenix,WA
+4286,Lab,Orthopedics,Columbus,IN
+4287,Lab,Internal Medicine,Los Angeles,MD
+4288,Specialist,General Surgery,Kansas City,GA
+4289,Hospital,Orthopedics,Los Angeles,UT
+4290,Specialist,Neurology,New York,NY
+4291,Ambulance,Radiology,Miami,KY
+4292,Hospital,Cardiology,Newark,WI
+4293,Specialist,Oncology,Chicago,NC
+4294,Ambulance,Pediatrics,Phoenix,OR
+4295,Hospital,Oncology,Kansas City,CA
+4296,Pharmacy,Cardiology,New York,AZ
+4297,Hospital,Pediatrics,Charlotte,AZ
+4298,Clinic,Cardiology,Nashville,MA
+4299,Specialist,Cardiology,Baltimore,IN
+4300,Hospital,General Surgery,Philadelphia,OR
+4301,Ambulance,Orthopedics,Chicago,CA
+4302,Pharmacy,Endocrinology,Detroit,MI
+4303,Specialist,Dermatology,Kansas City,IL
+4304,Hospital,Internal Medicine,Houston,TX
+4305,Specialist,Neurology,Nashville,MD
+4306,Ambulance,Dermatology,Indianapolis,WI
+4307,Hospital,General Surgery,Columbus,NY
+4308,Clinic,Internal Medicine,Richmond,CT
+4309,Specialist,Gastroenterology,Indianapolis,CT
+4310,Clinic,Gastroenterology,Kansas City,KY
+4311,Hospital,Pediatrics,New York,NJ
+4312,Hospital,Radiology,Nashville,CO
+4313,Hospital,Oncology,Los Angeles,NC
+4314,Lab,Pulmonology,Miami,MN
+4315,Clinic,Oncology,Nashville,MI
+4316,Clinic,Orthopedics,Atlanta,TN
+4317,Clinic,Radiology,Chicago,OH
+4318,Lab,Radiology,Houston,NY
+4319,Clinic,Endocrinology,Seattle,NJ
+4320,Lab,General Surgery,Baltimore,TN
+4321,Pharmacy,Endocrinology,Milwaukee,OR
+4322,Hospital,Radiology,Philadelphia,MN
+4323,Pharmacy,Dermatology,Baltimore,IN
+4324,Pharmacy,Psychiatry,Charlotte,LA
+4325,Specialist,General Surgery,Richmond,MO
+4326,Specialist,Cardiology,Charlotte,SC
+4327,Specialist,Orthopedics,Baltimore,PA
+4328,Hospital,Endocrinology,Phoenix,SC
+4329,Ambulance,Endocrinology,Houston,WA
+4330,Specialist,Endocrinology,Kansas City,OK
+4331,Hospital,Cardiology,Newark,OH
+4332,Specialist,Dermatology,Boston,AL
+4333,Hospital,Dermatology,Philadelphia,CO
+4334,Hospital,Dermatology,Newark,AL
+4335,Pharmacy,Oncology,Milwaukee,AZ
+4336,Lab,General Surgery,Milwaukee,MO
+4337,Ambulance,Gastroenterology,Phoenix,IN
+4338,Pharmacy,Psychiatry,New York,VA
+4339,Specialist,Dermatology,Nashville,CT
+4340,Specialist,Endocrinology,Chicago,UT
+4341,Pharmacy,Gastroenterology,Columbus,NC
+4342,Pharmacy,Orthopedics,Detroit,MO
+4343,Clinic,General Surgery,Charlotte,NY
+4344,Clinic,Psychiatry,Indianapolis,MD
+4345,Clinic,Radiology,Charlotte,MN
+4346,Clinic,Neurology,Chicago,AL
+4347,Hospital,Dermatology,Richmond,MD
+4348,Hospital,General Surgery,Baltimore,OK
+4349,Specialist,Psychiatry,Seattle,MN
+4350,Hospital,Internal Medicine,Chicago,MN
+4351,Lab,Oncology,Indianapolis,AL
+4352,Ambulance,Internal Medicine,Philadelphia,VA
+4353,Lab,Gastroenterology,Miami,WA
+4354,Pharmacy,Neurology,Philadelphia,CA
+4355,Hospital,Endocrinology,Miami,OK
+4356,Pharmacy,Internal Medicine,New York,PA
+4357,Lab,Endocrinology,Indianapolis,TX
+4358,Pharmacy,General Surgery,Milwaukee,CA
+4359,Lab,Psychiatry,Newark,MD
+4360,Ambulance,Pediatrics,Columbus,NY
+4361,Pharmacy,Orthopedics,Philadelphia,IN
+4362,Hospital,Internal Medicine,Richmond,NY
+4363,Hospital,Pediatrics,Milwaukee,CA
+4364,Hospital,Pulmonology,Columbus,IL
+4365,Hospital,Dermatology,Newark,WI
+4366,Specialist,Internal Medicine,Houston,TN
+4367,Pharmacy,Pulmonology,Houston,CO
+4368,Lab,Endocrinology,Milwaukee,TN
+4369,Ambulance,Dermatology,Baltimore,OH
+4370,Hospital,Cardiology,Boston,MN
+4371,Pharmacy,Pediatrics,Atlanta,WI
+4372,Hospital,Dermatology,New York,MD
+4373,Hospital,Psychiatry,Richmond,NJ
+4374,Hospital,General Surgery,Newark,MN
+4375,Specialist,Gastroenterology,Detroit,SC
+4376,Hospital,Orthopedics,Detroit,CA
+4377,Specialist,Psychiatry,Charlotte,GA
+4378,Hospital,Endocrinology,Atlanta,MA
+4379,Pharmacy,Pediatrics,Phoenix,VA
+4380,Hospital,Endocrinology,Philadelphia,MO
+4381,Hospital,Gastroenterology,Richmond,UT
+4382,Clinic,Internal Medicine,Miami,OH
+4383,Lab,Endocrinology,Boston,MN
+4384,Clinic,Neurology,Boston,NY
+4385,Hospital,Radiology,Philadelphia,KY
+4386,Hospital,Oncology,Houston,AZ
+4387,Specialist,Internal Medicine,Atlanta,IL
+4388,Pharmacy,General Surgery,Indianapolis,MD
+4389,Pharmacy,Dermatology,Columbus,KY
+4390,Hospital,Pediatrics,Houston,VA
+4391,Clinic,Pediatrics,Philadelphia,KY
+4392,Clinic,Cardiology,Phoenix,PA
+4393,Lab,Pediatrics,Newark,WI
+4394,Lab,General Surgery,Atlanta,AZ
+4395,Hospital,General Surgery,Detroit,LA
+4396,Lab,Cardiology,Chicago,GA
+4397,Clinic,Pulmonology,Los Angeles,WI
+4398,Pharmacy,Cardiology,Houston,MO
+4399,Hospital,Pediatrics,Seattle,PA
+4400,Pharmacy,Radiology,Baltimore,MA
+4401,Ambulance,Neurology,Seattle,SC
+4402,Specialist,Dermatology,Phoenix,MO
+4403,Lab,General Surgery,Baltimore,CO
+4404,Hospital,Orthopedics,Houston,OK
+4405,Clinic,Oncology,Kansas City,TX
+4406,Pharmacy,Gastroenterology,Atlanta,WI
+4407,Hospital,Radiology,Detroit,NJ
+4408,Specialist,Neurology,Atlanta,NJ
+4409,Clinic,Neurology,Milwaukee,PA
+4410,Hospital,Pulmonology,Nashville,NJ
+4411,Hospital,Oncology,Charlotte,WA
+4412,Specialist,Internal Medicine,Miami,GA
+4413,Hospital,Cardiology,Houston,IL
+4414,Hospital,Cardiology,Houston,MI
+4415,Pharmacy,Radiology,Phoenix,NY
+4416,Hospital,Radiology,Atlanta,VA
+4417,Pharmacy,Cardiology,Boston,AZ
+4418,Hospital,Endocrinology,Kansas City,AZ
+4419,Hospital,Pediatrics,Houston,KY
+4420,Hospital,Neurology,Newark,OR
+4421,Hospital,Dermatology,Boston,IN
+4422,Lab,Gastroenterology,Newark,PA
+4423,Pharmacy,Internal Medicine,Houston,MN
+4424,Pharmacy,Internal Medicine,Phoenix,KY
+4425,Lab,Gastroenterology,Philadelphia,WA
+4426,Hospital,Pulmonology,Phoenix,NC
+4427,Hospital,Internal Medicine,Nashville,PA
+4428,Ambulance,Oncology,Indianapolis,CA
+4429,Hospital,Endocrinology,Philadelphia,IL
+4430,Hospital,Orthopedics,Detroit,CO
+4431,Clinic,Radiology,Chicago,AZ
+4432,Ambulance,Pulmonology,New York,OK
+4433,Pharmacy,Dermatology,Atlanta,MO
+4434,Pharmacy,General Surgery,Indianapolis,NY
+4435,Clinic,Dermatology,Baltimore,IN
+4436,Lab,Neurology,Newark,AL
+4437,Lab,Neurology,New York,AZ
+4438,Hospital,Neurology,Columbus,OR
+4439,Clinic,Cardiology,Kansas City,AZ
+4440,Clinic,Internal Medicine,Atlanta,WI
+4441,Specialist,Internal Medicine,Indianapolis,TX
+4442,Pharmacy,Gastroenterology,Atlanta,LA
+4443,Pharmacy,Pediatrics,Nashville,VA
+4444,Clinic,Pulmonology,Baltimore,TX
+4445,Hospital,Neurology,Kansas City,VA
+4446,Ambulance,Orthopedics,New York,MI
+4447,Specialist,Pediatrics,Philadelphia,IN
+4448,Hospital,Neurology,New York,SC
+4449,Ambulance,Gastroenterology,Chicago,WI
+4450,Hospital,Radiology,Indianapolis,CA
+4451,Ambulance,Radiology,Phoenix,KY
+4452,Hospital,Neurology,Baltimore,OH
+4453,Hospital,General Surgery,Indianapolis,TX
+4454,Specialist,Radiology,Seattle,AL
+4455,Hospital,Pediatrics,Los Angeles,UT
+4456,Hospital,Endocrinology,New York,MN
+4457,Hospital,Cardiology,New York,AZ
+4458,Ambulance,Oncology,Phoenix,GA
+4459,Clinic,Pediatrics,Boston,IN
+4460,Lab,Orthopedics,Los Angeles,CA
+4461,Clinic,General Surgery,Indianapolis,IN
+4462,Lab,Endocrinology,Houston,OK
+4463,Hospital,Pediatrics,Baltimore,IL
+4464,Hospital,Cardiology,Columbus,OR
+4465,Clinic,Oncology,Richmond,LA
+4466,Hospital,Pulmonology,Houston,AZ
+4467,Ambulance,General Surgery,Indianapolis,AL
+4468,Specialist,Internal Medicine,Phoenix,PA
+4469,Hospital,Gastroenterology,Miami,CO
+4470,Hospital,Oncology,Charlotte,NC
+4471,Hospital,Gastroenterology,Los Angeles,NY
+4472,Clinic,Psychiatry,Nashville,CA
+4473,Specialist,General Surgery,Chicago,AL
+4474,Hospital,Radiology,Miami,LA
+4475,Ambulance,Psychiatry,Miami,MO
+4476,Lab,General Surgery,Seattle,AL
+4477,Hospital,Cardiology,Kansas City,WI
+4478,Hospital,Pediatrics,Atlanta,CO
+4479,Specialist,Radiology,Los Angeles,NC
+4480,Pharmacy,Pulmonology,Philadelphia,TX
+4481,Specialist,Internal Medicine,Detroit,MD
+4482,Pharmacy,Cardiology,Chicago,MD
+4483,Pharmacy,Psychiatry,Boston,CA
+4484,Ambulance,Gastroenterology,Richmond,NC
+4485,Ambulance,Psychiatry,Phoenix,SC
+4486,Clinic,Pulmonology,Charlotte,VA
+4487,Lab,Radiology,Baltimore,OH
+4488,Clinic,Orthopedics,Philadelphia,MN
+4489,Hospital,Gastroenterology,Richmond,KY
+4490,Lab,Internal Medicine,Houston,TX
+4491,Pharmacy,Internal Medicine,Houston,MN
+4492,Hospital,Dermatology,Houston,MN
+4493,Pharmacy,Neurology,Miami,CA
+4494,Clinic,Orthopedics,Boston,WI
+4495,Clinic,Oncology,Seattle,IL
+4496,Clinic,Neurology,Houston,NY
+4497,Pharmacy,Endocrinology,Phoenix,IL
+4498,Pharmacy,Neurology,Richmond,OR
+4499,Hospital,General Surgery,Kansas City,LA
+4500,Hospital,Dermatology,Nashville,MI
+4501,Clinic,Endocrinology,Richmond,MO
+4502,Specialist,Radiology,Detroit,WA
+4503,Hospital,Oncology,Atlanta,FL
+4504,Hospital,General Surgery,Phoenix,PA
+4505,Lab,Pulmonology,Charlotte,CT
+4506,Lab,Neurology,Atlanta,PA
+4507,Hospital,Dermatology,Chicago,NC
+4508,Lab,Neurology,Nashville,MA
+4509,Hospital,Pulmonology,Phoenix,IL
+4510,Pharmacy,Dermatology,Los Angeles,WA
+4511,Pharmacy,Internal Medicine,Richmond,OH
+4512,Specialist,Pulmonology,Baltimore,CA
+4513,Pharmacy,Internal Medicine,New York,WI
+4514,Clinic,Oncology,Nashville,KY
+4515,Pharmacy,Pulmonology,Chicago,SC
+4516,Hospital,Radiology,Richmond,WI
+4517,Pharmacy,Orthopedics,Boston,CT
+4518,Lab,Pediatrics,Richmond,MA
+4519,Specialist,Oncology,Milwaukee,LA
+4520,Clinic,Orthopedics,Richmond,IN
+4521,Lab,Dermatology,Houston,KY
+4522,Clinic,Cardiology,Richmond,NC
+4523,Lab,Pediatrics,Philadelphia,VA
+4524,Lab,General Surgery,Los Angeles,MD
+4525,Hospital,Endocrinology,Chicago,AZ
+4526,Pharmacy,Pulmonology,Detroit,MI
+4527,Clinic,Pediatrics,Seattle,LA
+4528,Hospital,General Surgery,Columbus,CO
+4529,Hospital,Oncology,New York,IL
+4530,Lab,General Surgery,Indianapolis,OH
+4531,Pharmacy,Gastroenterology,Indianapolis,CT
+4532,Hospital,Orthopedics,Philadelphia,TN
+4533,Hospital,Pediatrics,Baltimore,WA
+4534,Clinic,Radiology,Detroit,AL
+4535,Clinic,Cardiology,Miami,GA
+4536,Hospital,Pediatrics,Nashville,SC
+4537,Clinic,Endocrinology,New York,KY
+4538,Lab,Pulmonology,Charlotte,MN
+4539,Lab,Oncology,Indianapolis,CA
+4540,Lab,General Surgery,Charlotte,MA
+4541,Pharmacy,Pulmonology,Houston,SC
+4542,Hospital,Endocrinology,Philadelphia,LA
+4543,Hospital,Psychiatry,Philadelphia,OR
+4544,Pharmacy,Pulmonology,Los Angeles,WA
+4545,Lab,Neurology,Charlotte,WI
+4546,Pharmacy,Orthopedics,Los Angeles,GA
+4547,Pharmacy,Psychiatry,Baltimore,OK
+4548,Specialist,Gastroenterology,Chicago,NY
+4549,Clinic,Gastroenterology,Detroit,IN
+4550,Clinic,Oncology,Columbus,SC
+4551,Clinic,Endocrinology,Detroit,OK
+4552,Lab,Orthopedics,Detroit,AL
+4553,Clinic,Oncology,Phoenix,OH
+4554,Hospital,Endocrinology,Baltimore,MI
+4555,Specialist,Pediatrics,Milwaukee,OK
+4556,Specialist,Psychiatry,Miami,MO
+4557,Clinic,Endocrinology,Kansas City,UT
+4558,Hospital,General Surgery,Newark,MO
+4559,Pharmacy,Neurology,Seattle,MA
+4560,Clinic,General Surgery,Charlotte,IL
+4561,Hospital,Radiology,Kansas City,MI
+4562,Ambulance,Internal Medicine,Houston,OR
+4563,Clinic,Endocrinology,New York,LA
+4564,Specialist,Internal Medicine,Milwaukee,PA
+4565,Hospital,Oncology,Newark,OH
+4566,Clinic,Gastroenterology,Atlanta,KY
+4567,Hospital,Gastroenterology,Nashville,AZ
+4568,Specialist,Internal Medicine,Indianapolis,OR
+4569,Hospital,Neurology,New York,MI
+4570,Clinic,Cardiology,Indianapolis,MO
+4571,Pharmacy,Internal Medicine,Baltimore,KY
+4572,Clinic,Gastroenterology,Richmond,WA
+4573,Hospital,Gastroenterology,Charlotte,OH
+4574,Specialist,Endocrinology,Seattle,NJ
+4575,Hospital,Pulmonology,Atlanta,TX
+4576,Clinic,Radiology,Los Angeles,WI
+4577,Clinic,Radiology,Phoenix,CA
+4578,Specialist,Orthopedics,Detroit,MA
+4579,Clinic,Endocrinology,Phoenix,MD
+4580,Lab,Gastroenterology,Kansas City,TX
+4581,Hospital,Internal Medicine,Los Angeles,MI
+4582,Hospital,Pulmonology,Houston,AL
+4583,Hospital,Cardiology,Philadelphia,CO
+4584,Clinic,Radiology,Newark,AZ
+4585,Hospital,General Surgery,Atlanta,IL
+4586,Specialist,Pulmonology,Houston,AZ
+4587,Hospital,Dermatology,Milwaukee,OK
+4588,Clinic,Pulmonology,Indianapolis,VA
+4589,Hospital,Dermatology,Philadelphia,SC
+4590,Pharmacy,Pulmonology,Nashville,AL
+4591,Hospital,Orthopedics,Seattle,WI
+4592,Hospital,Pulmonology,Richmond,TX
+4593,Clinic,Pediatrics,Kansas City,TX
+4594,Hospital,Orthopedics,Atlanta,KY
+4595,Hospital,Gastroenterology,Charlotte,IN
+4596,Ambulance,Pediatrics,Newark,MD
+4597,Hospital,Dermatology,Houston,MI
+4598,Specialist,Oncology,Kansas City,WI
+4599,Pharmacy,Orthopedics,Houston,MD
+4600,Hospital,Oncology,Milwaukee,MA
+4601,Pharmacy,Pulmonology,Charlotte,MN
+4602,Hospital,Cardiology,Milwaukee,TN
+4603,Hospital,Internal Medicine,Newark,NY
+4604,Hospital,General Surgery,Los Angeles,CT
+4605,Pharmacy,Dermatology,Charlotte,NJ
+4606,Hospital,Oncology,Richmond,IL
+4607,Hospital,Neurology,Seattle,UT
+4608,Clinic,Pulmonology,Richmond,TN
+4609,Hospital,Radiology,Newark,IN
+4610,Clinic,Pulmonology,Los Angeles,UT
+4611,Hospital,Internal Medicine,Richmond,OH
+4612,Clinic,Cardiology,Indianapolis,PA
+4613,Hospital,Orthopedics,Newark,NJ
+4614,Clinic,Psychiatry,Houston,LA
+4615,Clinic,Oncology,Philadelphia,NJ
+4616,Lab,Pulmonology,Boston,WI
+4617,Hospital,Pulmonology,Boston,MD
+4618,Hospital,Cardiology,Columbus,NC
+4619,Pharmacy,Endocrinology,Detroit,MN
+4620,Lab,Dermatology,Baltimore,WA
+4621,Clinic,Endocrinology,Philadelphia,MO
+4622,Hospital,Orthopedics,Nashville,MD
+4623,Hospital,Dermatology,Nashville,KY
+4624,Pharmacy,Psychiatry,Indianapolis,NC
+4625,Hospital,Internal Medicine,Richmond,OK
+4626,Hospital,General Surgery,Philadelphia,OR
+4627,Hospital,Pediatrics,Miami,NC
+4628,Specialist,Oncology,New York,GA
+4629,Lab,Pulmonology,Chicago,FL
+4630,Clinic,Oncology,Atlanta,LA
+4631,Clinic,Endocrinology,Newark,CA
+4632,Ambulance,Cardiology,Kansas City,PA
+4633,Hospital,Pulmonology,Charlotte,NJ
+4634,Clinic,Dermatology,Baltimore,OH
+4635,Clinic,Endocrinology,Boston,MA
+4636,Specialist,Gastroenterology,Miami,OK
+4637,Hospital,Gastroenterology,Indianapolis,KY
+4638,Pharmacy,Neurology,Richmond,SC
+4639,Hospital,Pediatrics,Milwaukee,WI
+4640,Hospital,Orthopedics,Detroit,CA
+4641,Specialist,Dermatology,Detroit,IN
+4642,Hospital,Pediatrics,Charlotte,CT
+4643,Pharmacy,Pediatrics,Milwaukee,LA
+4644,Specialist,Pediatrics,Seattle,IN
+4645,Ambulance,Pulmonology,Seattle,OR
+4646,Lab,Gastroenterology,Columbus,AL
+4647,Pharmacy,Gastroenterology,Boston,WI
+4648,Pharmacy,Endocrinology,Chicago,FL
+4649,Clinic,Cardiology,Los Angeles,CA
+4650,Lab,Cardiology,Chicago,NC
+4651,Pharmacy,Neurology,Newark,LA
+4652,Hospital,Radiology,Charlotte,IL
+4653,Specialist,Neurology,Milwaukee,PA
+4654,Clinic,General Surgery,Philadelphia,LA
+4655,Clinic,Pediatrics,Detroit,FL
+4656,Lab,General Surgery,Chicago,UT
+4657,Clinic,Oncology,Newark,PA
+4658,Pharmacy,Psychiatry,Charlotte,NJ
+4659,Lab,Psychiatry,Miami,FL
+4660,Hospital,Internal Medicine,New York,TN
+4661,Specialist,Pulmonology,Nashville,GA
+4662,Specialist,Gastroenterology,Milwaukee,MA
+4663,Hospital,Pulmonology,Atlanta,GA
+4664,Clinic,Orthopedics,Detroit,AL
+4665,Specialist,Internal Medicine,Charlotte,WI
+4666,Clinic,General Surgery,Philadelphia,WI
+4667,Hospital,General Surgery,Baltimore,OK
+4668,Hospital,Oncology,Milwaukee,AZ
+4669,Ambulance,Pulmonology,Indianapolis,IN
+4670,Specialist,Pediatrics,Atlanta,VA
+4671,Pharmacy,Oncology,Seattle,OK
+4672,Clinic,Endocrinology,Newark,SC
+4673,Lab,Radiology,Phoenix,TX
+4674,Hospital,Internal Medicine,Atlanta,OH
+4675,Lab,Endocrinology,Columbus,VA
+4676,Lab,Dermatology,Nashville,UT
+4677,Pharmacy,Cardiology,New York,OK
+4678,Pharmacy,Internal Medicine,Charlotte,VA
+4679,Clinic,Gastroenterology,Seattle,SC
+4680,Hospital,Psychiatry,Los Angeles,WA
+4681,Pharmacy,Pediatrics,Miami,NC
+4682,Hospital,Psychiatry,Milwaukee,MI
+4683,Pharmacy,Psychiatry,Baltimore,CA
+4684,Hospital,Radiology,Philadelphia,CT
+4685,Pharmacy,Dermatology,Columbus,MN
+4686,Hospital,Pediatrics,Detroit,PA
+4687,Clinic,Endocrinology,Atlanta,KY
+4688,Hospital,Internal Medicine,Charlotte,LA
+4689,Clinic,Pulmonology,Boston,NY
+4690,Lab,Dermatology,Charlotte,WI
+4691,Hospital,Pulmonology,Boston,FL
+4692,Hospital,Psychiatry,Atlanta,TN
+4693,Hospital,Cardiology,Detroit,OK
+4694,Clinic,Dermatology,Houston,KY
+4695,Pharmacy,Psychiatry,Detroit,SC
+4696,Pharmacy,Endocrinology,Kansas City,AZ
+4697,Clinic,General Surgery,Columbus,IN
+4698,Hospital,Internal Medicine,Nashville,IL
+4699,Pharmacy,General Surgery,Detroit,FL
+4700,Ambulance,General Surgery,New York,IN
+4701,Hospital,Internal Medicine,Richmond,MA
+4702,Hospital,Psychiatry,Philadelphia,MN
+4703,Pharmacy,Psychiatry,Columbus,AZ
+4704,Lab,Pediatrics,Milwaukee,CT
+4705,Clinic,Gastroenterology,Nashville,MA
+4706,Specialist,Psychiatry,Kansas City,GA
+4707,Hospital,Orthopedics,Phoenix,UT
+4708,Pharmacy,General Surgery,Boston,NC
+4709,Pharmacy,General Surgery,Detroit,MN
+4710,Hospital,Dermatology,Philadelphia,OR
+4711,Specialist,Oncology,Chicago,MN
+4712,Specialist,Internal Medicine,Richmond,MD
+4713,Specialist,Cardiology,Los Angeles,PA
+4714,Hospital,Internal Medicine,Atlanta,FL
+4715,Clinic,Internal Medicine,Los Angeles,OK
+4716,Lab,Endocrinology,Miami,KY
+4717,Hospital,Orthopedics,Columbus,TN
+4718,Hospital,Radiology,Seattle,MN
+4719,Specialist,Pulmonology,Nashville,SC
+4720,Clinic,Gastroenterology,Indianapolis,SC
+4721,Clinic,Internal Medicine,Newark,OR
+4722,Clinic,Cardiology,Houston,TN
+4723,Lab,Orthopedics,Charlotte,MI
+4724,Clinic,General Surgery,Richmond,MD
+4725,Specialist,Endocrinology,Philadelphia,FL
+4726,Lab,Pediatrics,Philadelphia,GA
+4727,Ambulance,Pediatrics,Chicago,CT
+4728,Specialist,Radiology,Baltimore,CA
+4729,Hospital,Radiology,Chicago,TX
+4730,Hospital,Neurology,Columbus,MN
+4731,Hospital,Endocrinology,Detroit,WA
+4732,Hospital,General Surgery,Boston,FL
+4733,Hospital,Gastroenterology,Nashville,CA
+4734,Pharmacy,Endocrinology,Phoenix,VA
+4735,Pharmacy,Cardiology,Newark,FL
+4736,Hospital,Oncology,Phoenix,OR
+4737,Clinic,Gastroenterology,Newark,OR
+4738,Clinic,Oncology,Houston,TN
+4739,Lab,Neurology,Chicago,LA
+4740,Pharmacy,Endocrinology,Milwaukee,TN
+4741,Hospital,General Surgery,Nashville,OH
+4742,Clinic,Dermatology,Miami,MO
+4743,Specialist,Pediatrics,Atlanta,IL
+4744,Lab,Endocrinology,Houston,MA
+4745,Clinic,Orthopedics,Atlanta,OH
+4746,Specialist,Neurology,Boston,OK
+4747,Hospital,Oncology,Detroit,AZ
+4748,Hospital,Neurology,Boston,LA
+4749,Clinic,Endocrinology,Nashville,CT
+4750,Hospital,Neurology,Newark,AZ
+4751,Hospital,Neurology,Columbus,FL
+4752,Clinic,Orthopedics,Charlotte,MN
+4753,Pharmacy,Internal Medicine,Charlotte,OK
+4754,Lab,Radiology,Atlanta,FL
+4755,Hospital,Pediatrics,Philadelphia,MD
+4756,Specialist,Cardiology,Newark,OK
+4757,Ambulance,Neurology,Nashville,TN
+4758,Hospital,Neurology,Indianapolis,SC
+4759,Specialist,Pediatrics,New York,NC
+4760,Clinic,Oncology,Los Angeles,VA
+4761,Clinic,Internal Medicine,Charlotte,TX
+4762,Hospital,Neurology,Phoenix,TN
+4763,Clinic,Psychiatry,Boston,CT
+4764,Hospital,Pulmonology,Richmond,IN
+4765,Hospital,Pediatrics,New York,MI
+4766,Hospital,General Surgery,Baltimore,CO
+4767,Lab,Oncology,Miami,AZ
+4768,Lab,Psychiatry,Miami,IN
+4769,Clinic,Psychiatry,Kansas City,TN
+4770,Pharmacy,Orthopedics,Indianapolis,FL
+4771,Hospital,Neurology,Atlanta,MN
+4772,Hospital,Psychiatry,Baltimore,OH
+4773,Hospital,Pulmonology,Baltimore,NJ
+4774,Pharmacy,Gastroenterology,Columbus,CA
+4775,Clinic,Endocrinology,Chicago,OK
+4776,Clinic,General Surgery,Miami,MN
+4777,Specialist,Gastroenterology,Philadelphia,NY
+4778,Clinic,Dermatology,Los Angeles,MA
+4779,Hospital,Pediatrics,Charlotte,MD
+4780,Clinic,Pulmonology,Boston,LA
+4781,Lab,Pulmonology,Kansas City,MI
+4782,Clinic,Endocrinology,Indianapolis,SC
+4783,Specialist,Dermatology,Nashville,CO
+4784,Pharmacy,Pediatrics,Indianapolis,KY
+4785,Specialist,Orthopedics,Houston,PA
+4786,Pharmacy,Internal Medicine,Richmond,MO
+4787,Hospital,Neurology,Indianapolis,SC
+4788,Specialist,Endocrinology,Indianapolis,NC
+4789,Specialist,Pediatrics,Milwaukee,WI
+4790,Hospital,General Surgery,Indianapolis,AL
+4791,Clinic,Cardiology,Nashville,OR
+4792,Hospital,General Surgery,New York,OH
+4793,Pharmacy,Psychiatry,Los Angeles,CO
+4794,Hospital,Cardiology,Los Angeles,IL
+4795,Hospital,General Surgery,Seattle,UT
+4796,Clinic,Neurology,Seattle,LA
+4797,Clinic,Oncology,Phoenix,AL
+4798,Hospital,Internal Medicine,Miami,UT
+4799,Clinic,Oncology,Newark,GA
+4800,Clinic,Endocrinology,Milwaukee,IN
+4801,Clinic,Psychiatry,Richmond,CA
+4802,Specialist,Orthopedics,Miami,CA
+4803,Hospital,Orthopedics,Miami,KY
+4804,Hospital,Internal Medicine,New York,OR
+4805,Clinic,Endocrinology,Seattle,NY
+4806,Hospital,Internal Medicine,Richmond,MI
+4807,Clinic,Radiology,Atlanta,TN
+4808,Ambulance,Orthopedics,Newark,IL
+4809,Clinic,Orthopedics,Chicago,MD
+4810,Specialist,Dermatology,Charlotte,MD
+4811,Hospital,Dermatology,Richmond,KY
+4812,Hospital,Endocrinology,Milwaukee,NJ
+4813,Clinic,Radiology,Detroit,MI
+4814,Lab,General Surgery,Los Angeles,TN
+4815,Clinic,Dermatology,Los Angeles,NC
+4816,Clinic,Neurology,Houston,VA
+4817,Clinic,Radiology,New York,KY
+4818,Pharmacy,Oncology,Columbus,WI
+4819,Lab,Neurology,Kansas City,AL
+4820,Clinic,Internal Medicine,New York,OK
+4821,Hospital,Dermatology,Milwaukee,NY
+4822,Specialist,Neurology,Nashville,GA
+4823,Specialist,Pediatrics,Houston,CT
+4824,Specialist,Orthopedics,Boston,OH
+4825,Specialist,Neurology,Atlanta,LA
+4826,Specialist,Endocrinology,Richmond,OK
+4827,Clinic,Dermatology,Miami,AL
+4828,Pharmacy,Radiology,Milwaukee,NJ
+4829,Clinic,Gastroenterology,Columbus,MN
+4830,Clinic,Gastroenterology,Columbus,MO
+4831,Lab,Gastroenterology,Los Angeles,CT
+4832,Hospital,Cardiology,Detroit,NY
+4833,Clinic,Gastroenterology,Seattle,MN
+4834,Ambulance,Radiology,Columbus,MN
+4835,Clinic,Dermatology,Seattle,UT
+4836,Hospital,Endocrinology,Houston,MN
+4837,Pharmacy,Dermatology,Atlanta,SC
+4838,Hospital,Psychiatry,Nashville,VA
+4839,Clinic,Oncology,Milwaukee,CA
+4840,Pharmacy,General Surgery,Phoenix,CO
+4841,Pharmacy,Pediatrics,Phoenix,PA
+4842,Hospital,Oncology,Baltimore,KY
+4843,Pharmacy,Pulmonology,Baltimore,MA
+4844,Clinic,Orthopedics,New York,MI
+4845,Pharmacy,Dermatology,Chicago,VA
+4846,Hospital,Pediatrics,Charlotte,SC
+4847,Hospital,Neurology,Los Angeles,CT
+4848,Lab,Radiology,Newark,GA
+4849,Hospital,Internal Medicine,Boston,MN
+4850,Lab,Oncology,Houston,TN
+4851,Hospital,General Surgery,New York,LA
+4852,Pharmacy,Pulmonology,Indianapolis,NY
+4853,Hospital,Cardiology,Chicago,CT
+4854,Clinic,Cardiology,Houston,WA
+4855,Clinic,Internal Medicine,Kansas City,KY
+4856,Lab,Endocrinology,Richmond,OK
+4857,Hospital,Pulmonology,New York,OR
+4858,Hospital,Pulmonology,Chicago,CT
+4859,Specialist,Neurology,Indianapolis,OK
+4860,Hospital,Gastroenterology,Richmond,KY
+4861,Hospital,Cardiology,Indianapolis,MA
+4862,Pharmacy,Pulmonology,Philadelphia,MD
+4863,Clinic,Endocrinology,Miami,OK
+4864,Hospital,Orthopedics,Los Angeles,NC
+4865,Clinic,Oncology,Columbus,VA
+4866,Clinic,Endocrinology,Newark,WA
+4867,Clinic,Psychiatry,Boston,LA
+4868,Hospital,Gastroenterology,Houston,CT
+4869,Hospital,Radiology,Charlotte,OK
+4870,Hospital,Oncology,New York,NY
+4871,Lab,Cardiology,Philadelphia,WA
+4872,Hospital,Gastroenterology,Miami,OR
+4873,Hospital,Psychiatry,Charlotte,LA
+4874,Clinic,General Surgery,Phoenix,NJ
+4875,Pharmacy,Orthopedics,Boston,TX
+4876,Hospital,Pediatrics,Philadelphia,IL
+4877,Hospital,Radiology,Columbus,PA
+4878,Lab,Gastroenterology,Houston,PA
+4879,Pharmacy,Endocrinology,Baltimore,OH
+4880,Hospital,General Surgery,Boston,SC
+4881,Hospital,Dermatology,Chicago,NC
+4882,Hospital,Gastroenterology,Houston,IL
+4883,Specialist,Pediatrics,Newark,MN
+4884,Hospital,Radiology,Baltimore,LA
+4885,Pharmacy,Dermatology,Detroit,MO
+4886,Hospital,Dermatology,Newark,GA
+4887,Hospital,Pediatrics,Detroit,OH
+4888,Clinic,Pediatrics,Atlanta,NY
+4889,Clinic,Dermatology,New York,TN
+4890,Specialist,Pediatrics,Seattle,TN
+4891,Clinic,Cardiology,Indianapolis,TN
+4892,Clinic,General Surgery,Newark,OK
+4893,Hospital,Orthopedics,Newark,NC
+4894,Hospital,Psychiatry,Kansas City,IN
+4895,Lab,Gastroenterology,Los Angeles,IN
+4896,Specialist,Orthopedics,Kansas City,OK
+4897,Clinic,Radiology,Columbus,MO
+4898,Hospital,Orthopedics,Newark,MO
+4899,Hospital,Dermatology,Nashville,OR
+4900,Hospital,Oncology,Los Angeles,OK
+4901,Specialist,Endocrinology,Detroit,TN
+4902,Hospital,Gastroenterology,Detroit,KY
+4903,Clinic,Internal Medicine,Philadelphia,MO
+4904,Hospital,General Surgery,Seattle,GA
+4905,Specialist,Endocrinology,Los Angeles,FL
+4906,Hospital,Neurology,Columbus,VA
+4907,Hospital,Psychiatry,Columbus,LA
+4908,Ambulance,Oncology,Seattle,TX
+4909,Clinic,Pulmonology,Indianapolis,IL
+4910,Lab,Oncology,Kansas City,MA
+4911,Hospital,Internal Medicine,Miami,UT
+4912,Pharmacy,Oncology,Kansas City,MI
+4913,Specialist,Radiology,Nashville,AL
+4914,Pharmacy,Neurology,Baltimore,MI
+4915,Clinic,Radiology,Chicago,MN
+4916,Pharmacy,Cardiology,Detroit,GA
+4917,Specialist,General Surgery,Kansas City,UT
+4918,Clinic,Internal Medicine,Nashville,TX
+4919,Clinic,Orthopedics,Phoenix,SC
+4920,Hospital,Gastroenterology,Seattle,NC
+4921,Clinic,General Surgery,Charlotte,CA
+4922,Hospital,Internal Medicine,Newark,SC
+4923,Specialist,Cardiology,Milwaukee,PA
+4924,Ambulance,Pulmonology,Newark,IL
+4925,Hospital,Pediatrics,Richmond,MD
+4926,Hospital,Cardiology,Los Angeles,IN
+4927,Clinic,Oncology,Kansas City,CO
+4928,Clinic,Pulmonology,Boston,LA
+4929,Ambulance,Pulmonology,Nashville,UT
+4930,Hospital,Endocrinology,Richmond,KY
+4931,Specialist,Orthopedics,Boston,MN
+4932,Hospital,Pediatrics,Phoenix,TN
+4933,Specialist,Orthopedics,Philadelphia,UT
+4934,Hospital,Cardiology,Chicago,TN
+4935,Pharmacy,Radiology,Los Angeles,VA
+4936,Clinic,Radiology,New York,SC
+4937,Lab,Endocrinology,Los Angeles,MN
+4938,Hospital,Internal Medicine,Los Angeles,GA
+4939,Specialist,Pulmonology,Indianapolis,IN
+4940,Specialist,Cardiology,Chicago,CO
+4941,Specialist,Neurology,Milwaukee,TX
+4942,Clinic,Cardiology,Philadelphia,AZ
+4943,Lab,Orthopedics,Miami,AL
+4944,Specialist,Cardiology,Philadelphia,VA
+4945,Pharmacy,Radiology,Phoenix,MO
+4946,Hospital,Internal Medicine,Boston,SC
+4947,Hospital,Dermatology,Phoenix,TN
+4948,Hospital,Endocrinology,Philadelphia,VA
+4949,Lab,Pediatrics,New York,OH
+4950,Specialist,Gastroenterology,Boston,TN
+4951,Specialist,General Surgery,New York,MN
+4952,Lab,Pulmonology,Chicago,OK
+4953,Hospital,Endocrinology,Richmond,LA
+4954,Clinic,Radiology,Nashville,WA
+4955,Hospital,Pediatrics,Kansas City,AL
+4956,Specialist,Neurology,Atlanta,AL
+4957,Hospital,Neurology,Chicago,IN
+4958,Lab,Pediatrics,Los Angeles,NJ
+4959,Clinic,Psychiatry,Detroit,TN
+4960,Pharmacy,Internal Medicine,Richmond,CT
+4961,Hospital,Endocrinology,Detroit,KY
+4962,Hospital,Cardiology,Phoenix,OH
+4963,Lab,Cardiology,Chicago,NJ
+4964,Hospital,Dermatology,Los Angeles,VA
+4965,Hospital,Gastroenterology,Detroit,GA
+4966,Hospital,Neurology,Indianapolis,IL
+4967,Lab,Gastroenterology,Miami,AL
+4968,Hospital,Oncology,Charlotte,UT
+4969,Lab,Cardiology,New York,VA
+4970,Pharmacy,Pulmonology,Detroit,MD
+4971,Hospital,Oncology,Milwaukee,GA
+4972,Hospital,Neurology,Richmond,UT
+4973,Hospital,Endocrinology,Philadelphia,WI
+4974,Specialist,Orthopedics,Charlotte,FL
+4975,Pharmacy,Dermatology,Newark,SC
+4976,Specialist,Pulmonology,Los Angeles,MI
+4977,Hospital,Dermatology,Philadelphia,MA
+4978,Clinic,Orthopedics,Charlotte,MN
+4979,Hospital,Neurology,Nashville,MD
+4980,Ambulance,Dermatology,Miami,MA
+4981,Lab,Dermatology,Nashville,VA
+4982,Specialist,Gastroenterology,Boston,OK
+4983,Specialist,Neurology,Newark,AL
+4984,Ambulance,General Surgery,Los Angeles,AZ
+4985,Hospital,Gastroenterology,Columbus,NY
+4986,Hospital,Orthopedics,Chicago,CT
+4987,Specialist,Radiology,Baltimore,AZ
+4988,Specialist,Gastroenterology,Kansas City,MA
+4989,Specialist,Endocrinology,Nashville,FL
+4990,Hospital,Orthopedics,Chicago,SC
+4991,Pharmacy,Psychiatry,Columbus,MA
+4992,Lab,Dermatology,Columbus,AL
+4993,Clinic,General Surgery,Milwaukee,OK
+4994,Clinic,General Surgery,Seattle,LA
+4995,Hospital,Cardiology,Los Angeles,AL
+4996,Lab,Cardiology,Chicago,WI
+4997,Clinic,Orthopedics,Milwaukee,TN
+4998,Specialist,Orthopedics,Columbus,FL
+4999,Hospital,Internal Medicine,Houston,CA
+5000,Clinic,Dermatology,Charlotte,MO
+5001,Clinic,Neurology,Phoenix,MN
+5002,Hospital,Pediatrics,Atlanta,KY
+5003,Clinic,General Surgery,Chicago,LA
+5004,Specialist,Internal Medicine,Seattle,OR
+5005,Pharmacy,Oncology,Newark,SC
+5006,Pharmacy,Pediatrics,Detroit,CT
+5007,Hospital,Endocrinology,Chicago,IL
+5008,Specialist,Pulmonology,Charlotte,PA
+5009,Clinic,Pediatrics,Charlotte,IL
+5010,Hospital,Endocrinology,Kansas City,LA
+5011,Pharmacy,Oncology,Richmond,NC
+5012,Clinic,General Surgery,Chicago,LA
+5013,Clinic,Psychiatry,Chicago,NY
+5014,Pharmacy,Cardiology,Milwaukee,OK
+5015,Hospital,Gastroenterology,Columbus,AL
+5016,Hospital,Cardiology,Houston,FL
+5017,Clinic,Cardiology,Richmond,MO
+5018,Clinic,Internal Medicine,Detroit,OK
+5019,Lab,Pediatrics,Milwaukee,MN
+5020,Ambulance,Oncology,Seattle,IN
+5021,Clinic,Dermatology,Indianapolis,OK
+5022,Pharmacy,Internal Medicine,Los Angeles,WA
+5023,Hospital,Internal Medicine,Newark,TN
+5024,Clinic,Psychiatry,Charlotte,OR
+5025,Lab,Radiology,Philadelphia,IN
+5026,Hospital,Internal Medicine,Nashville,OK
+5027,Hospital,Orthopedics,Chicago,CO
+5028,Hospital,Oncology,Charlotte,CO
+5029,Specialist,General Surgery,Chicago,VA
+5030,Hospital,Oncology,Nashville,NJ
+5031,Ambulance,Dermatology,Philadelphia,FL
+5032,Clinic,Orthopedics,Detroit,CT
+5033,Pharmacy,Gastroenterology,Atlanta,GA
+5034,Pharmacy,Internal Medicine,Philadelphia,OH
+5035,Pharmacy,Pediatrics,Philadelphia,NC
+5036,Hospital,Orthopedics,Miami,NJ
+5037,Hospital,Orthopedics,Columbus,MA
+5038,Hospital,Psychiatry,Columbus,OK
+5039,Specialist,Pediatrics,Houston,UT
+5040,Lab,Pulmonology,Chicago,NJ
+5041,Lab,Pediatrics,Nashville,VA
+5042,Hospital,Cardiology,Milwaukee,KY
+5043,Clinic,Orthopedics,Nashville,WA
+5044,Clinic,Internal Medicine,Chicago,SC
+5045,Lab,Cardiology,Boston,IN
+5046,Pharmacy,Psychiatry,Kansas City,GA
+5047,Lab,Pediatrics,Seattle,CA
+5048,Hospital,Neurology,Chicago,CT
+5049,Clinic,Endocrinology,Houston,MD
+5050,Pharmacy,Psychiatry,Nashville,MD
+5051,Specialist,Gastroenterology,Miami,CA
+5052,Hospital,General Surgery,Chicago,WA
+5053,Clinic,Pulmonology,Richmond,OR
+5054,Hospital,Oncology,Chicago,OR
+5055,Hospital,Internal Medicine,Atlanta,OK
+5056,Hospital,General Surgery,Philadelphia,CO
+5057,Pharmacy,Pediatrics,Newark,IL
+5058,Specialist,General Surgery,Charlotte,NJ
+5059,Pharmacy,Oncology,Chicago,CA
+5060,Lab,Radiology,Los Angeles,WA
+5061,Hospital,Cardiology,Milwaukee,UT
+5062,Lab,Dermatology,New York,MI
+5063,Specialist,Pulmonology,Newark,TN
+5064,Hospital,Orthopedics,Charlotte,CA
+5065,Ambulance,Pediatrics,Seattle,VA
+5066,Clinic,Psychiatry,Newark,UT
+5067,Pharmacy,Neurology,Nashville,AZ
+5068,Specialist,Radiology,Indianapolis,UT
+5069,Pharmacy,General Surgery,Indianapolis,OK
+5070,Clinic,Neurology,Indianapolis,MA
+5071,Hospital,Dermatology,Newark,IL
+5072,Specialist,Gastroenterology,Richmond,MI
+5073,Specialist,Dermatology,Newark,NJ
+5074,Specialist,Pediatrics,Milwaukee,OH
+5075,Clinic,Psychiatry,Milwaukee,AZ
+5076,Specialist,Pediatrics,Charlotte,NY
+5077,Hospital,Radiology,Houston,MA
+5078,Specialist,Pulmonology,Seattle,MI
+5079,Pharmacy,Pulmonology,Baltimore,MA
+5080,Specialist,Oncology,New York,NY
+5081,Lab,Cardiology,Milwaukee,UT
+5082,Pharmacy,Pulmonology,Nashville,OR
+5083,Lab,Gastroenterology,Richmond,FL
+5084,Hospital,Internal Medicine,Charlotte,KY
+5085,Lab,Radiology,Atlanta,SC
+5086,Clinic,General Surgery,Miami,UT
+5087,Specialist,Internal Medicine,Houston,IN
+5088,Clinic,Cardiology,Los Angeles,MN
+5089,Specialist,Psychiatry,Indianapolis,TN
+5090,Pharmacy,Gastroenterology,Phoenix,TN
+5091,Lab,Psychiatry,Los Angeles,SC
+5092,Clinic,Internal Medicine,Columbus,VA
+5093,Clinic,Dermatology,Los Angeles,MA
+5094,Specialist,Pulmonology,Houston,LA
+5095,Pharmacy,Dermatology,Boston,OK
+5096,Clinic,Pediatrics,Newark,OK
+5097,Hospital,Neurology,Detroit,IN
+5098,Lab,Oncology,Miami,LA
+5099,Pharmacy,Internal Medicine,Columbus,FL
+5100,Hospital,Dermatology,Detroit,NY
+5101,Hospital,Orthopedics,Phoenix,KY
+5102,Pharmacy,Orthopedics,Columbus,MD
+5103,Specialist,Dermatology,Detroit,CA
+5104,Hospital,Pediatrics,Milwaukee,VA
+5105,Hospital,Pulmonology,Los Angeles,NJ
+5106,Clinic,Endocrinology,Milwaukee,CO
+5107,Pharmacy,Pulmonology,Kansas City,OH
+5108,Specialist,Dermatology,Los Angeles,IL
+5109,Clinic,Cardiology,Houston,NJ
+5110,Hospital,General Surgery,Atlanta,MO
+5111,Hospital,Pulmonology,Houston,IL
+5112,Lab,Oncology,Detroit,CT
+5113,Hospital,Gastroenterology,Atlanta,VA
+5114,Specialist,Oncology,Nashville,NJ
+5115,Specialist,Pediatrics,Detroit,MI
+5116,Hospital,Orthopedics,Richmond,MD
+5117,Specialist,Neurology,Indianapolis,PA
+5118,Pharmacy,Internal Medicine,Indianapolis,MI
+5119,Clinic,Gastroenterology,Los Angeles,NJ
+5120,Clinic,Pulmonology,Chicago,LA
+5121,Lab,Pulmonology,Houston,TX
+5122,Clinic,Endocrinology,Charlotte,WI
+5123,Pharmacy,Orthopedics,Newark,NJ
+5124,Hospital,Radiology,Seattle,IL
+5125,Pharmacy,Pulmonology,Phoenix,UT
+5126,Ambulance,Oncology,Indianapolis,NY
+5127,Pharmacy,Oncology,Seattle,MN
+5128,Clinic,Neurology,Boston,FL
+5129,Hospital,Oncology,Phoenix,OK
+5130,Hospital,Internal Medicine,Newark,VA
+5131,Pharmacy,Dermatology,Miami,CA
+5132,Ambulance,General Surgery,Richmond,IN
+5133,Lab,Pulmonology,Atlanta,PA
+5134,Specialist,Neurology,Chicago,MD
+5135,Hospital,Oncology,Kansas City,NJ
+5136,Specialist,General Surgery,Los Angeles,IL
+5137,Specialist,Orthopedics,Nashville,CT
+5138,Pharmacy,Psychiatry,Richmond,LA
+5139,Lab,Pediatrics,Baltimore,PA
+5140,Pharmacy,Pediatrics,Charlotte,TN
+5141,Ambulance,Pediatrics,Boston,NC
+5142,Clinic,Endocrinology,Detroit,IL
+5143,Ambulance,Radiology,Columbus,UT
+5144,Hospital,Psychiatry,Newark,SC
+5145,Hospital,Dermatology,Charlotte,MD
+5146,Specialist,Psychiatry,Milwaukee,TX
+5147,Clinic,Pulmonology,Newark,CT
+5148,Pharmacy,Endocrinology,Charlotte,KY
+5149,Clinic,Pulmonology,Nashville,WA
+5150,Hospital,Dermatology,Columbus,IN
+5151,Clinic,Gastroenterology,Miami,OK
+5152,Specialist,Internal Medicine,New York,TN
+5153,Hospital,General Surgery,Atlanta,WA
+5154,Specialist,Orthopedics,Baltimore,OR
+5155,Clinic,Endocrinology,Atlanta,NC
+5156,Hospital,Internal Medicine,Milwaukee,KY
+5157,Hospital,Pediatrics,Richmond,MA
+5158,Lab,Endocrinology,Detroit,OK
+5159,Specialist,Endocrinology,Phoenix,GA
+5160,Ambulance,Dermatology,Chicago,OH
+5161,Clinic,Endocrinology,New York,PA
+5162,Pharmacy,Radiology,Columbus,NC
+5163,Hospital,Oncology,Atlanta,OH
+5164,Hospital,Orthopedics,Charlotte,TX
+5165,Lab,General Surgery,Charlotte,MA
+5166,Specialist,Pediatrics,Philadelphia,FL
+5167,Lab,Oncology,Detroit,OH
+5168,Hospital,Pediatrics,Los Angeles,MN
+5169,Lab,Orthopedics,Milwaukee,TX
+5170,Clinic,Dermatology,Phoenix,CA
+5171,Hospital,Internal Medicine,Chicago,IL
+5172,Ambulance,Oncology,Detroit,TX
+5173,Clinic,Internal Medicine,Baltimore,WI
+5174,Ambulance,Oncology,Richmond,CO
+5175,Pharmacy,Dermatology,Los Angeles,WI
+5176,Clinic,Pediatrics,Phoenix,NC
+5177,Clinic,Orthopedics,Detroit,KY
+5178,Hospital,Oncology,Detroit,KY
+5179,Lab,Neurology,Milwaukee,MI
+5180,Clinic,Oncology,Atlanta,MO
+5181,Hospital,Orthopedics,Newark,OH
+5182,Clinic,Oncology,Kansas City,TN
+5183,Specialist,Cardiology,Philadelphia,UT
+5184,Hospital,Dermatology,Kansas City,WA
+5185,Specialist,Pediatrics,Phoenix,FL
+5186,Specialist,Pulmonology,Baltimore,NJ
+5187,Hospital,General Surgery,Milwaukee,GA
+5188,Clinic,Orthopedics,Baltimore,UT
+5189,Pharmacy,Neurology,Philadelphia,NC
+5190,Pharmacy,Orthopedics,Miami,OR
+5191,Specialist,Gastroenterology,Charlotte,MN
+5192,Lab,Gastroenterology,Los Angeles,CA
+5193,Pharmacy,Oncology,Detroit,NY
+5194,Specialist,Cardiology,Baltimore,WI
+5195,Clinic,Pulmonology,Charlotte,WI
+5196,Hospital,Gastroenterology,Los Angeles,FL
+5197,Ambulance,Gastroenterology,Miami,WI
+5198,Pharmacy,Cardiology,Chicago,CT
+5199,Specialist,Pediatrics,Indianapolis,WA
+5200,Lab,Psychiatry,Richmond,PA
+5201,Lab,Psychiatry,Kansas City,GA
+5202,Lab,Psychiatry,Indianapolis,MI
+5203,Specialist,Neurology,Nashville,MD
+5204,Hospital,Gastroenterology,Newark,IN
+5205,Specialist,Psychiatry,Milwaukee,AZ
+5206,Specialist,Oncology,Chicago,OR
+5207,Specialist,Dermatology,Charlotte,CO
+5208,Hospital,Radiology,Newark,CA
+5209,Hospital,Internal Medicine,Columbus,SC
+5210,Hospital,Psychiatry,Milwaukee,KY
+5211,Clinic,General Surgery,Richmond,IN
+5212,Hospital,Dermatology,Milwaukee,UT
+5213,Lab,Gastroenterology,Boston,NJ
+5214,Pharmacy,Gastroenterology,Chicago,NC
+5215,Ambulance,Oncology,Newark,CO
+5216,Hospital,Cardiology,Milwaukee,FL
+5217,Hospital,Pulmonology,Boston,IL
+5218,Clinic,Internal Medicine,New York,SC
+5219,Hospital,Pediatrics,Baltimore,OR
+5220,Lab,Radiology,Detroit,TN
+5221,Hospital,Internal Medicine,Baltimore,NY
+5222,Hospital,Endocrinology,Los Angeles,VA
+5223,Ambulance,Endocrinology,Miami,MN
+5224,Hospital,Psychiatry,Baltimore,MD
+5225,Clinic,General Surgery,Philadelphia,CA
+5226,Hospital,Psychiatry,Detroit,LA
+5227,Specialist,Oncology,Atlanta,VA
+5228,Clinic,Gastroenterology,Seattle,NC
+5229,Hospital,Endocrinology,Chicago,NJ
+5230,Ambulance,Cardiology,Charlotte,OR
+5231,Hospital,Orthopedics,Phoenix,AL
+5232,Specialist,Endocrinology,Los Angeles,MA
+5233,Hospital,Dermatology,Houston,AL
+5234,Clinic,Pediatrics,Baltimore,UT
+5235,Clinic,Pediatrics,Charlotte,VA
+5236,Hospital,Psychiatry,Baltimore,NY
+5237,Clinic,Cardiology,Newark,WI
+5238,Specialist,Neurology,Kansas City,OR
+5239,Specialist,Oncology,Houston,OR
+5240,Clinic,General Surgery,Miami,OK
+5241,Clinic,Endocrinology,New York,NJ
+5242,Lab,Gastroenterology,Chicago,KY
+5243,Specialist,Endocrinology,Milwaukee,IN
+5244,Lab,Internal Medicine,Atlanta,MI
+5245,Pharmacy,Endocrinology,Baltimore,MN
+5246,Clinic,Orthopedics,Houston,MD
+5247,Hospital,Psychiatry,Miami,GA
+5248,Lab,Neurology,Nashville,MN
+5249,Pharmacy,Oncology,Milwaukee,MN
+5250,Clinic,Internal Medicine,Milwaukee,CT
+5251,Pharmacy,Gastroenterology,Houston,GA
+5252,Pharmacy,Pediatrics,Detroit,VA
+5253,Pharmacy,Radiology,Seattle,MA
+5254,Lab,Orthopedics,Nashville,MA
+5255,Specialist,Gastroenterology,Milwaukee,CT
+5256,Clinic,Orthopedics,New York,KY
+5257,Lab,Radiology,Seattle,MI
+5258,Hospital,Gastroenterology,Los Angeles,NJ
+5259,Lab,Psychiatry,Milwaukee,WI
+5260,Clinic,Endocrinology,New York,AL
+5261,Specialist,Neurology,Richmond,OR
+5262,Hospital,Pulmonology,Richmond,TN
+5263,Hospital,Neurology,Richmond,TX
+5264,Pharmacy,Endocrinology,Nashville,LA
+5265,Clinic,Pulmonology,Chicago,TN
+5266,Lab,Internal Medicine,Seattle,WI
+5267,Pharmacy,Orthopedics,Baltimore,OR
+5268,Hospital,Dermatology,Boston,AL
+5269,Hospital,Cardiology,Los Angeles,VA
+5270,Hospital,Internal Medicine,Detroit,SC
+5271,Hospital,Gastroenterology,Kansas City,UT
+5272,Hospital,Pediatrics,Los Angeles,NY
+5273,Lab,Oncology,Newark,LA
+5274,Pharmacy,General Surgery,Kansas City,CO
+5275,Pharmacy,Endocrinology,Chicago,FL
+5276,Clinic,Orthopedics,Seattle,MI
+5277,Hospital,Orthopedics,Newark,PA
+5278,Ambulance,Pulmonology,Houston,CO
+5279,Specialist,Endocrinology,New York,CO
+5280,Pharmacy,Endocrinology,Milwaukee,MO
+5281,Clinic,Endocrinology,Atlanta,NY
+5282,Specialist,Internal Medicine,New York,NY
+5283,Specialist,Oncology,Atlanta,MO
+5284,Lab,Pediatrics,Miami,WA
+5285,Hospital,Dermatology,Miami,CA
+5286,Hospital,Pediatrics,Kansas City,OR
+5287,Clinic,Endocrinology,Charlotte,WI
+5288,Pharmacy,Psychiatry,Detroit,OK
+5289,Hospital,Pulmonology,Boston,MA
+5290,Specialist,Radiology,Newark,AL
+5291,Specialist,Pediatrics,Nashville,FL
+5292,Clinic,General Surgery,Detroit,NC
+5293,Hospital,Orthopedics,Atlanta,MO
+5294,Hospital,Endocrinology,Baltimore,OK
+5295,Hospital,General Surgery,Indianapolis,MN
+5296,Ambulance,Internal Medicine,Baltimore,IN
+5297,Pharmacy,Radiology,New York,OR
+5298,Hospital,Orthopedics,Baltimore,CT
+5299,Lab,Pediatrics,Atlanta,SC
+5300,Specialist,General Surgery,Milwaukee,GA
+5301,Lab,Neurology,Milwaukee,AZ
+5302,Specialist,General Surgery,Milwaukee,LA
+5303,Clinic,Orthopedics,Nashville,MI
+5304,Pharmacy,Endocrinology,Miami,SC
+5305,Hospital,Gastroenterology,Newark,KY
+5306,Hospital,Oncology,Boston,TX
+5307,Specialist,Internal Medicine,Philadelphia,WA
+5308,Hospital,Radiology,Chicago,TX
+5309,Pharmacy,Gastroenterology,Boston,FL
+5310,Clinic,Endocrinology,Richmond,TX
+5311,Hospital,Dermatology,Boston,AL
+5312,Pharmacy,Pulmonology,Los Angeles,VA
+5313,Lab,Dermatology,Chicago,NY
+5314,Specialist,Oncology,Los Angeles,TX
+5315,Specialist,Pediatrics,Charlotte,AZ
+5316,Pharmacy,Gastroenterology,Boston,FL
+5317,Hospital,Dermatology,Atlanta,MI
+5318,Pharmacy,Gastroenterology,Detroit,AZ
+5319,Pharmacy,Neurology,Los Angeles,OK
+5320,Clinic,Oncology,Detroit,PA
+5321,Ambulance,Pediatrics,Columbus,MO
+5322,Hospital,Psychiatry,Richmond,VA
+5323,Lab,Oncology,Columbus,NC
+5324,Hospital,Endocrinology,Detroit,IN
+5325,Hospital,Orthopedics,Richmond,GA
+5326,Specialist,Pulmonology,Boston,GA
+5327,Hospital,Internal Medicine,Houston,FL
+5328,Clinic,Pediatrics,Kansas City,OH
+5329,Clinic,Psychiatry,Kansas City,GA
+5330,Clinic,Internal Medicine,Houston,NC
+5331,Hospital,Psychiatry,Indianapolis,KY
+5332,Pharmacy,Dermatology,Baltimore,CA
+5333,Clinic,Pulmonology,Baltimore,OH
+5334,Pharmacy,Neurology,Boston,OR
+5335,Pharmacy,Pulmonology,New York,AL
+5336,Ambulance,Psychiatry,Boston,LA
+5337,Specialist,Internal Medicine,Seattle,OR
+5338,Ambulance,Pediatrics,Indianapolis,SC
+5339,Pharmacy,Oncology,Miami,SC
+5340,Pharmacy,Internal Medicine,Newark,KY
+5341,Pharmacy,Internal Medicine,Phoenix,SC
+5342,Hospital,Pediatrics,Columbus,AZ
+5343,Specialist,Neurology,New York,WA
+5344,Clinic,Radiology,Milwaukee,MN
+5345,Lab,Oncology,New York,CT
+5346,Hospital,Radiology,Milwaukee,MI
+5347,Lab,Endocrinology,Los Angeles,MD
+5348,Ambulance,Psychiatry,Chicago,MD
+5349,Clinic,Neurology,Columbus,CT
+5350,Specialist,Endocrinology,Detroit,CO
+5351,Hospital,Oncology,Chicago,IN
+5352,Hospital,Cardiology,Newark,MD
+5353,Hospital,Orthopedics,Indianapolis,IL
+5354,Hospital,Pediatrics,Newark,MI
+5355,Clinic,Endocrinology,Newark,OR
+5356,Hospital,Dermatology,Boston,LA
+5357,Pharmacy,Pediatrics,Kansas City,CT
+5358,Hospital,Oncology,Detroit,MI
+5359,Clinic,General Surgery,Columbus,LA
+5360,Specialist,Psychiatry,Seattle,MI
+5361,Specialist,Pediatrics,Chicago,NC
+5362,Hospital,Pulmonology,Miami,TX
+5363,Specialist,Endocrinology,Miami,NY
+5364,Ambulance,Dermatology,Atlanta,MN
+5365,Clinic,Gastroenterology,Detroit,LA
+5366,Specialist,Internal Medicine,Newark,TX
+5367,Hospital,Internal Medicine,Richmond,TX
+5368,Hospital,Gastroenterology,Chicago,LA
+5369,Pharmacy,Pediatrics,Houston,PA
+5370,Specialist,Gastroenterology,Houston,MO
+5371,Specialist,Cardiology,Los Angeles,NC
+5372,Lab,Neurology,Chicago,OH
+5373,Hospital,Orthopedics,Newark,MN
+5374,Specialist,Pulmonology,Indianapolis,CA
+5375,Clinic,Radiology,Detroit,TX
+5376,Pharmacy,Pulmonology,Chicago,MA
+5377,Pharmacy,Cardiology,Newark,IL
+5378,Hospital,Cardiology,Los Angeles,MA
+5379,Pharmacy,Oncology,Phoenix,CT
+5380,Pharmacy,Internal Medicine,Newark,LA
+5381,Specialist,Orthopedics,Detroit,UT
+5382,Pharmacy,Gastroenterology,Seattle,OH
+5383,Hospital,Pulmonology,Baltimore,SC
+5384,Lab,Orthopedics,Philadelphia,KY
+5385,Hospital,Neurology,Nashville,PA
+5386,Pharmacy,Cardiology,Kansas City,IN
+5387,Hospital,General Surgery,Atlanta,AL
+5388,Specialist,Radiology,Nashville,CA
+5389,Clinic,Radiology,Chicago,MN
+5390,Specialist,Orthopedics,Columbus,OH
+5391,Clinic,Internal Medicine,Charlotte,WI
+5392,Hospital,General Surgery,Detroit,PA
+5393,Specialist,General Surgery,Columbus,NY
+5394,Hospital,Cardiology,Charlotte,AZ
+5395,Lab,Orthopedics,Newark,MA
+5396,Hospital,Pulmonology,Milwaukee,NJ
+5397,Hospital,Neurology,Los Angeles,MD
+5398,Hospital,Pediatrics,Baltimore,OK
+5399,Hospital,Pediatrics,Richmond,AZ
+5400,Lab,Cardiology,Chicago,MO
+5401,Hospital,Dermatology,Chicago,CT
+5402,Hospital,Endocrinology,Houston,CA
+5403,Pharmacy,Internal Medicine,Los Angeles,CA
+5404,Clinic,Radiology,Boston,MO
+5405,Clinic,Cardiology,Philadelphia,MI
+5406,Specialist,Neurology,Chicago,NJ
+5407,Pharmacy,Gastroenterology,New York,FL
+5408,Hospital,General Surgery,Houston,IL
+5409,Hospital,Psychiatry,Phoenix,AL
+5410,Hospital,Pulmonology,Houston,MO
+5411,Hospital,Gastroenterology,Houston,CT
+5412,Ambulance,Endocrinology,Philadelphia,LA
+5413,Hospital,Radiology,Milwaukee,AL
+5414,Clinic,General Surgery,Newark,AL
+5415,Specialist,Pulmonology,Nashville,NJ
+5416,Hospital,Gastroenterology,Richmond,AZ
+5417,Hospital,Pediatrics,Newark,AL
+5418,Hospital,Dermatology,Richmond,WA
+5419,Clinic,Endocrinology,Milwaukee,GA
+5420,Hospital,Cardiology,Seattle,KY
+5421,Hospital,Internal Medicine,Philadelphia,MD
+5422,Hospital,Gastroenterology,Seattle,IN
+5423,Hospital,Internal Medicine,Indianapolis,MD
+5424,Hospital,General Surgery,New York,AL
+5425,Clinic,Psychiatry,Philadelphia,TN
+5426,Clinic,Endocrinology,Charlotte,AZ
+5427,Clinic,Dermatology,Detroit,GA
+5428,Pharmacy,Pulmonology,Kansas City,UT
+5429,Specialist,Gastroenterology,Richmond,UT
+5430,Hospital,Oncology,Baltimore,OK
+5431,Specialist,Pediatrics,Indianapolis,GA
+5432,Clinic,General Surgery,Atlanta,GA
+5433,Pharmacy,Internal Medicine,Detroit,MO
+5434,Lab,Neurology,Los Angeles,MN
+5435,Ambulance,Pediatrics,Columbus,WI
+5436,Clinic,Orthopedics,Seattle,KY
+5437,Pharmacy,Psychiatry,Houston,CA
+5438,Specialist,Cardiology,Atlanta,OH
+5439,Hospital,Cardiology,Indianapolis,WI
+5440,Hospital,Oncology,Milwaukee,SC
+5441,Specialist,Endocrinology,Charlotte,AZ
+5442,Clinic,Psychiatry,Detroit,MI
+5443,Pharmacy,Internal Medicine,Boston,IN
+5444,Clinic,Cardiology,Kansas City,TN
+5445,Hospital,Dermatology,Kansas City,CT
+5446,Hospital,Radiology,Detroit,CO
+5447,Lab,Pulmonology,Atlanta,WA
+5448,Lab,Oncology,Columbus,AL
+5449,Hospital,Pulmonology,Houston,MN
+5450,Lab,Pediatrics,Phoenix,IN
+5451,Hospital,Pulmonology,Richmond,MO
+5452,Hospital,Pulmonology,Chicago,GA
+5453,Hospital,Psychiatry,Milwaukee,AL
+5454,Hospital,Neurology,New York,MI
+5455,Hospital,Cardiology,Richmond,WA
+5456,Hospital,Dermatology,Indianapolis,PA
+5457,Hospital,Oncology,Detroit,TX
+5458,Hospital,Psychiatry,Indianapolis,VA
+5459,Hospital,Pulmonology,New York,TX
+5460,Hospital,Psychiatry,Baltimore,VA
+5461,Specialist,Neurology,Phoenix,PA
+5462,Clinic,Gastroenterology,Baltimore,KY
+5463,Clinic,Pediatrics,Miami,MN
+5464,Pharmacy,Orthopedics,Columbus,MA
+5465,Specialist,Internal Medicine,Phoenix,NJ
+5466,Hospital,Pulmonology,Miami,MI
+5467,Hospital,Neurology,Miami,MN
+5468,Ambulance,Radiology,Kansas City,CT
+5469,Pharmacy,Radiology,Newark,OR
+5470,Clinic,Internal Medicine,Nashville,CA
+5471,Specialist,Endocrinology,Los Angeles,WI
+5472,Clinic,Oncology,New York,TN
+5473,Clinic,Psychiatry,Columbus,WA
+5474,Hospital,Orthopedics,Chicago,OH
+5475,Hospital,Psychiatry,Columbus,VA
+5476,Pharmacy,Endocrinology,Detroit,UT
+5477,Specialist,Dermatology,Nashville,WA
+5478,Hospital,Orthopedics,Phoenix,AZ
+5479,Clinic,Pediatrics,Atlanta,IN
+5480,Lab,Psychiatry,Columbus,SC
+5481,Hospital,Pulmonology,Los Angeles,MO
+5482,Hospital,Pulmonology,Miami,NJ
+5483,Lab,Orthopedics,Milwaukee,IL
+5484,Specialist,Pulmonology,Nashville,PA
+5485,Pharmacy,Dermatology,Houston,OK
+5486,Specialist,Endocrinology,Detroit,PA
+5487,Hospital,Radiology,Philadelphia,TX
+5488,Hospital,Endocrinology,Boston,PA
+5489,Ambulance,Gastroenterology,Milwaukee,KY
+5490,Pharmacy,Orthopedics,Charlotte,UT
+5491,Hospital,Cardiology,Atlanta,KY
+5492,Hospital,Endocrinology,Boston,CA
+5493,Hospital,Dermatology,Nashville,MA
+5494,Specialist,Cardiology,Seattle,KY
+5495,Hospital,Internal Medicine,Detroit,KY
+5496,Clinic,Pediatrics,Newark,OK
+5497,Specialist,Cardiology,Newark,AZ
+5498,Clinic,Internal Medicine,Atlanta,IN
+5499,Pharmacy,Radiology,Milwaukee,TN
+5500,Clinic,Dermatology,Nashville,PA
+5501,Specialist,Internal Medicine,Newark,AL
+5502,Clinic,Oncology,Boston,MO
+5503,Hospital,Dermatology,Boston,IL
+5504,Pharmacy,Pulmonology,Charlotte,MN
+5505,Clinic,Internal Medicine,Houston,OH
+5506,Ambulance,Cardiology,Los Angeles,KY
+5507,Specialist,Pulmonology,New York,GA
+5508,Specialist,Dermatology,Atlanta,OR
+5509,Hospital,Psychiatry,Atlanta,WI
+5510,Clinic,Dermatology,Philadelphia,FL
+5511,Clinic,Pulmonology,Richmond,MD
+5512,Pharmacy,Orthopedics,Baltimore,IN
+5513,Specialist,Pulmonology,Philadelphia,MO
+5514,Hospital,Oncology,Kansas City,VA
+5515,Hospital,General Surgery,Seattle,LA
+5516,Clinic,Psychiatry,Chicago,UT
+5517,Hospital,Oncology,Newark,IL
+5518,Hospital,Radiology,Columbus,TN
+5519,Clinic,General Surgery,Columbus,IL
+5520,Hospital,Psychiatry,Richmond,VA
+5521,Clinic,Pulmonology,New York,TX
+5522,Pharmacy,Dermatology,Charlotte,FL
+5523,Hospital,Pulmonology,Seattle,NY
+5524,Hospital,Oncology,Miami,TX
+5525,Specialist,Cardiology,Philadelphia,WA
+5526,Specialist,Psychiatry,Phoenix,CO
+5527,Clinic,Cardiology,Indianapolis,MI
+5528,Specialist,Neurology,Boston,CA
+5529,Hospital,Psychiatry,Miami,MO
+5530,Clinic,Gastroenterology,Chicago,CO
+5531,Hospital,Dermatology,Richmond,FL
+5532,Specialist,Oncology,Phoenix,MA
+5533,Specialist,Oncology,Boston,TX
+5534,Specialist,Pediatrics,Nashville,CO
+5535,Specialist,Gastroenterology,Detroit,CT
+5536,Hospital,Pulmonology,Milwaukee,AL
+5537,Clinic,Orthopedics,Atlanta,CO
+5538,Clinic,General Surgery,Richmond,NC
+5539,Hospital,Radiology,Chicago,LA
+5540,Lab,Oncology,Detroit,GA
+5541,Specialist,Oncology,Newark,GA
+5542,Hospital,Neurology,Phoenix,OK
+5543,Specialist,Radiology,Boston,CT
+5544,Specialist,Orthopedics,Chicago,VA
+5545,Pharmacy,Oncology,Philadelphia,CA
+5546,Specialist,Gastroenterology,Nashville,UT
+5547,Specialist,Gastroenterology,Indianapolis,MI
+5548,Hospital,Neurology,Baltimore,VA
+5549,Hospital,Neurology,Atlanta,GA
+5550,Specialist,Internal Medicine,Milwaukee,MN
+5551,Specialist,Gastroenterology,Chicago,MO
+5552,Specialist,Radiology,Philadelphia,WA
+5553,Clinic,Radiology,Columbus,IL
+5554,Specialist,General Surgery,Newark,TN
+5555,Hospital,Pediatrics,Atlanta,MI
+5556,Hospital,Dermatology,Chicago,TN
+5557,Specialist,Internal Medicine,Indianapolis,MD
+5558,Hospital,Psychiatry,Los Angeles,KY
+5559,Pharmacy,Pediatrics,Los Angeles,WI
+5560,Hospital,Oncology,Philadelphia,MO
+5561,Clinic,Pulmonology,Richmond,PA
+5562,Specialist,Psychiatry,Seattle,OH
+5563,Specialist,Pediatrics,Chicago,MO
+5564,Hospital,Pulmonology,Newark,LA
+5565,Clinic,Pediatrics,Boston,IN
+5566,Specialist,General Surgery,Kansas City,OH
+5567,Clinic,Internal Medicine,Los Angeles,WI
+5568,Hospital,Gastroenterology,Miami,KY
+5569,Hospital,Internal Medicine,Philadelphia,OR
+5570,Clinic,General Surgery,Seattle,MI
+5571,Specialist,Gastroenterology,Seattle,WA
+5572,Pharmacy,Radiology,Kansas City,GA
+5573,Specialist,Internal Medicine,Phoenix,NJ
+5574,Hospital,Radiology,New York,NY
+5575,Clinic,Dermatology,Kansas City,OK
+5576,Hospital,Pediatrics,Los Angeles,FL
+5577,Lab,Radiology,Newark,MA
+5578,Hospital,Oncology,Indianapolis,WI
+5579,Specialist,Orthopedics,Los Angeles,CT
+5580,Hospital,Dermatology,Indianapolis,CO
+5581,Ambulance,Orthopedics,Milwaukee,AL
+5582,Hospital,Radiology,Indianapolis,WI
+5583,Clinic,Orthopedics,Richmond,UT
+5584,Hospital,Pediatrics,Nashville,GA
+5585,Hospital,Neurology,Newark,OH
+5586,Hospital,Neurology,Milwaukee,LA
+5587,Hospital,Endocrinology,Charlotte,MA
+5588,Pharmacy,Cardiology,Baltimore,VA
+5589,Hospital,Dermatology,Phoenix,NJ
+5590,Hospital,Radiology,Charlotte,WI
+5591,Pharmacy,Neurology,Detroit,AZ
+5592,Lab,Pediatrics,Baltimore,AL
+5593,Hospital,Pediatrics,Indianapolis,KY
+5594,Clinic,Gastroenterology,Houston,OH
+5595,Specialist,Radiology,Indianapolis,WI
+5596,Specialist,Gastroenterology,Chicago,AL
+5597,Specialist,Internal Medicine,Houston,FL
+5598,Pharmacy,Neurology,Detroit,NJ
+5599,Specialist,Endocrinology,Boston,NY
+5600,Pharmacy,General Surgery,Newark,CO
+5601,Hospital,Neurology,Houston,IL
+5602,Clinic,Endocrinology,Columbus,WI
+5603,Hospital,Dermatology,Atlanta,IL
+5604,Specialist,Neurology,Richmond,VA
+5605,Specialist,Neurology,New York,GA
+5606,Hospital,Dermatology,Nashville,PA
+5607,Clinic,Endocrinology,Milwaukee,VA
+5608,Specialist,Neurology,Atlanta,NJ
+5609,Pharmacy,Gastroenterology,Newark,MI
+5610,Pharmacy,Orthopedics,Los Angeles,LA
+5611,Hospital,Orthopedics,Seattle,MD
+5612,Pharmacy,Pediatrics,Detroit,MA
+5613,Hospital,Dermatology,Seattle,UT
+5614,Specialist,Neurology,Columbus,TX
+5615,Clinic,Gastroenterology,Los Angeles,MA
+5616,Clinic,Gastroenterology,Kansas City,WA
+5617,Hospital,Pediatrics,Newark,AL
+5618,Specialist,Pediatrics,Houston,OK
+5619,Specialist,Oncology,Atlanta,MD
+5620,Specialist,Internal Medicine,Milwaukee,AL
+5621,Clinic,Pulmonology,New York,WI
+5622,Clinic,Neurology,Indianapolis,MA
+5623,Hospital,Internal Medicine,Indianapolis,MO
+5624,Hospital,Gastroenterology,Richmond,OK
+5625,Clinic,Orthopedics,Detroit,VA
+5626,Hospital,Neurology,Miami,AZ
+5627,Pharmacy,Dermatology,Columbus,CA
+5628,Specialist,Orthopedics,Baltimore,IN
+5629,Hospital,General Surgery,New York,CT
+5630,Hospital,Neurology,Indianapolis,VA
+5631,Lab,Gastroenterology,Nashville,KY
+5632,Hospital,Dermatology,Houston,VA
+5633,Hospital,Cardiology,Richmond,OK
+5634,Pharmacy,Pulmonology,Columbus,KY
+5635,Clinic,Neurology,Columbus,IL
+5636,Hospital,Gastroenterology,Seattle,PA
+5637,Hospital,Radiology,Charlotte,IN
+5638,Pharmacy,Endocrinology,Phoenix,CO
+5639,Pharmacy,Orthopedics,Miami,SC
+5640,Hospital,Orthopedics,Columbus,IL
+5641,Pharmacy,Internal Medicine,Columbus,TN
+5642,Hospital,Cardiology,Philadelphia,NC
+5643,Lab,Neurology,Chicago,FL
+5644,Hospital,Endocrinology,Chicago,IL
+5645,Lab,Internal Medicine,Richmond,TX
+5646,Hospital,Gastroenterology,New York,FL
+5647,Pharmacy,Pulmonology,Houston,FL
+5648,Specialist,Radiology,Baltimore,CA
+5649,Ambulance,Endocrinology,Atlanta,KY
+5650,Clinic,Radiology,Newark,OR
+5651,Pharmacy,Orthopedics,Phoenix,SC
+5652,Clinic,Orthopedics,New York,OK
+5653,Lab,Internal Medicine,Seattle,NY
+5654,Pharmacy,Pulmonology,Milwaukee,TN
+5655,Hospital,Neurology,Columbus,NC
+5656,Lab,Endocrinology,Baltimore,GA
+5657,Hospital,Internal Medicine,Kansas City,CO
+5658,Specialist,Neurology,Milwaukee,MD
+5659,Hospital,Cardiology,Los Angeles,MO
+5660,Hospital,Cardiology,Detroit,MI
+5661,Pharmacy,Radiology,Chicago,MN
+5662,Lab,Radiology,Chicago,OK
+5663,Pharmacy,Neurology,Houston,CT
+5664,Hospital,Gastroenterology,New York,IN
+5665,Clinic,Oncology,New York,MA
+5666,Lab,Oncology,Chicago,MI
+5667,Ambulance,Gastroenterology,Chicago,WA
+5668,Specialist,Dermatology,Kansas City,MA
+5669,Hospital,Oncology,Milwaukee,WA
+5670,Specialist,Neurology,Boston,OH
+5671,Hospital,Orthopedics,Phoenix,MO
+5672,Hospital,Oncology,Boston,MA
+5673,Hospital,General Surgery,Philadelphia,FL
+5674,Hospital,Dermatology,Chicago,SC
+5675,Pharmacy,General Surgery,Baltimore,AL
+5676,Clinic,Psychiatry,Philadelphia,MA
+5677,Hospital,Neurology,Los Angeles,TX
+5678,Specialist,Internal Medicine,Seattle,LA
+5679,Hospital,Cardiology,Philadelphia,NY
+5680,Hospital,Oncology,Newark,MI
+5681,Pharmacy,Cardiology,Phoenix,SC
+5682,Pharmacy,Orthopedics,Boston,CT
+5683,Lab,Neurology,Los Angeles,OR
+5684,Pharmacy,Pulmonology,Indianapolis,CT
+5685,Hospital,Gastroenterology,Boston,OH
+5686,Clinic,Neurology,Houston,AZ
+5687,Hospital,Cardiology,Chicago,GA
+5688,Clinic,Gastroenterology,Nashville,TX
+5689,Pharmacy,Endocrinology,Nashville,NJ
+5690,Specialist,Gastroenterology,Atlanta,CA
+5691,Hospital,Cardiology,Indianapolis,SC
+5692,Clinic,Dermatology,Houston,MN
+5693,Lab,Endocrinology,Newark,CO
+5694,Hospital,Oncology,Los Angeles,OH
+5695,Pharmacy,Internal Medicine,Newark,IN
+5696,Specialist,Orthopedics,Los Angeles,OK
+5697,Specialist,Orthopedics,Chicago,OR
+5698,Specialist,Pulmonology,Richmond,NC
+5699,Specialist,Radiology,Seattle,TN
+5700,Lab,Gastroenterology,Atlanta,MI
+5701,Clinic,Internal Medicine,Philadelphia,KY
+5702,Clinic,Pulmonology,Milwaukee,AZ
+5703,Ambulance,General Surgery,Indianapolis,CO
+5704,Pharmacy,Orthopedics,Houston,VA
+5705,Pharmacy,Gastroenterology,New York,WA
+5706,Hospital,Dermatology,Phoenix,NC
+5707,Clinic,Pulmonology,Milwaukee,MI
+5708,Specialist,General Surgery,Boston,IL
+5709,Hospital,Oncology,Boston,TN
+5710,Hospital,Cardiology,Nashville,MD
+5711,Pharmacy,Endocrinology,Nashville,MO
+5712,Ambulance,Internal Medicine,Miami,CO
+5713,Hospital,Oncology,Newark,WI
+5714,Ambulance,Pediatrics,Detroit,MD
+5715,Clinic,Gastroenterology,Kansas City,IL
+5716,Specialist,Endocrinology,Los Angeles,FL
+5717,Specialist,Pediatrics,Milwaukee,VA
+5718,Hospital,Dermatology,Boston,TX
+5719,Pharmacy,Endocrinology,Phoenix,MI
+5720,Clinic,Dermatology,Chicago,AZ
+5721,Hospital,Endocrinology,Baltimore,CT
+5722,Hospital,Internal Medicine,Miami,OR
+5723,Specialist,Cardiology,Columbus,WA
+5724,Hospital,Dermatology,Baltimore,NY
+5725,Hospital,Cardiology,Seattle,AL
+5726,Pharmacy,Gastroenterology,Columbus,WA
+5727,Clinic,Oncology,Charlotte,IN
+5728,Specialist,Pediatrics,Philadelphia,CA
+5729,Pharmacy,General Surgery,Chicago,CA
+5730,Clinic,General Surgery,Columbus,OK
+5731,Pharmacy,Orthopedics,Charlotte,MO
+5732,Specialist,Pulmonology,Kansas City,AZ
+5733,Clinic,Internal Medicine,Columbus,PA
+5734,Clinic,Oncology,Miami,NC
+5735,Hospital,Psychiatry,Milwaukee,MI
+5736,Pharmacy,Gastroenterology,Kansas City,OR
+5737,Hospital,Gastroenterology,New York,CT
+5738,Pharmacy,Cardiology,Boston,AZ
+5739,Specialist,Dermatology,Chicago,CO
+5740,Ambulance,Endocrinology,Chicago,SC
+5741,Hospital,Radiology,Los Angeles,PA
+5742,Hospital,Gastroenterology,Newark,MI
+5743,Clinic,Psychiatry,Phoenix,SC
+5744,Specialist,Pulmonology,Detroit,WA
+5745,Clinic,Cardiology,Miami,FL
+5746,Clinic,Internal Medicine,Boston,AZ
+5747,Hospital,Radiology,Indianapolis,MD
+5748,Hospital,Oncology,New York,OR
+5749,Ambulance,Radiology,Los Angeles,MN
+5750,Hospital,Internal Medicine,Nashville,OR
+5751,Hospital,Radiology,Richmond,VA
+5752,Specialist,Cardiology,Columbus,IN
+5753,Clinic,Oncology,Los Angeles,CT
+5754,Hospital,Endocrinology,Houston,NC
+5755,Specialist,General Surgery,Detroit,SC
+5756,Hospital,Cardiology,Atlanta,OK
+5757,Clinic,Internal Medicine,Seattle,MA
+5758,Hospital,Dermatology,Newark,TN
+5759,Pharmacy,Orthopedics,Detroit,GA
+5760,Hospital,Psychiatry,Philadelphia,IN
+5761,Clinic,Orthopedics,Richmond,OH
+5762,Lab,Gastroenterology,Nashville,TN
+5763,Lab,Radiology,Baltimore,MN
+5764,Ambulance,Pediatrics,Phoenix,KY
+5765,Clinic,Radiology,New York,AZ
+5766,Hospital,Cardiology,Nashville,NY
+5767,Specialist,Radiology,Boston,MO
+5768,Pharmacy,Neurology,New York,WI
+5769,Lab,Pediatrics,Houston,WI
+5770,Hospital,Pediatrics,Houston,MN
+5771,Hospital,Psychiatry,Baltimore,UT
+5772,Hospital,Pediatrics,Indianapolis,MD
+5773,Hospital,Orthopedics,Houston,AZ
+5774,Hospital,Oncology,Houston,MD
+5775,Hospital,Cardiology,Boston,TX
+5776,Pharmacy,Orthopedics,Phoenix,MI
+5777,Hospital,Pulmonology,Kansas City,TN
+5778,Specialist,Cardiology,Newark,NY
+5779,Hospital,Psychiatry,Phoenix,KY
+5780,Pharmacy,Gastroenterology,Milwaukee,NJ
+5781,Pharmacy,Endocrinology,Phoenix,OK
+5782,Hospital,Psychiatry,Nashville,CA
+5783,Hospital,Gastroenterology,Newark,AL
+5784,Hospital,Pulmonology,Indianapolis,FL
+5785,Specialist,Psychiatry,Indianapolis,MI
+5786,Hospital,Neurology,Detroit,SC
+5787,Hospital,Dermatology,Kansas City,KY
+5788,Ambulance,Pulmonology,Phoenix,OK
+5789,Hospital,Endocrinology,Charlotte,VA
+5790,Lab,Gastroenterology,Boston,TN
+5791,Pharmacy,Radiology,Indianapolis,FL
+5792,Hospital,Oncology,Los Angeles,CO
+5793,Clinic,Radiology,Phoenix,MN
+5794,Clinic,Oncology,Seattle,IN
+5795,Pharmacy,Internal Medicine,Boston,MA
+5796,Hospital,Radiology,Detroit,NJ
+5797,Lab,Pulmonology,Atlanta,WI
+5798,Lab,Radiology,Boston,CA
+5799,Hospital,Internal Medicine,Columbus,NC
+5800,Pharmacy,Orthopedics,Detroit,MO
+5801,Ambulance,Radiology,Miami,AL
+5802,Hospital,Neurology,Nashville,CO
+5803,Pharmacy,Radiology,Milwaukee,GA
+5804,Hospital,Pediatrics,Newark,TN
+5805,Specialist,Pulmonology,Boston,SC
+5806,Hospital,Psychiatry,Newark,NJ
+5807,Pharmacy,Neurology,Los Angeles,OK
+5808,Clinic,Cardiology,Baltimore,MN
+5809,Hospital,Pediatrics,Miami,AL
+5810,Ambulance,Internal Medicine,Los Angeles,MI
+5811,Pharmacy,Cardiology,Los Angeles,VA
+5812,Clinic,Endocrinology,Charlotte,OH
+5813,Clinic,Radiology,Charlotte,NY
+5814,Hospital,Oncology,Phoenix,NJ
+5815,Pharmacy,Internal Medicine,Charlotte,OH
+5816,Pharmacy,Radiology,Los Angeles,IL
+5817,Hospital,Neurology,Kansas City,AZ
+5818,Lab,Cardiology,Kansas City,OR
+5819,Ambulance,Endocrinology,Indianapolis,UT
+5820,Clinic,Endocrinology,Indianapolis,LA
+5821,Pharmacy,Dermatology,Philadelphia,MA
+5822,Hospital,General Surgery,Kansas City,MI
+5823,Hospital,General Surgery,Los Angeles,FL
+5824,Pharmacy,Endocrinology,Philadelphia,OH
+5825,Specialist,Dermatology,Miami,CO
+5826,Hospital,General Surgery,Los Angeles,LA
+5827,Lab,Endocrinology,Richmond,GA
+5828,Specialist,Dermatology,Houston,AZ
+5829,Hospital,Radiology,Phoenix,TN
+5830,Clinic,Dermatology,Phoenix,WI
+5831,Specialist,Pulmonology,Phoenix,KY
+5832,Lab,Psychiatry,Kansas City,CO
+5833,Lab,Radiology,Baltimore,KY
+5834,Lab,Neurology,Boston,OR
+5835,Hospital,Pulmonology,Baltimore,CT
+5836,Hospital,Pediatrics,Atlanta,CO
+5837,Lab,Cardiology,Newark,TX
+5838,Clinic,Orthopedics,Charlotte,IN
+5839,Hospital,Orthopedics,Houston,CA
+5840,Hospital,Endocrinology,Richmond,PA
+5841,Lab,Psychiatry,Atlanta,MO
+5842,Hospital,Pulmonology,Chicago,FL
+5843,Pharmacy,Psychiatry,Philadelphia,IL
+5844,Ambulance,Cardiology,Philadelphia,WA
+5845,Hospital,Radiology,Detroit,MO
+5846,Clinic,Cardiology,Nashville,GA
+5847,Specialist,Neurology,Detroit,UT
+5848,Clinic,Internal Medicine,Chicago,MD
+5849,Ambulance,Neurology,Richmond,KY
+5850,Hospital,Pediatrics,Charlotte,PA
+5851,Clinic,Psychiatry,Seattle,MO
+5852,Hospital,Dermatology,Milwaukee,NY
+5853,Hospital,General Surgery,Chicago,NY
+5854,Hospital,Psychiatry,Richmond,CO
+5855,Ambulance,Gastroenterology,Chicago,PA
+5856,Hospital,Gastroenterology,Baltimore,SC
+5857,Hospital,Neurology,Chicago,GA
+5858,Hospital,Dermatology,Richmond,AL
+5859,Specialist,Pulmonology,Charlotte,UT
+5860,Specialist,Neurology,Charlotte,LA
+5861,Hospital,Endocrinology,Chicago,SC
+5862,Specialist,Dermatology,Miami,LA
+5863,Ambulance,Neurology,Philadelphia,OR
+5864,Hospital,Psychiatry,Detroit,VA
+5865,Specialist,Gastroenterology,Milwaukee,MA
+5866,Hospital,Psychiatry,Houston,MO
+5867,Clinic,General Surgery,Nashville,AZ
+5868,Hospital,Neurology,New York,FL
+5869,Hospital,Cardiology,New York,NC
+5870,Hospital,Neurology,Charlotte,WA
+5871,Hospital,General Surgery,Indianapolis,FL
+5872,Clinic,Cardiology,Newark,TX
+5873,Pharmacy,Dermatology,Richmond,MN
+5874,Hospital,Psychiatry,Houston,MN
+5875,Hospital,General Surgery,Newark,MD
+5876,Hospital,Oncology,Houston,MN
+5877,Lab,Cardiology,Houston,OK
+5878,Clinic,Gastroenterology,Phoenix,NC
+5879,Specialist,Endocrinology,Charlotte,IN
+5880,Pharmacy,Orthopedics,Indianapolis,PA
+5881,Hospital,Psychiatry,Philadelphia,TX
+5882,Hospital,Neurology,Atlanta,CA
+5883,Specialist,Dermatology,Houston,WA
+5884,Hospital,Radiology,Houston,TN
+5885,Ambulance,Orthopedics,Seattle,NY
+5886,Pharmacy,Orthopedics,Columbus,OK
+5887,Clinic,Orthopedics,Atlanta,CT
+5888,Ambulance,Internal Medicine,Phoenix,MI
+5889,Specialist,Cardiology,Newark,GA
+5890,Hospital,Pulmonology,Kansas City,SC
+5891,Pharmacy,General Surgery,Indianapolis,NY
+5892,Hospital,Neurology,Seattle,NY
+5893,Specialist,Dermatology,Milwaukee,MO
+5894,Specialist,Gastroenterology,Los Angeles,AZ
+5895,Lab,Internal Medicine,Newark,TN
+5896,Hospital,Internal Medicine,Newark,IL
+5897,Clinic,Orthopedics,Atlanta,PA
+5898,Hospital,Pediatrics,Chicago,IL
+5899,Clinic,Cardiology,Detroit,MN
+5900,Clinic,Pulmonology,Boston,CO
+5901,Specialist,Orthopedics,New York,PA
+5902,Hospital,Pulmonology,Detroit,GA
+5903,Clinic,Cardiology,Indianapolis,AL
+5904,Lab,Neurology,Charlotte,IN
+5905,Specialist,Oncology,Detroit,CA
+5906,Hospital,Gastroenterology,Seattle,CO
+5907,Hospital,General Surgery,Seattle,NJ
+5908,Pharmacy,Radiology,Houston,AZ
+5909,Clinic,General Surgery,Phoenix,FL
+5910,Specialist,Pulmonology,Atlanta,WI
+5911,Pharmacy,Gastroenterology,Nashville,WA
+5912,Hospital,Dermatology,Philadelphia,NY
+5913,Hospital,Pediatrics,Indianapolis,AL
+5914,Clinic,Internal Medicine,Miami,TN
+5915,Clinic,Pulmonology,Columbus,AL
+5916,Pharmacy,Psychiatry,Richmond,AL
+5917,Specialist,Gastroenterology,Columbus,UT
+5918,Hospital,Pulmonology,Baltimore,SC
+5919,Hospital,Gastroenterology,Detroit,CT
+5920,Hospital,Cardiology,New York,IL
+5921,Specialist,Cardiology,Charlotte,SC
+5922,Lab,Gastroenterology,Miami,OK
+5923,Pharmacy,Radiology,Kansas City,UT
+5924,Specialist,Endocrinology,Boston,UT
+5925,Lab,Oncology,Milwaukee,AL
+5926,Hospital,Cardiology,Phoenix,FL
+5927,Specialist,Neurology,Charlotte,CA
+5928,Pharmacy,Gastroenterology,Boston,CT
+5929,Clinic,Neurology,Houston,PA
+5930,Pharmacy,General Surgery,Philadelphia,PA
+5931,Specialist,Psychiatry,Philadelphia,WA
+5932,Lab,Pediatrics,Los Angeles,WA
+5933,Clinic,Pediatrics,Phoenix,OR
+5934,Specialist,Oncology,Nashville,FL
+5935,Specialist,Radiology,New York,IN
+5936,Hospital,Pediatrics,Detroit,WI
+5937,Pharmacy,Radiology,Atlanta,GA
+5938,Clinic,Neurology,Phoenix,MN
+5939,Lab,Pediatrics,Charlotte,TX
+5940,Specialist,Cardiology,Houston,SC
+5941,Pharmacy,Dermatology,Phoenix,MO
+5942,Clinic,Psychiatry,Richmond,PA
+5943,Pharmacy,Endocrinology,Baltimore,NC
+5944,Hospital,Gastroenterology,Chicago,IL
+5945,Lab,Orthopedics,Seattle,NJ
+5946,Lab,Gastroenterology,Phoenix,NJ
+5947,Hospital,Orthopedics,Phoenix,CA
+5948,Hospital,Internal Medicine,Phoenix,CT
+5949,Pharmacy,Cardiology,Nashville,MO
+5950,Lab,Gastroenterology,Chicago,TX
+5951,Pharmacy,Pulmonology,Boston,NC
+5952,Hospital,Oncology,Boston,MI
+5953,Pharmacy,Orthopedics,Boston,SC
+5954,Pharmacy,Oncology,Columbus,OR
+5955,Hospital,Internal Medicine,Atlanta,AZ
+5956,Pharmacy,Radiology,Atlanta,TN
+5957,Specialist,Cardiology,Atlanta,CA
+5958,Hospital,Radiology,Richmond,CA
+5959,Hospital,Gastroenterology,Newark,TX
+5960,Hospital,Radiology,Phoenix,OK
+5961,Clinic,Radiology,Seattle,AL
+5962,Pharmacy,Internal Medicine,Los Angeles,MD
+5963,Specialist,Radiology,Philadelphia,OK
+5964,Hospital,General Surgery,Indianapolis,FL
+5965,Hospital,Endocrinology,Seattle,OR
+5966,Specialist,Oncology,Kansas City,MO
+5967,Clinic,Radiology,Boston,CT
+5968,Hospital,Radiology,Kansas City,NC
+5969,Specialist,Cardiology,Los Angeles,MD
+5970,Clinic,Orthopedics,Nashville,MN
+5971,Hospital,Pediatrics,Baltimore,AL
+5972,Specialist,Gastroenterology,Milwaukee,MA
+5973,Specialist,Dermatology,Miami,SC
+5974,Clinic,Orthopedics,Chicago,MD
+5975,Clinic,Dermatology,Houston,MI
+5976,Hospital,General Surgery,Philadelphia,IL
+5977,Ambulance,Internal Medicine,Baltimore,MA
+5978,Hospital,Endocrinology,Richmond,MD
+5979,Pharmacy,Orthopedics,Baltimore,OK
+5980,Clinic,Neurology,Detroit,IL
+5981,Clinic,Pediatrics,Phoenix,MN
+5982,Specialist,Radiology,Atlanta,TN
+5983,Specialist,Psychiatry,Philadelphia,FL
+5984,Hospital,Cardiology,Indianapolis,TX
+5985,Hospital,Dermatology,Milwaukee,IN
+5986,Pharmacy,Dermatology,Phoenix,WI
+5987,Clinic,Cardiology,Indianapolis,OK
+5988,Pharmacy,Psychiatry,Columbus,NJ
+5989,Lab,Oncology,Houston,NC
+5990,Hospital,Pulmonology,Detroit,NC
+5991,Specialist,Neurology,Indianapolis,IL
+5992,Hospital,Dermatology,Chicago,PA
+5993,Clinic,Psychiatry,Kansas City,SC
+5994,Hospital,Pediatrics,Kansas City,MI
+5995,Hospital,Cardiology,Houston,WA
+5996,Clinic,Pulmonology,Chicago,MA
+5997,Pharmacy,Orthopedics,Nashville,GA
+5998,Hospital,Radiology,Indianapolis,CA
+5999,Clinic,Cardiology,Milwaukee,KY
